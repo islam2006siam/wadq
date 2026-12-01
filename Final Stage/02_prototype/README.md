@@ -8,8 +8,16 @@ This folder holds the browser prototype and the browser version of the trigger e
 
 ## Open it
 
-Double-click `dist/wadq.html`. It is one file, about 0.5 MB, and needs no internet.
+Double-click `dist/wadq.html`. It is one file, about 1.3 MB, and needs no internet.
 It works on a laptop and on a phone.
+
+## Try the driver's journey
+
+1. On the phone in the live view, switch the add-on on and pay. The policy is written to the ledger.
+2. Press play. The replay of 24 November 2022 stops when the trigger fires and the alert appears.
+3. Choose a test case (a wide shot and a close-up), or take two photos with the camera.
+4. Run the check, then confirm. The engine pays or refuses, and writes the decision to the ledger.
+5. Open the insurer, regulator and partner views: they follow the same storm and the same hour.
 
 ## What is in the folder
 
@@ -21,7 +29,9 @@ It works on a laptop and on a phone.
 | `tests/parity_report.json` | The result of the last comparison. |
 | `tools/build_data.mjs` | Writes `app/js/data.js` from the analysis outputs and the fact sheet. |
 | `tools/build_app.mjs` | Packs the app into `dist/wadq.html`. |
-| `tools/shots.py` | Opens the packed app with the network off, visits every view and saves screenshots. Fails on any console error or network request. |
+| `tools/build_photos.py` | Writes `app/js/photos.js`: the six test cases, each as a wide shot and a close-up, with credits. |
+| `tools/flow_check.py` | Walks the driver's flow and the other views with the network off and checks 37 outcomes; the online reading is checked against an answer given inside the script. |
+| `tools/shots.py` | Opens the packed app with the network off, walks the flow and every view, and saves screenshots. Fails on any console error or network request. |
 | `app/` | The page: styles, fonts, screens, chart, replay. |
 | `photos/` | Six openly licensed test photos for the photo check, with `photos.json` (what each shows, and the tier read by eye) and `CREDITS.md`. |
 
@@ -33,7 +43,9 @@ Run them from this folder. Node 18 or later; Python with Playwright for the scre
 npm test            # 11 unit tests
 npm run check       # browser engine against the R engine
 npm run data        # rebuild app/js/data.js
+npm run photos      # rebuild app/js/photos.js
 npm run build       # rebuild dist/wadq.html
+npm run flow        # 37 checks of the flow, offline
 python -I tools/shots.py <folder>   # offline check and screenshots
 ```
 
@@ -50,22 +62,34 @@ Last run: 73 of 73 checks passed.
 
 ## What is real and what is simulated
 
-| Part | Real | Simulated |
+| Part | Real | Simulated or not built |
 |---|---|---|
 | Rainfall | NASA POWER hourly data, 2001–2025 (modelled data) | A live feed from the National Center for Meteorology |
 | Thresholds and price | Computed in the analysis from the same data | Claims data, replaced by stated assumptions |
 | Trigger, settlement rules, ledger | Run in the page | — |
-| Policies and claims | — | Three test policies with scripted confirmations; no personal data |
-| Photo check | — | Not built yet |
+| Purchase | The phone and the partner's checkout issue the policy and write it to the ledger | Identity check, Najm, payment |
+| Policies and claims | The driver's own policy and confirmations go through the engine | Two more test policies with scripted confirmations; no personal data |
+| Photo check: quality | Sharpness and brightness measured from the pixels; a blurred or dark photo is refused | — |
+| Photo check: fingerprint | SHA-256 of the reduced picture, kept in the ledger; identical photos and photos already paid for are refused | Detection of edited or generated photos |
+| Photo check: water line | Read by a vision model when the page is online and a key is typed in the notes view | Offline, the six test cases carry the team's own reading by eye; any other photo goes to human review |
+| Photo check: plate and place | — | Two switches on the check screen |
+| Insurer's event desk | The engine's decisions on the test policies | Portfolio counts are estimates from the pricing assumptions |
+| District view | Thresholds and price bands proposed in the analysis | A rainfall reading per district (needs the radar) |
 | Bank transfer | — | Not built; the page shows the payment order only |
+
+The online reading has been checked only against an answer given inside `tools/flow_check.py`. It has
+not been run against the real service yet, so no agreement figure exists. The notes view counts
+agreement on the six test photos once a key is supplied. That count is not an accuracy.
 
 ## State on 1 December 2026
 
-Prepared before the hackathon (3–5 December 2026): the engine port and its tests, the data file, the
-design, the layout of every screen, the rainfall replay with the ledger check.
+Everything in this folder was built before the hackathon (3–5 December 2026): the engine port and its
+tests, the data file, the design, the rainfall replay with the ledger check, the driver's flow tied to
+the replay, the photo check, the insurer's event desk, the district view and the partner checkout.
+The commit history carries the dates.
 
-To build during the hackathon: joining the driver's screens into one flow tied to the replay, the
-photo check, the insurer's event desk, the district view for the regulator, and the partner checkout.
+Work done during the three days is listed in `BUILT_AT_EVENT.md`, which does not exist until then.
+`BUILD_PLAN.md` says what is planned for those days.
 
 ## Numbers
 

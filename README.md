@@ -46,8 +46,10 @@ All figures below are in `Final Stage/00_facts/FACT_SHEET.md` with their sources
 ## What is real and what is simulated
 
 Rainfall, thresholds, the trigger rules and the ledger are real and run as shown. Policies and claims
-in the prototype are test inputs with no personal data. The photo check and the bank transfer are not
-built yet.
+in the prototype are test inputs with no personal data. The photo check measures sharpness and
+brightness and fingerprints each photo; the water line is read by a vision model when online, and
+offline the six test cases carry a reading made by eye. Plate match, place and the bank transfer are
+simulated. The prototype's README has the full table.
 
 ## Data
 

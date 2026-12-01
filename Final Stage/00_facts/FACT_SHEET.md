@@ -53,6 +53,7 @@ It is written by `build_facts.py` from the analysis outputs; do not edit it by h
 | Portfolio of 250,000 policies, one year | premium SAR 18.75 million; expected claims 7.67 million; worst year in 200: 60.6 million, cut to 15.0 million by stop-loss reinsurance | simulation | analysis/outputs/portfolio_results.csv (100,000 simulated years, historical years resampled) |
 | Where each SAR 75 goes | claims after reinsurance recovery: 21.7; reinsurance premium: 13.4; cost of capital: 3.8; Wadq platform fee: 11.25; insurer's expenses, commission and margin: 24.9 | estimate | analysis/outputs/price.json |
 | Worst year in the record for 250,000 policies | 2005: SAR 26.8 million, 143% of premium; 3 years above 100% | measured from data | analysis/outputs/burn_summary.json |
+| Split of claims between the three tiers | 50% tier 1, 35% tier 2, 15% tier 3, which gives an average payout of SAR 4,000 | assumption | submitted file, Table 30 |
 | Share of insured vehicles damaged when the trigger fires | 3% (scenarios 1.5% and 6%) | assumption | guided by UAE insurers expecting claims on 2-3% of motor policies after April 2024 |
 
 ## E. Market and business model

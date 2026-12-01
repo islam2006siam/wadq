@@ -59,6 +59,11 @@
   "loss_ratio": 41,
   "damage_share": 3,
   "mean_payout": 4000,
+  "tier_mix": [
+   50,
+   35,
+   15
+  ],
   "portfolio": {
    "policies": 250000,
    "premium_m": 18.75,
@@ -436,6 +441,15 @@
    "value": "2005: SAR 26.8 million, 143% of premium; 3 years above 100%",
    "status": "measured",
    "source": "analysis/outputs/burn_summary.json",
+   "say_ar": null
+  },
+  {
+   "id": "tier_mix",
+   "group": "D. Price and risk (price basis: observed frequency 25.5%)",
+   "label": "Split of claims between the three tiers",
+   "value": "50% tier 1, 35% tier 2, 15% tier 3, which gives an average payout of SAR 4,000",
+   "status": "assumption",
+   "source": "submitted file, Table 30",
    "say_ar": null
   },
   {

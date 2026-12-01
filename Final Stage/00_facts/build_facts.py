@@ -108,6 +108,9 @@ add(G, "portfolio_250k", "Portfolio of 250,000 policies, one year", f"premium SA
 add(G, "unit_economics", "Where each SAR 75 goes", {"claims after reinsurance recovery": r1(ue["claims_net_of_recovery"]), "reinsurance premium": r1(ue["reinsurance_premium"]), "cost of capital": r1(ue["capital_cost"]),
                                                     "Wadq platform fee": r2(ue["platform_fee"]), "insurer's expenses, commission and margin": r1(ue["insurer_remainder"])}, "estimate", "analysis/outputs/price.json")
 add(G, "worst_year", "Worst year in the record for 250,000 policies", f"{burn['burn_250k_max_year']}: SAR {mil(burn['burn_250k_max_payout'])} million, {round(100 * burn['burn_250k_max_lr'])}% of premium; {burn['burn_250k_years_lr_gt_100']} years above 100%", "measured", "analysis/outputs/burn_summary.json")
+TIER_MIX = [50, 35, 15]                                                           # assumption of the submitted file (Table 30)
+assert sum(m * t for m, t in zip(TIER_MIX, [1500, 5000, 10000])) / 100 == 4000        # it is what gives the average payout of SAR 4,000
+add(G, "tier_mix", "Split of claims between the three tiers", "50% tier 1, 35% tier 2, 15% tier 3, which gives an average payout of SAR 4,000", "assumption", "submitted file, Table 30")
 add(G, "damage_share", "Share of insured vehicles damaged when the trigger fires", "3% (scenarios 1.5% and 6%)", "assumption", "guided by UAE insurers expecting claims on 2-3% of motor policies after April 2024")
 
 # ------------------------------------------------------------------ E. market and business model
@@ -190,7 +193,7 @@ NUM = {
               "total_hits": p24["total_hits"], "total_events": 78, "dry_station": int(p24["false_alarms"]), "events_with_station": int(p24["cand_events_with_station"])},
     "trigger_frequency": r1(100 * burn["weighted_burn_freq"]), "design_frequency": 20,
     "pure_premium": r1(AP["expected_claims"]), "technical_price": r1(AP["technical_price"]), "loss_ratio": round(100 * AP["expected_loss_ratio"]),
-    "damage_share": 3, "mean_payout": 4000,
+    "damage_share": 3, "mean_payout": 4000, "tier_mix": TIER_MIX,
     "portfolio": {"policies": 250000, "premium_m": mil(yh["premium"], 2), "expected_claims_m": mil(yh["el"], 2), "var200_m": mil(yh["var200"]), "var200_net_m": mil(yh["var200_net_sl"])},
     "unit_economics": {k: (r2(v) if k == "platform_fee" else r1(v)) for k, v in ue.items()},
     "worst_year": {"year": burn["burn_250k_max_year"], "payout_m": mil(burn["burn_250k_max_payout"]), "share_of_premium": round(100 * burn["burn_250k_max_lr"]), "years_above_100": burn["burn_250k_years_lr_gt_100"]},
