@@ -7,7 +7,7 @@ each 20 MB at most.
 |---|---|---|
 | 1. Prototype (short video) | `07_video/videos/Wadq_Prototype_Demo.mp4`, and the working file `02_prototype/dist/wadq.html` | `07_video/README.md`, `02_prototype/README.md` |
 | 2. Pitch deck | `03_pitch/Wadq_Pitch_Deck_AR.pdf` | `03_pitch/deck/build_deck_pdf.py` |
-| 3. Code or demo link | written into `SUBMIT/link.txt` | the private repository, or the hosted copy of the prototype |
+| 3. Code or demo link | written into `SUBMIT/3_Code_Link.txt` | the private repository; the judges need to be given access |
 | 4. Business model canvas | `04_documents/Wadq_Business_Model_Canvas_AR.pdf` | `04_documents/build_documents.py` |
 | 5. One-page summary | `04_documents/Wadq_One_Page_Summary_AR.pdf` | `04_documents/build_documents.py` |
 
@@ -30,8 +30,9 @@ each 20 MB at most.
 python -X utf8 "Final Stage/06_review/check_submission.py"
 ```
 
-It checks the five deliverables against the rules, runs the tests and the number audit, and copies what is ready
-into `SUBMIT` under the upload names. It ends with what is still missing.
+It checks the five deliverables against the rules, runs the tests and the number audit, and fills `SUBMIT` with
+exactly the five things to upload, numbered as in the form. A file that is not ready has DRAFT in its name.
+`SUBMIT/NOTE.txt` says what is finished, what is still to be completed, and why.
 
 ## What was built when
 

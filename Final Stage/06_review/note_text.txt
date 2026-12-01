@@ -1,0 +1,79 @@
+WHAT IS FINISHED
+----------------
+1. The prototype. One file that works with no internet. It shows the driver's journey on the real rain of
+   Jeddah, 24 November 2022 (add the cover, alert at 11:00, two photos, check, SAR 5,000 paid, public ledger),
+   and the views of the insurer, the regulator and the partner.
+   Tested: 11 engine tests, 73 comparisons with the R engine, 37 checks of the journey with the network off.
+2. The demo video. 129 seconds, Arabic narration, 6.2 MB (the limit is 20 MB). This is file 1 in this folder.
+3. The pitch deck. 9 slides, PDF with its fonts inside, reads right to left. Complete except for names.
+4. The business model canvas and the one-page summary. One page each. Complete except for the marked gaps.
+5. For your preparation: the 5-minute script, 31 answers to likely questions, a rehearsal timer, a question
+   drill, and the sheets for the three days.
+6. The fact sheet. Every number in every file comes from it, and an automatic audit confirms that.
+7. Everything offline: the folder OFFLINE_KIT (and Wadq_Offline_Kit.zip) holds all of the above, tested with
+   the network switched off.
+8. All code is on GitHub in a private repository.
+
+
+WHAT IS STILL TO BE COMPLETED
+-----------------------------
+Only you can supply these. Send them to Claude and it fills every file at once and rebuilds:
+
+ A. The team name, exactly as written in the registration form.
+    It goes on the cover slide, the canvas and the summary.
+ B. The names and roles of the team members (and their specialisms).
+    They go on slide 9, the canvas, the script and the answers.
+ C. What was done during the three days (3 to 5 December).
+    It goes in the green box of the summary, in the last part of the script, and in answers 24 and 26.
+    Write each finished item in 02_prototype/BUILT_AT_EVENT.md as you go, and quote only from that file.
+ D. Access for the judges to the code. The link in file 3 is a private repository: nobody can open it
+    until you invite them. Ask the organisers on Thursday which GitHub account to invite.
+
+Things to do yourself before Saturday:
+
+ E. Listen to the video once. The voice is a Microsoft Arabic voice. Claude could check that the sound is
+    there, but could not hear how it sounds. The video opens with your name and closes with your QR codes.
+ F. Rehearse aloud with the timer. Aim for 4 minutes 45 seconds. Nobody has timed the script with a voice yet.
+ G. Open the prototype on your own phone and go through the journey once.
+ H. Confirm the venue. The guide says the Innovation Lab of the Insurance Authority; the webinar said the
+    Hilton Riyadh Granada.
+ I. Ask an insurance mentor on day one whether a 15% platform fee is allowed under the commission rules.
+ J. Optional: a key for a vision model, typed into the "عن النموذج" tab, makes the prototype read the water
+    line from a photo. It has never been run against the real service, so it has no result to quote yet.
+
+On Saturday 5 December:
+
+ K. Run the checker again (the command is at the end of this note). Upload before 12:00. The deadline is 12:20
+    and late files are not accepted.
+
+
+NOTES
+-----
+* A file with DRAFT in its name is not ready to upload. The reason is in the table at the top of this note.
+  When its gaps are filled, the checker replaces it with the final file, without DRAFT in the name.
+* Everything listed under "finished" was made before the event. Do not say on stage, or in the summary, that
+  it was built in the three days. The guide asks what was built in the three days, so that box must hold only
+  what you really do there. BUILD_PLAN.md in 02_prototype suggests what: run the vision model for real, test on
+  a real phone, five outside testers, a larger photo set, one new feature agreed with a mentor.
+* The team is the weakest point. It is 20% of the score and the project has one person. Two or three members
+  with clear roles would change the result more than any further work on the files.
+* Questions a judge may press, each with an honest answer in the answers file:
+  - there is evidence that drivers need this, but none yet that they will pay SAR 75;
+  - no partner or insurer has agreed yet (a letter of interest from a mentor would help);
+  - no Sharia review yet;
+  - the free rain index caught 7 of 18 documented floods, which is why the project asks for the radar data;
+  - break-even sits almost exactly at the 2029 target of 250,000 policies.
+* In the prototype, plate matching, the place of the photo and the bank transfer are simulated, and the screen
+  says so. The water line of the six test photos is a reading prepared by hand. Say this before a judge asks.
+* The prototype file itself is not in this folder, because the form takes one file for the prototype and the
+  video is that file. The working prototype for the stage is in OFFLINE_KIT/prototype/wadq.html.
+* Two private pages from earlier work still exist on claude.ai (the slides and a copy of the prototype).
+  Nothing depends on them and only you can open them.
+
+
+COMMANDS (run from the folder v2)
+---------------------------------
+ Check everything and refresh this folder and this note:
+     python -X utf8 "Final Stage/06_review/check_submission.py"
+ Rebuild the offline folder and its zip after any change:
+     python -X utf8 "Final Stage/06_review/build_offline_kit.py"
