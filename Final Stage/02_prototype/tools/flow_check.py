@@ -156,7 +156,9 @@ with sync_playwright() as p:
     ok("checkout: payment is closed until the add-on is ticked", page.is_disabled("#view-partner .checkout .btn.primary"))
     page.check("#addon-tick"); page.click("#view-partner .checkout .btn.primary")
     ok("checkout: paying issues the policy and returns its ledger reference",
-       page.evaluate("WadqApp.state.drivers['JED-2022'].active_from !== null") and "→ 201" in page.inner_text("#view-partner pre.code") and "صدر الملحق" in page.inner_text("#view-partner .checkout"))
+       page.evaluate("WadqApp.state.drivers['JED-2022'].active_from !== null") and "DEMO-001" in page.inner_text("#view-partner .receipt")
+       and "صدر الملحق" in page.inner_text("#view-partner .receipt") and page.evaluate("document.querySelector('#view-partner .receipt .ltr').textContent.length") > 8)
+    ok("partner tab: only the checkout, no proposed API left", "/v1/" not in page.inner_text("#view-partner") and page.evaluate("document.querySelectorAll('#view-partner pre, #view-partner .endpoint').length") == 0)
     page.evaluate("WadqApp.show('stage')")
     ok("the phone follows the purchase made at the partner's page", page.evaluate("T.screen()") == "home")
     offline_problems = list(problems)

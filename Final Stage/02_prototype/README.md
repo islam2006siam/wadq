@@ -30,7 +30,7 @@ It works on a laptop and on a phone.
 | `tools/build_data.mjs` | Writes `app/js/data.js` from the analysis outputs and the fact sheet. |
 | `tools/build_app.mjs` | Packs the app into `dist/wadq.html`. |
 | `tools/build_photos.py` | Writes `app/js/photos.js`: the six test cases, each as a wide shot and a close-up, with credits. |
-| `tools/flow_check.py` | Walks the driver's flow and the other views with the network off and checks 37 outcomes; the online reading is checked against an answer given inside the script. |
+| `tools/flow_check.py` | Walks the driver's flow and the other views with the network off and checks 38 outcomes; the online reading is checked against an answer given inside the script. |
 | `tools/shots.py` | Opens the packed app with the network off, walks the flow and every view, and saves screenshots. Fails on any console error or network request. |
 | `app/` | The page: styles, fonts, screens, chart, replay. |
 | `photos/` | Six openly licensed test photos for the photo check, with `photos.json` (what each shows, and the tier read by eye) and `CREDITS.md`. |
@@ -45,7 +45,7 @@ npm run check       # browser engine against the R engine
 npm run data        # rebuild app/js/data.js
 npm run photos      # rebuild app/js/photos.js
 npm run build       # rebuild dist/wadq.html
-npm run flow        # 37 checks of the flow, offline
+npm run flow        # 38 checks of the flow, offline
 python -I tools/shots.py <folder>   # offline check and screenshots
 ```
 

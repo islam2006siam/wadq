@@ -349,11 +349,12 @@
 
   // ------------------------------------------------------------------ the partner
   function checkoutCard() {
-    var box = el('div.checkout'), code = el('pre.code');
+    var box = el('div.checkout'), receipt = el('div.receipt');
+    function line(k, v) { return el('div.co-row', null, el('span.muted', null, k), el('span', null, v)); }
     refreshers.push(function (st) {
       var d = driver(), bought = d.active_from !== null, on = S.flow.toggled || bought, key = [S.eventId, on, bought, d.active_from].join('|');
       if (box._key === key) return;
-      box._key = key; U.clear(box);
+      box._key = key; U.clear(box); U.clear(receipt);
       var tick = el('input', { type: 'checkbox', id: 'addon-tick', onchange: act.toggle, disabled: bought ? '' : null }); tick.checked = on;
       box.appendChild(el('div.co-head', null, el('b', null, 'منصة تأمين شريكة'), el('span.note', null, 'صفحة الدفع · الخطوة 3 من 4')));
       box.appendChild(el('div.co-row', null, el('span', null, 'وثيقة التأمين ضد الغير'), el('span.muted', null, 'بحسب عرض شركة التأمين')));
@@ -362,34 +363,25 @@
       box.appendChild(el('label.co-addon' + (on ? '.on' : ''), { for: 'addon-tick' }, tick,
         el('div', null, el('b', null, 'حماية المطر'), el('div.note', null, 'مبلغ ثابت ' + U.num(N.tiers[0]) + ' أو ' + U.num(N.tiers[1]) + ' أو ' + U.num(N.tiers[2]) + ' ريال إذا أغرق المطر سيارتك')),
         el('b', null, '+ ', U.n(N.price), ' ريالاً في السنة')));
-      if (bought) {
-        box.appendChild(el('div.co-done', null, el('span.chip.green', null, 'صدر الملحق'), el('span', null, 'الوثيقة DEMO-001 · من ' + U.stampAr(d.active_from))));
-        box.appendChild(el('button.btn', { type: 'button', onclick: act.reset }, U.icon('back'), 'ابدأ من جديد'));
-      } else box.appendChild(el('button.btn.primary.wide', { type: 'button', onclick: act.buy, disabled: on ? null : '' }, on ? 'إتمام الدفع' : 'فعّل الإضافة أولاً'));
-      var req = { plate: 'DEMO 001', area: rp.city.id, addon: 'rain', price: N.price, currency: 'SAR' }, issued = rp.at(rp.n - 1).ledger.filter(function (r) { return r.type === 'policy'; })[0];
-      code.textContent = 'POST /v1/policies\n' + JSON.stringify(req, null, 2) + '\n\n' + (bought
-        ? '→ 201\n' + JSON.stringify({ policy_id: 'DEMO-001', active_from: W.fmtISO(d.active_from), ledger_ref: issued ? issued.hash.slice(0, 12) + '…' : null }, null, 2)
-        : '→ يصدر الملحق ويعود مرجعه في السجل العلني');
+      if (bought) box.appendChild(el('button.btn', { type: 'button', onclick: act.reset }, U.icon('back'), 'ابدأ من جديد'));
+      else box.appendChild(el('button.btn.primary.wide', { type: 'button', onclick: act.buy, disabled: on ? null : '' }, on ? 'إتمام الدفع' : 'فعّل الإضافة أولاً'));
+      if (!bought) { receipt.appendChild(el('p.muted', null, 'عند إتمام الدفع يصدر الملحق في الحال، ويظهر هنا رقم الوثيقة وبداية الحماية ومرجعها في السجل العلني.')); return; }
+      var issued = rp.at(rp.n - 1).ledger.filter(function (r) { return r.type === 'policy'; })[0];
+      receipt.appendChild(el('div.co-head', null, el('b', null, 'وصل الإصدار'), el('span.chip.green', null, 'صدر الملحق')));
+      receipt.appendChild(line('رقم الوثيقة', 'DEMO-001'));
+      receipt.appendChild(line('بداية الحماية', U.stampAr(d.active_from)));
+      receipt.appendChild(line('القسط', N.price + ' ريالاً في السنة'));
+      receipt.appendChild(line('المرجع في السجل العلني', el('span.ltr', null, issued ? issued.hash.slice(0, 12) + '…' : '—')));
     });
     return card('جرّب صفحة الدفع', 'الإضافة نفسها التي تظهر في جوال السائق', el('div.grid.g2', null, box,
-      el('div', null, el('h4.sub', null, 'ما ترسله صفحة الشريك وما يعود إليها'), code,
+      el('div.stack', null, el('h4.sub', null, 'ما يحدث عند الدفع'), receipt,
         el('p.note', null, 'الإصدار هنا يكتب قيداً في السجل نفسه الذي تراه في العرض الحي، ويبدأ رحلة السائق.'))));
   }
   function partnerView() {
-    var ends = [['POST', '/v1/quotes', 'سعر فوري من رقم اللوحة والحي'], ['POST', '/v1/policies', 'إصدار الملحق مع وثيقة ضد الغير'], ['GET', '/v1/triggers/{area}', 'قراءة المؤشر وحالة العتبة في المنطقة'],
-                ['POST', '/v1/claims', 'صورتا التأكيد، ويعود القرار والمبلغ'], ['GET', '/v1/ledger/{event_id}', 'قيود السجل العلني للحدث']];
-    var sample = '<script src="https://api.wadq.example/addon.js"\n        data-partner="YOUR_SANDBOX_KEY"></' + 'script>\n\n<wadq-addon plate="DEMO 001" area="Jeddah"></wadq-addon>';
-    var answer = 'POST /v1/claims  →  200\n{\n  "decision": "approved",\n  "tier": 2,\n  "amount": 5000,\n  "currency": "SAR",\n  "ledger_ref": "b338c0c4991f…"\n}';
-    var how = [['1', 'مفتاح تجريبي', 'يسجّل الشريك ويحصل على مفتاح للبيئة التجريبية دون اجتماع ولا عقد ربط.'], ['2', 'جرّب على سيل حقيقي', 'يعيد تشغيل أمطار 24 نوفمبر 2022 في جدة ويرى التنبيه والصرف في منصته.'], ['3', 'سطران في صفحة الدفع', 'تظهر الإضافة خانةً واحدة عند شراء وثيقة ضد الغير أو تجديدها.']];
     return el('section.view', { id: 'view-partner' },
-      viewHead('الشريك', 'إضافة واحدة في صفحة الدفع، يربطها الشريك بنفسه'),
-      el('div.stack', null,
-        checkoutCard(),
-        el('div.grid.g3', null, how.map(function (h) { return el('div.card', null, el('h3', null, el('span.chip.blue', null, h[0]), h[1]), el('p', { style: 'margin-top:6px;color:var(--ink-2)' }, h[2])); })),
-        el('div.grid.g2', null,
-          card('الواجهة البرمجية', 'واجهة مقترحة', el('div', null, ends.map(function (e) { return el('div.endpoint', null, el('span.verb' + (e[0] === 'POST' ? '.post' : ''), null, e[0]), el('div', null, el('code', null, e[1]), el('div.note', null, e[2]))); }))),
-          el('div.stack', null, card('في صفحة الشريك', null, el('pre.code', null, sample)), card('ما يعود به طلب الصرف', null, el('pre.code', null, answer)))),
-        el('p.note', null, 'العنوان api.wadq.example للتوضيح، والواجهة مقترحة لم تُنشر. ما يعمل اليوم هو المحرك نفسه الذي تستدعيه هذه الواجهة، وصفحة الدفع أعلاه تستدعيه مباشرة.')));
+      viewHead('الشريك', 'خانة واحدة في صفحة الدفع تضيف حماية المطر إلى وثيقة ضد الغير'),
+      el('div.stack', null, checkoutCard(),
+        el('p.note', null, 'المنصة الشريكة هنا مثال محايد بلا اسم شركة. الربط الفعلي بمنصات التأمين يأتي مع التجربة الحية.')));
   }
 
   // ------------------------------------------------------------------ about
