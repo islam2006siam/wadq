@@ -99,6 +99,15 @@
    "max_deficit_m": 0.9
   },
   "sandbox_policies": 10000,
+  "parity_checks": 73,
+  "variable_cost_per_policy": 1.6,
+  "contribution_per_policy": 9.67,
+  "fixed_cost_m": {
+   "sandbox": 1.0,
+   "y2029": 2.4,
+   "y2030": 4.5,
+   "maturity": 5.5
+  },
   "paid_total_m": 191,
   "vehicles_paid": 47800,
   "vehicles_paid_per_year": 1900,
@@ -298,6 +307,15 @@
    "say_ar": null
   },
   {
+   "id": "browser_engine",
+   "group": "C. Evidence",
+   "label": "Browser version of the engine against the R engine",
+   "value": "73 of 73 comparisons identical, over the same 1,314,864 hours and 46 events, and 24 ledger records hash by hash",
+   "status": "measured",
+   "source": "Final Stage/02_prototype/tests/parity_report.json",
+   "say_ar": null
+  },
+  {
    "id": "jeddah_replay",
    "group": "C. Evidence",
    "label": "Four documented Jeddah floods replayed",
@@ -437,6 +455,15 @@
    "status": "estimate",
    "source": "contribution SAR 9.67 a policy (platform.json); fixed costs SAR 1.0 / 2.4 / 4.5 / 5.5 million by stage, as in Table 26 of the submitted file (all cost figures are assumptions)",
    "say_ar": "تغطي المنصة تكاليفها عند نحو 248,000 وثيقة، أي نحو 3% من مركبات ضد الغير، وهو مستهدف 2029 (تقدير؛ أرقام التكلفة افتراضات)"
+  },
+  {
+   "id": "platform_costs",
+   "group": "E. Market and business model",
+   "label": "Platform costs assumed",
+   "value": "fixed (team, cloud, data, compliance): SAR 1.0 million in the sandbox year, 2.4 million in 2029, 4.5 in 2030, 5.5 at maturity; variable: about SAR 1.6 a policy",
+   "status": "assumption",
+   "source": "Table 26 of the submitted file; analysis/outputs/platform.json for the variable cost",
+   "say_ar": null
   },
   {
    "id": "roadmap",

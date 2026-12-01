@@ -37,6 +37,7 @@ It is written by `build_facts.py` from the analysis outputs; do not edit it by h
 | Rain data behind every result | 25 years of hourly data (2001-2025), six cities, 16.2 million people = 50% of the population | measured from data | NASA POWER hourly; census 2022 |
 | Whole record through the engine | 1,314,864 hours, 46 trigger events; at least one city triggered in 19 of 25 years | measured from data | analysis/outputs/engine_backtest.csv |
 | Automated checks of the engine | 24 checks, 0 failed (re-run 1 Dec 2026) | measured from data | analysis/tests/test_engine.R |
+| Browser version of the engine against the R engine | 73 of 73 comparisons identical, over the same 1,314,864 hours and 46 events, and 24 ledger records hash by hash | measured from data | Final Stage/02_prototype/tests/parity_report.json |
 | Four documented Jeddah floods replayed | trigger fired in 3 (2009: 37.2 mm, 2022: 62.2 mm, 2025: 48.8 mm against a threshold of 31.0 mm); missed 2011 (6.4 mm) | measured from data | analysis/outputs/reality_check.csv |
 | Six candidate indexes against an independent reference | current index caught 29 of 78 events: 22 of 60 heavy station days and 7 of 18 documented floods; more than any other single candidate | measured from data | analysis/outputs/index_compare.csv |
 | How often the trigger fired in the record | 25.5% of years (95% interval 15% to 37%), against 20% by design | measured from data | analysis/outputs/burn_summary.json |
@@ -62,6 +63,7 @@ It is written by `build_facts.py` from the analysis outputs; do not edit it by h
 | Policy targets | 250,000 by end of 2029 (SAR 18.75 million premium); 500,000 by end of 2030 (37.5 million); 825,000 at maturity (61.9 million) | target | project targets |
 | Wadq's revenue | 15% of premium = SAR 11.25 a policy: SAR 2.81 million in 2029, 5.6 in 2030, 9.3 at maturity | assumption | fee rate is an assumption; arithmetic from price.json |
 | Platform break-even on the rain add-on alone | about 248,000 policies, about 3% of third-party vehicles, reached in 2029; largest yearly deficit about SAR 0.9 million, in the sandbox year | estimate | contribution SAR 9.67 a policy (platform.json); fixed costs SAR 1.0 / 2.4 / 4.5 / 5.5 million by stage, as in Table 26 of the submitted file (all cost figures are assumptions) |
+| Platform costs assumed | fixed (team, cloud, data, compliance): SAR 1.0 million in the sandbox year, 2.4 million in 2029, 4.5 in 2030, 5.5 at maturity; variable: about SAR 1.6 a policy | assumption | Table 26 of the submitted file; analysis/outputs/platform.json for the variable cost |
 | Road to market | sandbox application March 2027; live test Sept 2027 to Aug 2028 in districts of Jeddah, Makkah and Riyadh, capped at 10,000 policies; graduation Q4 2028; national launch 2029 | target | Insurance Authority sandbox framework; project plan |
 | Reach | six cities (50% of the population) to 29 cities of more than 100,000 people (74% of the population, 12 of 13 regions) | measured from data | census 2022 by city |
 

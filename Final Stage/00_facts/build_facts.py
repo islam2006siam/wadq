@@ -88,6 +88,9 @@ G = "C. Evidence"
 add(G, "data", "Rain data behind every result", f"{burn['n_years']} years of hourly data (2001-2025), six cities, {r1(cov['study_population'] / 1e6)} million people = {round(100 * cov['study_share'])}% of the population", "measured", "NASA POWER hourly; census 2022")
 add(G, "hours_events", "Whole record through the engine", f"{N.bt_h:,} hours, {N.bt_ev} trigger events; at least one city triggered in {burn['years_with_any_trigger']} of {burn['n_years']} years", "measured", "analysis/outputs/engine_backtest.csv")
 add(G, "tests", "Automated checks of the engine", f"{N.tests_n} checks, {N.tests_fail} failed (re-run 1 Dec 2026)", "measured", "analysis/tests/test_engine.R")
+parity = json.loads((HERE.parent / "02_prototype" / "tests" / "parity_report.json").read_text(encoding="utf-8"))
+assert parity["failed"] == 0 and parity["events"] == N.bt_ev and parity["hours"] == N.bt_h
+add(G, "browser_engine", "Browser version of the engine against the R engine", f"{parity['checks']} of {parity['checks']} comparisons identical, over the same {N.bt_h:,} hours and {N.bt_ev} events, and {parity['ledger_records_compared']} ledger records hash by hash", "measured", "Final Stage/02_prototype/tests/parity_report.json")
 add(G, "jeddah_replay", "Four documented Jeddah floods replayed", f"trigger fired in 3 (2009: {N.ev_mm['JED-2009']} mm, 2022: {N.ev_mm['JED-2022']} mm, 2025: {N.ev_mm['JED-2025']} mm against a threshold of {r1(N.rl5['Jeddah'])} mm); missed 2011 ({N.ev_mm['JED-2011']} mm)", "measured", "analysis/outputs/reality_check.csv")
 add(G, "index_compare", "Six candidate indexes against an independent reference", f"current index caught {p24['total_hits']} of 78 events: {p24['station_hits']} of {p24['station_events']} heavy station days and {p24['doc_hits']} of {p24['doc_events']} documented floods; more than any other single candidate", "measured", "analysis/outputs/index_compare.csv",
     f"التقط المؤشر ثلاثة من سيول جدة الأربعة الموثقة، و{p24['doc_hits']} من {p24['doc_events']} سيلاً موثقاً في المدن الست. هو أفضل مؤشر مجاني من ستة اختبرناها، ولا يكفي للتشغيل الفعلي، ولذلك نطلب رادار المركز الوطني للأرصاد ومحطاته.")
@@ -115,6 +118,7 @@ add(G, "platform_fee", "Wadq's revenue", f"{round(100 * N.FEE)}% of premium = SA
 add(G, "break_even", "Platform break-even on the rain add-on alone", f"about {round(be['y2029'], -3):,.0f} policies, about {round(100 * be['y2029'] / N.TPL_VEHICLES)}% of third-party vehicles, reached in 2029; largest yearly deficit about SAR {abs(mil(res['sandbox']))} million, in the sandbox year", "estimate",
     f"contribution SAR {r2(contrib)} a policy (platform.json); fixed costs SAR 1.0 / 2.4 / 4.5 / 5.5 million by stage, as in Table 26 of the submitted file (all cost figures are assumptions)",
     f"تغطي المنصة تكاليفها عند نحو {round(be['y2029'], -3):,.0f} وثيقة، أي نحو {round(100 * be['y2029'] / N.TPL_VEHICLES)}% من مركبات ضد الغير، وهو مستهدف 2029 (تقدير؛ أرقام التكلفة افتراضات)")
+add(G, "platform_costs", "Platform costs assumed", f"fixed (team, cloud, data, compliance): SAR {mil(FIXED['sandbox'])} million in the sandbox year, {mil(FIXED['y2029'])} million in 2029, {mil(FIXED['y2030'])} in 2030, {mil(FIXED['maturity'])} at maturity; variable: about SAR {r1(platj['variable_cost_per_policy'])} a policy", "assumption", "Table 26 of the submitted file; analysis/outputs/platform.json for the variable cost")
 add(G, "roadmap", "Road to market", "sandbox application March 2027; live test Sept 2027 to Aug 2028 in districts of Jeddah, Makkah and Riyadh, capped at 10,000 policies; graduation Q4 2028; national launch 2029", "target", "Insurance Authority sandbox framework; project plan")
 add(G, "scale", "Reach", f"six cities ({round(100 * cov['study_share'])}% of the population) to {cov['cities_100k']} cities of more than 100,000 people ({round(100 * cov['cities_100k_share'])}% of the population, {cov['cities_100k_regions']} of {cov['regions_total']} regions)", "measured", "census 2022 by city")
 
@@ -175,7 +179,9 @@ NUM = {
     "targets": {"y2029": 250000, "y2030": 500000, "maturity": 825000},
     "revenue_m": {"y2029": mil(POL["y2029"] * platj["fee_per_policy"], 2), "y2030": mil(POL["y2030"] * platj["fee_per_policy"]), "maturity": mil(POL["maturity"] * platj["fee_per_policy"])},
     "break_even": {"policies": int(round(be["y2029"], -3)), "share_of_tpl": round(100 * be["y2029"] / N.TPL_VEHICLES), "year": 2029, "max_deficit_m": abs(mil(res["sandbox"]))},
-    "sandbox_policies": 10000,
+    "sandbox_policies": 10000, "parity_checks": parity["checks"],
+    "variable_cost_per_policy": r1(var_cost), "contribution_per_policy": r2(contrib),
+    "fixed_cost_m": {k: mil(v) for k, v in FIXED.items()},
     "paid_total_m": round(soc["payouts_total"] / 1e6), "vehicles_paid": int(round(soc["vehicles_paid_total"], -2)), "vehicles_paid_per_year": int(round(soc["vehicles_paid_per_year"], -2)),
     "vehicles_2009": soc["vehicles_counted_2009"], "paid_2009_m": mil(soc["payout_if_all_covered_2009"]),
     "cities_100k": cov["cities_100k"], "cities_100k_share": round(100 * cov["cities_100k_share"]),
