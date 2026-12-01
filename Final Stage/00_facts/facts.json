@@ -527,6 +527,96 @@
    "status": "estimate",
    "source": "desk search of public sources",
    "say_ar": "لم نجد في المصادر العلنية حتى نوفمبر 2026 منتجاً بارامترياً للأفراد في السوق السعودي، ولا منتجاً يربط مؤشر مطر بوثيقة ضد الغير."
+  },
+  {
+   "id": "index_candidates",
+   "group": "H. Reserve for questions",
+   "label": "Reference events caught by each candidate index (of 78)",
+   "value": "24-hour total (current): 29; 6-hour: 22; 3-hour: 20; ERA5 daily: 9; CHIRPS daily: 6; 6-hour or 24-hour together: 31, not distinguishable from chance",
+   "status": "measured",
+   "source": "analysis/outputs/index_compare.csv",
+   "say_ar": null
+  },
+  {
+   "id": "price_options",
+   "group": "H. Reserve for questions",
+   "label": "Price under each design",
+   "value": "index only: SAR 75 (7 of 18 documented floods paid); raised thresholds: 60 (5 of 18, loses Jeddah 2009); with half payment near the threshold: 85; with the station route: 95 (8 of 18); with both: 100",
+   "status": "estimate",
+   "source": "analysis/outputs/price_options.csv",
+   "say_ar": null
+  },
+  {
+   "id": "loss_ratio_range",
+   "group": "H. Reserve for questions",
+   "label": "Loss ratio at SAR 75 if the damaged share is 1.5% or 6% instead of 3%",
+   "value": "20% and 82%",
+   "status": "estimate",
+   "source": "analysis/outputs/pricing.csv",
+   "say_ar": null
+  },
+  {
+   "id": "jeddah_makkah",
+   "group": "H. Reserve for questions",
+   "label": "Jeddah and Makkah together",
+   "value": "correlation 0.9 between the two cities' yearly maxima; both triggered in 24% of the years in the record",
+   "status": "measured",
+   "source": "analysis/outputs/copula_correlation.csv, jeddah_makkah_joint.csv",
+   "say_ar": null
+  },
+  {
+   "id": "stop_loss",
+   "group": "H. Reserve for questions",
+   "label": "Stop-loss reinsurance assumed",
+   "value": "pays yearly claims between 80% and 500% of premium; priced at 1.5 times its expected recovery",
+   "status": "assumption",
+   "source": "submitted file, Table 30; to be priced with a reinsurer",
+   "say_ar": null
+  },
+  {
+   "id": "fee_sensitivity",
+   "group": "H. Reserve for questions",
+   "label": "Break-even if the platform fee is lower than 15%",
+   "value": "at 12.5%: about 308,000 policies; at 10%: about 405,000",
+   "status": "estimate",
+   "source": "same cost assumptions as the break-even figure",
+   "say_ar": null
+  },
+  {
+   "id": "largest_insurer",
+   "group": "H. Reserve for questions",
+   "label": "Share of the largest motor insurer in motor premiums",
+   "value": "about 18%",
+   "status": "published",
+   "source": "Al-Eqtisadiah, 10 Sep 2026 (submitted file, section 13)",
+   "say_ar": null
+  },
+  {
+   "id": "sandbox_steps",
+   "group": "H. Reserve for questions",
+   "label": "Sandbox timetable in the Authority's framework",
+   "value": "review within 40 working days; set-up within 40 working days; live demonstration within 20 working days; live test up to one year, extendable",
+   "status": "published",
+   "source": "Insurance Authority, Insurance Regulatory Sandbox Framework",
+   "say_ar": null
+  },
+  {
+   "id": "design_basis_old",
+   "group": "H. Reserve for questions",
+   "label": "The same portfolio on the design probability of 20% (figures in the application form)",
+   "value": "loss ratio 32%; worst year in 200 SAR 55.2 million",
+   "status": "simulated",
+   "source": "analysis/outputs/portfolio_results.csv",
+   "say_ar": null
+  },
+  {
+   "id": "data_fields",
+   "group": "H. Reserve for questions",
+   "label": "Personal data kept",
+   "value": "four fields: national ID number, plate number, district, bank account; location once, at confirmation, with consent; stored inside the Kingdom",
+   "status": "design",
+   "source": "submitted file, section 11",
+   "say_ar": null
   }
  ]
 }

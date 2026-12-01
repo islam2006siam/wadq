@@ -83,6 +83,21 @@ It is written by `build_facts.py` from the analysis outputs; do not edit it by h
 | Sharia review of the two-condition payout | not done yet; there is a Sharia-compliant parametric precedent; review by the partner insurer's Sharia committee | target | submitted file, sections 3 and 16 |
 | What is new | we found no retail parametric product in the Saudi market in public sources up to November 2026, and none that ties a rain index to a third-party motor policy | estimate | desk search of public sources |
 
+## H. Reserve for questions
+
+| Fact | Value | Kind | Source |
+|---|---|---|---|
+| Reference events caught by each candidate index (of 78) | 24-hour total (current): 29; 6-hour: 22; 3-hour: 20; ERA5 daily: 9; CHIRPS daily: 6; 6-hour or 24-hour together: 31, not distinguishable from chance | measured from data | analysis/outputs/index_compare.csv |
+| Price under each design | index only: SAR 75 (7 of 18 documented floods paid); raised thresholds: 60 (5 of 18, loses Jeddah 2009); with half payment near the threshold: 85; with the station route: 95 (8 of 18); with both: 100 | estimate | analysis/outputs/price_options.csv |
+| Loss ratio at SAR 75 if the damaged share is 1.5% or 6% instead of 3% | 20% and 82% | estimate | analysis/outputs/pricing.csv |
+| Jeddah and Makkah together | correlation 0.9 between the two cities' yearly maxima; both triggered in 24% of the years in the record | measured from data | analysis/outputs/copula_correlation.csv, jeddah_makkah_joint.csv |
+| Stop-loss reinsurance assumed | pays yearly claims between 80% and 500% of premium; priced at 1.5 times its expected recovery | assumption | submitted file, Table 30; to be priced with a reinsurer |
+| Break-even if the platform fee is lower than 15% | at 12.5%: about 308,000 policies; at 10%: about 405,000 | estimate | same cost assumptions as the break-even figure |
+| Share of the largest motor insurer in motor premiums | about 18% | published | Al-Eqtisadiah, 10 Sep 2026 (submitted file, section 13) |
+| Sandbox timetable in the Authority's framework | review within 40 working days; set-up within 40 working days; live demonstration within 20 working days; live test up to one year, extendable | published | Insurance Authority, Insurance Regulatory Sandbox Framework |
+| The same portfolio on the design probability of 20% (figures in the application form) | loss ratio 32%; worst year in 200 SAR 55.2 million | simulation | analysis/outputs/portfolio_results.csv |
+| Personal data kept | four fields: national ID number, plate number, district, bank account; location once, at confirmation, with consent; stored inside the Kingdom | product rule | submitted file, section 11 |
+
 ## One way to say each sensitive point
 
 Use these Arabic sentences as they are, in every file and in the answers to questions.

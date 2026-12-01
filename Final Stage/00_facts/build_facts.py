@@ -133,6 +133,27 @@ add(G, "sharia", "Sharia review of the two-condition payout", "not done yet; the
 add(G, "novelty", "What is new", "we found no retail parametric product in the Saudi market in public sources up to November 2026, and none that ties a rain index to a third-party motor policy", "estimate", "desk search of public sources",
     "لم نجد في المصادر العلنية حتى نوفمبر 2026 منتجاً بارامترياً للأفراد في السوق السعودي، ولا منتجاً يربط مؤشر مطر بوثيقة ضد الغير.")
 
+# ------------------------------------------------------------------ H. kept ready for the judges' questions
+G = "H. Reserve for questions"
+hits = {k: v["total_hits"] for k, v in N.icmp.items()}
+popt = N.popt
+lr_lo, lr_hi = N.price_row(N.p_burn["basis"])[2], N.price_row(N.p_burn["basis"])[4]
+var_cost = platj["variable_cost_per_policy"]
+be_fee = {f: FIXED["y2029"] / (f * PRICE - var_cost) for f in (0.125, 0.10)}
+assert hits["P24"] == 29 and hits["P6"] == 22 and hits["P3"] == 20 and hits["ERA5"] == 9 and hits["CHIRPS"] == 6
+add(G, "index_candidates", "Reference events caught by each candidate index (of 78)", f"24-hour total (current): {hits['P24']}; 6-hour: {hits['P6']}; 3-hour: {hits['P3']}; ERA5 daily: {hits['ERA5']}; CHIRPS daily: {hits['CHIRPS']}; 6-hour or 24-hour together: {hits['P6+24']}, not distinguishable from chance",
+    "measured", "analysis/outputs/index_compare.csv")
+add(G, "price_options", "Price under each design", f"index only: SAR {popt['B_index']['price']} ({popt['B_index']['doc_floods_paid_in_full']} of 18 documented floods paid); raised thresholds: {popt['A_index']['price']} ({popt['A_index']['doc_floods_paid_in_full']} of 18, loses Jeddah 2009); with half payment near the threshold: {popt['B_near']['price']}; with the station route: {popt['B_station']['price']} ({popt['B_station']['doc_floods_paid_in_full']} of 18); with both: {popt['B_station_near']['price']}",
+    "estimate", "analysis/outputs/price_options.csv")
+add(G, "loss_ratio_range", "Loss ratio at SAR 75 if the damaged share is 1.5% or 6% instead of 3%", f"{lr_lo} and {lr_hi}", "estimate", "analysis/outputs/pricing.csv")
+add(G, "jeddah_makkah", "Jeddah and Makkah together", f"correlation {r2(N.cj)} between the two cities' yearly maxima; both triggered in {round(100 * float(N.jh['p_both']))}% of the years in the record", "measured", "analysis/outputs/copula_correlation.csv, jeddah_makkah_joint.csv")
+add(G, "stop_loss", "Stop-loss reinsurance assumed", "pays yearly claims between 80% and 500% of premium; priced at 1.5 times its expected recovery", "assumption", "submitted file, Table 30; to be priced with a reinsurer")
+add(G, "fee_sensitivity", "Break-even if the platform fee is lower than 15%", f"at 12.5%: about {round(be_fee[0.125], -3):,.0f} policies; at 10%: about {round(be_fee[0.10], -3):,.0f}", "estimate", "same cost assumptions as the break-even figure")
+add(G, "largest_insurer", "Share of the largest motor insurer in motor premiums", "about 18%", "published", "Al-Eqtisadiah, 10 Sep 2026 (submitted file, section 13)")
+add(G, "sandbox_steps", "Sandbox timetable in the Authority's framework", "review within 40 working days; set-up within 40 working days; live demonstration within 20 working days; live test up to one year, extendable", "published", "Insurance Authority, Insurance Regulatory Sandbox Framework")
+add(G, "design_basis_old", "The same portfolio on the design probability of 20% (figures in the application form)", f"loss ratio {round(100 * float(yg['lr']))}%; worst year in 200 SAR {mil(yg['var200'])} million", "simulated", "analysis/outputs/portfolio_results.csv")
+add(G, "data_fields", "Personal data kept", "four fields: national ID number, plate number, district, bank account; location once, at confirmation, with consent; stored inside the Kingdom", "design", "submitted file, section 11")
+
 # ------------------------------------------------------------------ the same figures as plain numbers, for the app and the deck
 NUM = {
     "price": PRICE, "per_month": round(N.PER_MONTH), "tiers": [1500, 5000, 10000], "multiple": [20, 133],
