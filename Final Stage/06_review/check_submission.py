@@ -83,6 +83,10 @@ if common(proto, p):
     if code: p.append("the flow check fails: run  npm run flow  in 02_prototype")
 if PROTOTYPE_AS == "html":
     item(1, "Prototype (working file)", proto if proto.exists() else None, p, "Prototype")
+    if video.exists():                                            # the video goes in too: the same field takes it if the form refuses .html
+        v = []; common(video, v)
+        name = "1_Prototype_Video" + ("" if not v else "_DRAFT") + ".mp4"; shutil.copy2(video, SUBMIT / name)
+        rows.append(("1b", "Prototype (short video, same field)", name, f"{video.stat().st_size / 1048576:.2f} MB", "READY. Upload it instead of the file above if the form refuses .html" if not v else "NOT READY: " + "; ".join(v)))
 else:
     item(1, "Prototype (short video)", video if video.exists() else None, p, "Prototype_Video")
 
@@ -128,7 +132,7 @@ audit = out.strip().splitlines()[-1] if out.strip() else "no output"
 lines = ["WADQ - FILES TO SUBMIT",
          "Insurance Hackathon 2026, pitch stage. Deadline: Saturday 5 December 2026, 12:20. Upload before 12:00.",
          f"This note was written by the checker on {datetime.now():%d %B %Y at %H:%M}. Run it again after any change.",
-         "", "THE FIVE FILES IN THIS FOLDER", "-----------------------------"]
+         "", "THE FILES IN THIS FOLDER", "------------------------"]
 for n, what, name, size, status in rows:
     lines += [f" {n}. {what}", f"      file:   {name}" + (f"   ({size})" if size != "-" else ""), f"      state:  {status}"]
 lines += ["", f" Ready to upload: {sum(ready.values())} of 5.",
@@ -140,7 +144,7 @@ note = "\n".join(lines) + (static.read_text(encoding="utf-8") if static.exists()
 
 print("Submission check, deadline Saturday 5 December 12:20 (upload by 12:00)\n")
 for n, what, name, size, status in rows:
-    print(f" {n}. {what:30s} {name:36s} {size:>8s}  {status}")
+    print(f" {str(n) + ".":4s}{what:36s} {name:36s} {size:>8s}  {status}")
 print(f"\n Numbers: {'OK - ' + audit if audit_ok else 'PROBLEM - run audit_numbers.py and read its list'}")
 print(f" Ready: {sum(ready.values())} of 5. The folder Final Stage/SUBMIT holds the five files and NOTE.txt; a file named DRAFT is not ready.")
 if not (STAGE / "02_prototype" / "BUILT_AT_EVENT.md").exists():
