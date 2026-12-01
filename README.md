@@ -52,5 +52,6 @@ built yet.
 ## Data
 
 NASA POWER (NASA Langley Research Center), NOAA GSOD, CHIRPS (Climate Hazards Center), ERA5 and IFS
-through Open-Meteo (Copernicus Climate Change Service information), Meteostat, Copernicus DEM, and the
+through Open-Meteo (Copernicus Climate Change Service information), Meteostat and its data providers
+(CC BY 4.0), Copernicus DEM, and the
 Saudi Census 2022. Each raw file is logged in `analysis/data/raw/MANIFEST.csv`.
