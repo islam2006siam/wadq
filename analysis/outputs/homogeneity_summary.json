@@ -1,0 +1,60 @@
+{
+  "pooled_power_share_before_2001": 0.0229230769230769,
+  "pooled_power_share_since_2001": 0.418847947761194,
+  "pooled_wet_days_before_2001": 116,
+  "pooled_wet_days_since_2001": 54,
+  "pooled_power_below_1mm_before_2001": 0.603448275862069,
+  "pooled_power_below_1mm_since_2001": 0.12962962962963,
+  "long_threshold_freq_before_2001": 0.15907895532585,
+  "long_threshold_freq_since_2001": 0.291316292673119,
+  "jeddah_mean_annual_max": {
+    "1981-2000": 9.1485,
+    "2001-2025": 20.1384
+  },
+  "makkah_mean_annual_max": {
+    "1981-2000": 8.1015,
+    "2001-2025": 18.2992
+  },
+  "dense_station_years": [
+    {
+      "city": "Jeddah",
+      "period": "1981-2000",
+      "N": 14
+    },
+    {
+      "city": "Jeddah",
+      "period": "2001-2025",
+      "N": 3
+    },
+    {
+      "city": "Riyadh",
+      "period": "1981-2000",
+      "N": 14
+    },
+    {
+      "city": "Riyadh",
+      "period": "2001-2025",
+      "N": 3
+    },
+    {
+      "city": "Madinah",
+      "period": "1981-2000",
+      "N": 14
+    },
+    {
+      "city": "Madinah",
+      "period": "2001-2025",
+      "N": 3
+    },
+    {
+      "city": "Dammam",
+      "period": "2001-2025",
+      "N": 3
+    },
+    {
+      "city": "Abha",
+      "period": "2001-2025",
+      "N": 5
+    }
+  ]
+}

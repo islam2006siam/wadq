@@ -1,0 +1,45 @@
+{
+  "price_recommended": 75,
+  "rule": "technical price of option B_index on the resampled historical years, rounded up to the next SAR 5",
+  "price_option": "B_index",
+  "price_option_label": "B: 5-year thresholds, index only",
+  "technical_price_option": 70.7047126517771,
+  "first_pass_price": 60,
+  "technical_price_design_basis": 57.6624223421171,
+  "technical_price_historical_basis": 70.7047126517771,
+  "form_price": 45,
+  "target_loss_ratio": 0.55,
+  "platform_fee": 0.15,
+  "basis": {
+    "policies": 250000,
+    "affected_share": 0.03,
+    "p_trigger": 0.2,
+    "share_cv": 1
+  },
+  "at_recommended_price": {
+    "expected_claims": 30.58067704,
+    "expected_recovery": 8.90554362,
+    "reinsurance_premium": 13.35831543,
+    "reinsurance_net_cost": 4.45277181,
+    "capital": 38.32486658,
+    "capital_cost": 3.832486658,
+    "risk_cost": 38.865935508,
+    "technical_price": 70.6653372872727,
+    "expected_loss_ratio": 0.407742360533333,
+    "platform_fee_sar": 11.25,
+    "insurer_remainder": 24.884064492
+  },
+  "historical_basis_at_recommended_price": {
+    "expected_claims": 30.58067704,
+    "expected_loss_ratio": 0.407742360533333,
+    "risk_cost": 38.865935508,
+    "risk_cost_ratio": 0.51821247344
+  },
+  "design_basis_at_recommended_price": {
+    "expected_claims": 24.22929078,
+    "expected_loss_ratio": 0.3230572104,
+    "risk_cost": 31.815109722,
+    "risk_cost_ratio": 0.42420146296
+  },
+  "price_basis_risk_cost_ratio": 0.51821247344
+}

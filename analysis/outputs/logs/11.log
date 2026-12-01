@@ -1,0 +1,79 @@
+Station cover (dense years):
+Key: <city>
+      city FALSE  TRUE
+    <char> <int> <int>
+1:    Abha     2    23
+2:  Dammam     1    24
+3:  Jeddah     1    24
+4: Madinah     1    24
+5:  Makkah     2    17
+6:  Riyadh     1    24
+
+Thresholds:
+Key: <city>
+      city CHIRPS  ERA5   P24    P3    P6
+    <char>  <num> <num> <num> <num> <num>
+1:    Abha   33.4 101.6  28.6  11.3  18.0
+2:  Dammam   18.5  27.7  28.7  13.8  19.0
+3:  Jeddah   18.5  27.7  31.0  12.4  19.2
+4: Madinah   12.5  17.4  23.1  11.8  15.4
+5:  Makkah   17.5  40.8  28.1  11.4  17.5
+6:  Riyadh   17.9  20.3  20.4   9.2  13.3
+     cand station_hits station_events doc_hits doc_events cand_events
+   <char>        <int>          <int>    <int>      <int>       <int>
+1:    P24           22             60        7         18          46
+2:     P6           18             60        4         18          39
+3:     P3           16             60        4         18          41
+4:  P6+24           24             60        7         18          49
+5:   ERA5            5             60        4         18          36
+6: CHIRPS            4             60        2         18          35
+   cand_events_with_station confirmed_heavy station_wet false_alarms   far
+                      <int>           <int>       <int>        <int> <num>
+1:                       37              20           4           13  0.35
+2:                       31              17           4           10  0.32
+3:                       31              14           6           11  0.35
+4:                       40              22           5           13  0.32
+5:                       30               5           5           20  0.67
+6:                       22               4          13            5  0.23
+    freq
+   <num>
+1: 0.255
+2: 0.196
+3: 0.227
+4: 0.265
+5: 0.202
+6: 0.225
+     cand only_candidate only_current  both neither  p_sign_test
+   <char>          <int>        <int> <int>   <int>        <num>
+1:     P6              2            9    20      47 6.542969e-02
+2:     P3              2           11    18      47 2.246094e-02
+3:  P6+24              2            0    29      47 5.000000e-01
+4:   ERA5              4           24     5      45 1.799911e-04
+5: CHIRPS              3           26     3      46 1.523644e-05
+List of 5
+ $ winner            : chr "P24"
+ $ best_by_hits      : chr "P6+24"
+ $ current_total_hits: int 29
+ $ best_total_hits   : int 31
+ $ reference_events  : int 78
+Key: <city, date, station_mm>
+       city       date station_mm CHIRPS   ERA5    P24     P3     P6  P6+24
+     <char>     <IDat>      <num> <lgcl> <lgcl> <lgcl> <lgcl> <lgcl> <lgcl>
+ 1:    Abha 2016-04-13      175.0  FALSE  FALSE   TRUE   TRUE   TRUE   TRUE
+ 2:    Abha 2017-02-14       59.9  FALSE  FALSE  FALSE  FALSE  FALSE  FALSE
+ 3:  Dammam 2017-02-16         NA   TRUE   TRUE  FALSE  FALSE  FALSE  FALSE
+ 4:  Dammam 2024-04-16        0.0  FALSE  FALSE   TRUE   TRUE   TRUE   TRUE
+ 5:  Jeddah 2009-11-25       70.1  FALSE  FALSE   TRUE  FALSE  FALSE   TRUE
+ 6:  Jeddah 2011-01-26       19.0  FALSE  FALSE  FALSE  FALSE  FALSE  FALSE
+ 7:  Jeddah 2015-11-17       10.9  FALSE  FALSE  FALSE  FALSE  FALSE  FALSE
+ 8:  Jeddah 2017-11-21        1.0  FALSE  FALSE  FALSE  FALSE  FALSE  FALSE
+ 9:  Jeddah 2022-11-24       86.1  FALSE  FALSE   TRUE   TRUE   TRUE   TRUE
+10:  Jeddah 2025-12-09         NA   TRUE  FALSE   TRUE  FALSE  FALSE   TRUE
+11: Madinah 2005-01-22        0.0  FALSE   TRUE   TRUE   TRUE   TRUE   TRUE
+12: Madinah 2019-01-28       27.9  FALSE   TRUE   TRUE  FALSE  FALSE   TRUE
+13: Madinah 2024-04-29        7.1  FALSE  FALSE  FALSE  FALSE  FALSE  FALSE
+14:  Makkah 2022-12-23         NA  FALSE   TRUE  FALSE  FALSE  FALSE  FALSE
+15:  Makkah 2023-08-22         NA  FALSE  FALSE  FALSE  FALSE  FALSE  FALSE
+16:  Makkah 2025-01-06         NA  FALSE  FALSE  FALSE  FALSE  FALSE  FALSE
+17:  Riyadh 2010-05-03       23.1  FALSE  FALSE  FALSE  FALSE  FALSE  FALSE
+18:  Riyadh 2013-11-16       21.1  FALSE  FALSE  FALSE  FALSE  FALSE  FALSE

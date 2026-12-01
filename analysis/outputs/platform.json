@@ -1,0 +1,13 @@
+{
+  "price": 75,
+  "fee": 0.15,
+  "fee_per_policy": 11.25,
+  "variable_cost_per_policy": 1.57652992256847,
+  "contribution_per_policy": 9.67347007743153,
+  "claims_per_policy": 0.00765299225684703,
+  "first_stage_in_profit": "y2030",
+  "breakeven_policies_at_2029_cost": 372151.872201362,
+  "breakeven_policies_at_2030_cost": 465189.840251703,
+  "tpl_share_at_breakeven_2030": 0.0563866473032367,
+  "cumulative_result_to_2030": -3148162.74115204
+}

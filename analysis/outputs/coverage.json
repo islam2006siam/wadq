@@ -1,0 +1,18 @@
+{
+  "source": "https://www.citypopulation.de/en/saudiarabia/cities/",
+  "census": "May 2022",
+  "national_population": 32175224,
+  "localities_listed": 113,
+  "smallest_listed": 19269,
+  "cities_100k": 29,
+  "cities_100k_population": 23710533,
+  "cities_100k_share": 0.736918972188041,
+  "cities_100k_regions": 12,
+  "regions_total": 13,
+  "study_cities": 6,
+  "study_population": 16155047,
+  "study_share": 0.502095867304607,
+  "study_regions": 5,
+  "study_ranks": [2, 3, 1, 4, 5, 16],
+  "study_share_of_100k": 0.681344742439995
+}

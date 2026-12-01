@@ -1,0 +1,33 @@
+event_id,date,cited_mm,cited_window,source,nature,metric,value_mm,share_of_cited,rp_own_record,triggered_5y
+JED-2009,2009-11-25,70,4 h (more than 70 mm),ERA5 grid (0.25°),modelled,calendar-day total,11.6,0.166,1.2,FALSE
+JED-2009,2009-11-25,70,4 h (more than 70 mm),ERA5 grid (0.25°),modelled,max 24 h rolling,11.6,0.166,,FALSE
+JED-2009,2009-11-25,70,4 h (more than 70 mm),ERA5 grid (0.25°),modelled,max 6 h rolling,9.9,0.141,,FALSE
+JED-2009,2009-11-25,70,4 h (more than 70 mm),NASA POWER (0.5°),modelled,calendar-day total,35.7,0.51,,FALSE
+JED-2009,2009-11-25,70,4 h (more than 70 mm),NASA POWER (0.5°),modelled,max 24 h rolling,37.2,0.532,6.9,TRUE
+JED-2009,2009-11-25,70,4 h (more than 70 mm),NASA POWER (0.5°),modelled,max 6 h rolling,17.6,0.252,4.3,FALSE
+JED-2009,2009-11-25,70,4 h (more than 70 mm),Station KAIA (Meteostat),observed,calendar-day total,,,,FALSE
+JED-2011,2011-01-26,,heaviest downpour in 17 years (no mm figure),ERA5 grid (0.25°),modelled,calendar-day total,6.4,,1.1,FALSE
+JED-2011,2011-01-26,,heaviest downpour in 17 years (no mm figure),ERA5 grid (0.25°),modelled,max 24 h rolling,6.4,,,FALSE
+JED-2011,2011-01-26,,heaviest downpour in 17 years (no mm figure),ERA5 grid (0.25°),modelled,max 6 h rolling,2.9,,,FALSE
+JED-2011,2011-01-26,,heaviest downpour in 17 years (no mm figure),NASA POWER (0.5°),modelled,calendar-day total,6.3,,,FALSE
+JED-2011,2011-01-26,,heaviest downpour in 17 years (no mm figure),NASA POWER (0.5°),modelled,max 24 h rolling,6.4,,1.2,FALSE
+JED-2011,2011-01-26,,heaviest downpour in 17 years (no mm figure),NASA POWER (0.5°),modelled,max 6 h rolling,4.2,,1.2,FALSE
+JED-2011,2011-01-26,,heaviest downpour in 17 years (no mm figure),Station KAIA (Meteostat),observed,calendar-day total,19.1,,1.5,FALSE
+JED-2022,2022-11-24,179,6 h,ERA5 grid (0.25°),modelled,calendar-day total,3.1,0.017,1,FALSE
+JED-2022,2022-11-24,179,6 h,ERA5 grid (0.25°),modelled,max 24 h rolling,4.3,0.024,,FALSE
+JED-2022,2022-11-24,179,6 h,ERA5 grid (0.25°),modelled,max 6 h rolling,2.2,0.012,,FALSE
+JED-2022,2022-11-24,179,6 h,NASA POWER (0.5°),modelled,calendar-day total,55.3,0.309,,FALSE
+JED-2022,2022-11-24,179,6 h,NASA POWER (0.5°),modelled,max 24 h rolling,62.2,0.348,19.3,TRUE
+JED-2022,2022-11-24,179,6 h,NASA POWER (0.5°),modelled,max 6 h rolling,21.6,0.121,6.3,TRUE
+JED-2022,2022-11-24,179,6 h,Station KAIA (Meteostat),observed,calendar-day total,13.8,0.077,1.3,FALSE
+JED-2022,2022-11-24,179,6 h,"ECMWF IFS 9 km, city centre",modelled,calendar-day total,1.4,0.008,,FALSE
+JED-2022,2022-11-24,179,6 h,"ECMWF IFS 9 km, wettest of 6 points",modelled,calendar-day total,3.1,0.017,,FALSE
+JED-2025,2025-12-09,135,event total,ERA5 grid (0.25°),modelled,calendar-day total,2.7,0.02,1,FALSE
+JED-2025,2025-12-09,135,event total,ERA5 grid (0.25°),modelled,max 24 h rolling,2.9,0.021,,FALSE
+JED-2025,2025-12-09,135,event total,ERA5 grid (0.25°),modelled,max 6 h rolling,1.4,0.01,,FALSE
+JED-2025,2025-12-09,135,event total,NASA POWER (0.5°),modelled,calendar-day total,45.2,0.335,,FALSE
+JED-2025,2025-12-09,135,event total,NASA POWER (0.5°),modelled,max 24 h rolling,48.8,0.361,11.6,TRUE
+JED-2025,2025-12-09,135,event total,NASA POWER (0.5°),modelled,max 6 h rolling,18.6,0.137,4.7,FALSE
+JED-2025,2025-12-09,135,event total,Station KAIA (Meteostat),observed,calendar-day total,40.6,0.301,3.4,FALSE
+JED-2025,2025-12-09,135,event total,"ECMWF IFS 9 km, city centre",modelled,calendar-day total,27.4,0.203,,FALSE
+JED-2025,2025-12-09,135,event total,"ECMWF IFS 9 km, wettest of 6 points",modelled,calendar-day total,28.4,0.21,,FALSE

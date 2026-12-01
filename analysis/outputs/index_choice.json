@@ -1,0 +1,24 @@
+{
+  "rule": "Most documented events triggered at the 5-year level on own record; ties -> longer record",
+  "chosen": "NASA POWER (0.5°)",
+  "chosen_metric": "max 24 h rolling",
+  "chosen_code": "POWER",
+  "scores": [
+    {
+      "source": "NASA POWER (0.5°)",
+      "metric": "max 24 h rolling",
+      "hits": 3,
+      "events": 4,
+      "median_share": 0.361,
+      "record_years": 25
+    },
+    {
+      "source": "ERA5 grid (0.25°)",
+      "metric": "calendar-day total",
+      "hits": 0,
+      "events": 4,
+      "median_share": 0.02,
+      "record_years": 86
+    }
+  ]
+}

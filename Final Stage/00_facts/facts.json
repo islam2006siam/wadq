@@ -1,0 +1,532 @@
+{
+ "built_from": "v2/analysis/outputs via docx_build/wadq_numbers.py",
+ "numbers": {
+  "price": 75,
+  "per_month": 6,
+  "tiers": [
+   1500,
+   5000,
+   10000
+  ],
+  "multiple": [
+   20,
+   133
+  ],
+  "confirm_hours": 72,
+  "payout_target_minutes": 60,
+  "decision_seconds_max": 0.13,
+  "insured_vehicles": 11000000.0,
+  "tpl_share": 0.75,
+  "tpl_vehicles": 8250000.0,
+  "thresholds": {
+   "Jeddah": 31.0,
+   "Makkah": 28.1,
+   "Riyadh": 20.4,
+   "Madinah": 23.1,
+   "Dammam": 28.7,
+   "Abha": 28.6
+  },
+  "years": 25,
+  "cities": 6,
+  "population_m": 16.2,
+  "population_share": 50,
+  "hours": 1314864,
+  "events": 46,
+  "years_any_trigger": 19,
+  "tests": 24,
+  "tests_failed": 0,
+  "jeddah_years": 7,
+  "jeddah_mm": {
+   "JED-2009": 37.2,
+   "JED-2011": 6.4,
+   "JED-2022": 62.2,
+   "JED-2025": 48.8
+  },
+  "index": {
+   "doc_hits": 7,
+   "doc_events": 18,
+   "station_hits": 22,
+   "station_events": 60,
+   "total_hits": 29,
+   "total_events": 78,
+   "dry_station": 13,
+   "events_with_station": 37
+  },
+  "trigger_frequency": 25.5,
+  "design_frequency": 20,
+  "pure_premium": 30.6,
+  "technical_price": 70.7,
+  "loss_ratio": 41,
+  "damage_share": 3,
+  "mean_payout": 4000,
+  "portfolio": {
+   "policies": 250000,
+   "premium_m": 18.75,
+   "expected_claims_m": 7.67,
+   "var200_m": 60.6,
+   "var200_net_m": 15.0
+  },
+  "unit_economics": {
+   "claims_net_of_recovery": 21.7,
+   "reinsurance_premium": 13.4,
+   "capital_cost": 3.8,
+   "platform_fee": 11.25,
+   "insurer_remainder": 24.9
+  },
+  "worst_year": {
+   "year": 2005,
+   "payout_m": 26.8,
+   "share_of_premium": 143,
+   "years_above_100": 3
+  },
+  "market_m": 619,
+  "fee_share": 15,
+  "fee_per_policy": 11.25,
+  "targets": {
+   "y2029": 250000,
+   "y2030": 500000,
+   "maturity": 825000
+  },
+  "revenue_m": {
+   "y2029": 2.81,
+   "y2030": 5.6,
+   "maturity": 9.3
+  },
+  "break_even": {
+   "policies": 248000,
+   "share_of_tpl": 3,
+   "year": 2029,
+   "max_deficit_m": 0.9
+  },
+  "sandbox_policies": 10000,
+  "paid_total_m": 191,
+  "vehicles_paid": 47800,
+  "vehicles_paid_per_year": 1900,
+  "vehicles_2009": 8888,
+  "paid_2009_m": 35.6,
+  "cities_100k": 29,
+  "cities_100k_share": 74,
+  "complaints_motor": 12.4,
+  "complaints_target": 5
+ },
+ "facts": [
+  {
+   "id": "insured_vehicles_2025",
+   "group": "A. Problem",
+   "label": "Insured vehicles in 2025",
+   "value": "11.0 million",
+   "status": "published",
+   "source": "Insurance Authority, Saudi Insurance Market Report 2025",
+   "say_ar": null
+  },
+  {
+   "id": "tpl_only",
+   "group": "A. Problem",
+   "label": "Insured for third-party liability only",
+   "value": "about 75%, about 8.25 million vehicles",
+   "status": "estimate",
+   "source": "11.0 million x 75%, from the same report",
+   "say_ar": "نحو 8.25 مليون مركبة مؤمَّنة ضد الغير فقط (تقدير: 11.0 مليون × 75%)"
+  },
+  {
+   "id": "tpl_no_rain",
+   "group": "A. Problem",
+   "label": "Third-party cover does not pay for rain or flood damage to the owner's car",
+   "value": "not covered; comprehensive only",
+   "status": "published",
+   "source": "Okaz; Al-Madina (natural catastrophes compulsory in comprehensive since Jan 2018)",
+   "say_ar": null
+  },
+  {
+   "id": "jeddah_2022",
+   "group": "A. Problem",
+   "label": "Jeddah, 24 Nov 2022",
+   "value": "179 mm in six hours, the highest on record",
+   "status": "published",
+   "source": "Saudi Gazette, 11 Dec 2025",
+   "say_ar": null
+  },
+  {
+   "id": "jeddah_2025",
+   "group": "A. Problem",
+   "label": "Jeddah, 9 Dec 2025",
+   "value": "135 mm",
+   "status": "published",
+   "source": "Saudi Gazette, 11 Dec 2025",
+   "say_ar": null
+  },
+  {
+   "id": "vehicles_2009",
+   "group": "A. Problem",
+   "label": "Vehicles counted by Civil Defense within two weeks of the 2009 Jeddah flood",
+   "value": "8,888",
+   "status": "published",
+   "source": "Al-Eqtisadiah, 10 Dec 2009",
+   "say_ar": null
+  },
+  {
+   "id": "vehicles_2009_2011",
+   "group": "A. Problem",
+   "label": "Vehicles damaged in the Jeddah floods of 2009 and 2011",
+   "value": "more than 17,000",
+   "status": "published",
+   "source": "submitted file, Table 2 (check the source before putting it on a slide)",
+   "say_ar": null
+  },
+  {
+   "id": "uae_2024",
+   "group": "A. Problem",
+   "label": "Vehicles damaged in the UAE floods of April 2024",
+   "value": "30,000 to 50,000; only comprehensive holders were paid",
+   "status": "published",
+   "source": "Global Reinsurance / AGBI",
+   "say_ar": null
+  },
+  {
+   "id": "complaints_2025",
+   "group": "A. Problem",
+   "label": "Insurance complaints in 2025",
+   "value": "more than 440,000; 76% about claims; motor 12.4 per 10,000 insured",
+   "status": "published",
+   "source": "Insurance Authority, Market Report 2025",
+   "say_ar": null
+  },
+  {
+   "id": "jeddah_threshold_years",
+   "group": "A. Problem",
+   "label": "Years since 2001 in which Jeddah's index reached the five-year threshold",
+   "value": "7 of 25",
+   "status": "measured",
+   "source": "analysis/outputs/trigger_frequency.csv",
+   "say_ar": "بلغ مطر جدة عتبة «مرة كل خمس سنوات» في 7 سنوات من 25 منذ 2001"
+  },
+  {
+   "id": "two_conditions",
+   "group": "B. Product",
+   "label": "Payment needs two conditions together",
+   "value": "rain index reaches the district threshold over a rolling 24 hours, AND two photos of the car within 72 hours",
+   "status": "design",
+   "source": "product rules (wadq_engine.R)",
+   "say_ar": null
+  },
+  {
+   "id": "tiers",
+   "group": "B. Product",
+   "label": "Fixed payout by the visible water line",
+   "value": "SAR 1,500 above the door sill; 5,000 above the air intake; 10,000 full submersion or swept away",
+   "status": "design",
+   "source": "product rules; first proposal, to be calibrated on claims",
+   "say_ar": null
+  },
+  {
+   "id": "price",
+   "group": "B. Product",
+   "label": "Proposed price",
+   "value": "SAR 75 a year, about SAR 6 a month",
+   "status": "estimate",
+   "source": "analysis/outputs/price.json (technical price 70.7)",
+   "say_ar": "نحو 75 ريالاً في السنة، أي نحو 6 ريالات في الشهر (تقدير)"
+  },
+  {
+   "id": "multiple",
+   "group": "B. Product",
+   "label": "Payout as a multiple of the yearly price",
+   "value": "20 to 133 times",
+   "status": "estimate",
+   "source": "1,500/75 and 10,000/75",
+   "say_ar": null
+  },
+  {
+   "id": "thresholds_mm",
+   "group": "B. Product",
+   "label": "Five-year threshold by city, mm in 24 hours",
+   "value": {
+    "جدة": 31.0,
+    "مكة المكرمة": 28.1,
+    "الرياض": 20.4,
+    "المدينة المنورة": 23.1,
+    "الدمام": 28.7,
+    "أبها": 28.6
+   },
+   "status": "measured",
+   "source": "extreme-value fit on NASA POWER hourly, 2001-2025 (return_levels.csv)",
+   "say_ar": null
+  },
+  {
+   "id": "decision_seconds",
+   "group": "B. Product",
+   "label": "Time the engine takes from reading to payment order",
+   "value": "under one second (slowest replay 0.13 s)",
+   "status": "measured",
+   "source": "analysis/outputs/replay_summary.csv",
+   "say_ar": null
+  },
+  {
+   "id": "payout_time",
+   "group": "B. Product",
+   "label": "Time from damage confirmation to money",
+   "value": "target: under 60 minutes",
+   "status": "target",
+   "source": "project target (Table 8 of the submitted file)",
+   "say_ar": "خلال دقائق، وبحد أقصى ساعة من تأكيد الضرر"
+  },
+  {
+   "id": "data",
+   "group": "C. Evidence",
+   "label": "Rain data behind every result",
+   "value": "25 years of hourly data (2001-2025), six cities, 16.2 million people = 50% of the population",
+   "status": "measured",
+   "source": "NASA POWER hourly; census 2022",
+   "say_ar": null
+  },
+  {
+   "id": "hours_events",
+   "group": "C. Evidence",
+   "label": "Whole record through the engine",
+   "value": "1,314,864 hours, 46 trigger events; at least one city triggered in 19 of 25 years",
+   "status": "measured",
+   "source": "analysis/outputs/engine_backtest.csv",
+   "say_ar": null
+  },
+  {
+   "id": "tests",
+   "group": "C. Evidence",
+   "label": "Automated checks of the engine",
+   "value": "24 checks, 0 failed (re-run 1 Dec 2026)",
+   "status": "measured",
+   "source": "analysis/tests/test_engine.R",
+   "say_ar": null
+  },
+  {
+   "id": "jeddah_replay",
+   "group": "C. Evidence",
+   "label": "Four documented Jeddah floods replayed",
+   "value": "trigger fired in 3 (2009: 37.2 mm, 2022: 62.2 mm, 2025: 48.8 mm against a threshold of 31.0 mm); missed 2011 (6.4 mm)",
+   "status": "measured",
+   "source": "analysis/outputs/reality_check.csv",
+   "say_ar": null
+  },
+  {
+   "id": "index_compare",
+   "group": "C. Evidence",
+   "label": "Six candidate indexes against an independent reference",
+   "value": "current index caught 29 of 78 events: 22 of 60 heavy station days and 7 of 18 documented floods; more than any other single candidate",
+   "status": "measured",
+   "source": "analysis/outputs/index_compare.csv",
+   "say_ar": "التقط المؤشر ثلاثة من سيول جدة الأربعة الموثقة، و7 من 18 سيلاً موثقاً في المدن الست. هو أفضل مؤشر مجاني من ستة اختبرناها، ولا يكفي للتشغيل الفعلي، ولذلك نطلب رادار المركز الوطني للأرصاد ومحطاته."
+  },
+  {
+   "id": "trigger_frequency",
+   "group": "C. Evidence",
+   "label": "How often the trigger fired in the record",
+   "value": "25.5% of years (95% interval 15% to 37%), against 20% by design",
+   "status": "measured",
+   "source": "analysis/outputs/burn_summary.json",
+   "say_ar": null
+  },
+  {
+   "id": "district_thresholds",
+   "group": "C. Evidence",
+   "label": "Thresholds inside Jeddah",
+   "value": "26.3 to 37.0 mm across 49 cells of about 5 km",
+   "status": "estimate",
+   "source": "analysis/outputs/district.json (shows the method works by district; not for live use)",
+   "say_ar": null
+  },
+  {
+   "id": "pure_premium",
+   "group": "D. Price and risk (price basis: observed frequency 25.5%)",
+   "label": "Expected claims per policy",
+   "value": "SAR 30.6 = 25.5% x 3% x SAR 4,000",
+   "status": "estimate",
+   "source": "analysis/outputs/price.json",
+   "say_ar": null
+  },
+  {
+   "id": "technical_price",
+   "group": "D. Price and risk (price basis: observed frequency 25.5%)",
+   "label": "Technical price",
+   "value": "SAR 70.7, rounded up to 75",
+   "status": "estimate",
+   "source": "analysis/outputs/price.json",
+   "say_ar": null
+  },
+  {
+   "id": "loss_ratio",
+   "group": "D. Price and risk (price basis: observed frequency 25.5%)",
+   "label": "Expected loss ratio at SAR 75",
+   "value": "41%",
+   "status": "estimate",
+   "source": "analysis/outputs/price.json",
+   "say_ar": "معدل الخسارة المتوقع 41% بسعر 75 ريالاً (تقدير بافتراض تضرر 3% من المركبات عند تحقق المحفّز)"
+  },
+  {
+   "id": "portfolio_250k",
+   "group": "D. Price and risk (price basis: observed frequency 25.5%)",
+   "label": "Portfolio of 250,000 policies, one year",
+   "value": "premium SAR 18.75 million; expected claims 7.67 million; worst year in 200: 60.6 million, cut to 15.0 million by stop-loss reinsurance",
+   "status": "simulated",
+   "source": "analysis/outputs/portfolio_results.csv (100,000 simulated years, historical years resampled)",
+   "say_ar": "إعادة تأمين وقف الخسارة تخفض خسارة «1 في 200» من 60.6 إلى 15.0 مليون ريال لمحفظة 250 ألف وثيقة"
+  },
+  {
+   "id": "unit_economics",
+   "group": "D. Price and risk (price basis: observed frequency 25.5%)",
+   "label": "Where each SAR 75 goes",
+   "value": {
+    "claims after reinsurance recovery": 21.7,
+    "reinsurance premium": 13.4,
+    "cost of capital": 3.8,
+    "Wadq platform fee": 11.25,
+    "insurer's expenses, commission and margin": 24.9
+   },
+   "status": "estimate",
+   "source": "analysis/outputs/price.json",
+   "say_ar": null
+  },
+  {
+   "id": "worst_year",
+   "group": "D. Price and risk (price basis: observed frequency 25.5%)",
+   "label": "Worst year in the record for 250,000 policies",
+   "value": "2005: SAR 26.8 million, 143% of premium; 3 years above 100%",
+   "status": "measured",
+   "source": "analysis/outputs/burn_summary.json",
+   "say_ar": null
+  },
+  {
+   "id": "damage_share",
+   "group": "D. Price and risk (price basis: observed frequency 25.5%)",
+   "label": "Share of insured vehicles damaged when the trigger fires",
+   "value": "3% (scenarios 1.5% and 6%)",
+   "status": "assumption",
+   "source": "guided by UAE insurers expecting claims on 2-3% of motor policies after April 2024",
+   "say_ar": null
+  },
+  {
+   "id": "market_total",
+   "group": "E. Market and business model",
+   "label": "Whole market",
+   "value": "8.25 million vehicles x SAR 75 = about SAR 619 million a year",
+   "status": "estimate",
+   "source": "price x third-party-only vehicles",
+   "say_ar": null
+  },
+  {
+   "id": "targets",
+   "group": "E. Market and business model",
+   "label": "Policy targets",
+   "value": "250,000 by end of 2029 (SAR 18.75 million premium); 500,000 by end of 2030 (37.5 million); 825,000 at maturity (61.9 million)",
+   "status": "target",
+   "source": "project targets",
+   "say_ar": null
+  },
+  {
+   "id": "platform_fee",
+   "group": "E. Market and business model",
+   "label": "Wadq's revenue",
+   "value": "15% of premium = SAR 11.25 a policy: SAR 2.81 million in 2029, 5.6 in 2030, 9.3 at maturity",
+   "status": "assumption",
+   "source": "fee rate is an assumption; arithmetic from price.json",
+   "say_ar": null
+  },
+  {
+   "id": "break_even",
+   "group": "E. Market and business model",
+   "label": "Platform break-even on the rain add-on alone",
+   "value": "about 248,000 policies, about 3% of third-party vehicles, reached in 2029; largest yearly deficit about SAR 0.9 million, in the sandbox year",
+   "status": "estimate",
+   "source": "contribution SAR 9.67 a policy (platform.json); fixed costs SAR 1.0 / 2.4 / 4.5 / 5.5 million by stage, as in Table 26 of the submitted file (all cost figures are assumptions)",
+   "say_ar": "تغطي المنصة تكاليفها عند نحو 248,000 وثيقة، أي نحو 3% من مركبات ضد الغير، وهو مستهدف 2029 (تقدير؛ أرقام التكلفة افتراضات)"
+  },
+  {
+   "id": "roadmap",
+   "group": "E. Market and business model",
+   "label": "Road to market",
+   "value": "sandbox application March 2027; live test Sept 2027 to Aug 2028 in districts of Jeddah, Makkah and Riyadh, capped at 10,000 policies; graduation Q4 2028; national launch 2029",
+   "status": "target",
+   "source": "Insurance Authority sandbox framework; project plan",
+   "say_ar": null
+  },
+  {
+   "id": "scale",
+   "group": "E. Market and business model",
+   "label": "Reach",
+   "value": "six cities (50% of the population) to 29 cities of more than 100,000 people (74% of the population, 12 of 13 regions)",
+   "status": "measured",
+   "source": "census 2022 by city",
+   "say_ar": null
+  },
+  {
+   "id": "paid_2001_2025",
+   "group": "F. Impact",
+   "label": "Had the product existed 2001-2025 for 250,000 policies",
+   "value": "about SAR 191 million paid to about 47,800 vehicle owners, about 1,900 a year",
+   "status": "estimate",
+   "source": "analysis/outputs/society.json",
+   "say_ar": null
+  },
+  {
+   "id": "paid_2009",
+   "group": "F. Impact",
+   "label": "Had the 8,888 vehicles of 2009 been covered",
+   "value": "about SAR 35.6 million, within hours",
+   "status": "estimate",
+   "source": "8,888 x average SAR 4,000",
+   "say_ar": null
+  },
+  {
+   "id": "kpi",
+   "group": "F. Impact",
+   "label": "Service targets",
+   "value": "complaints under 5 per 10,000 policies (motor today: 12.4); report to the Authority within 24 hours of each event",
+   "status": "target",
+   "source": "project targets",
+   "say_ar": null
+  },
+  {
+   "id": "strategy",
+   "group": "F. Impact",
+   "label": "National strategy targets served",
+   "value": "16 million insured vehicles and 3.6% of non-oil GDP by 2030",
+   "status": "published",
+   "source": "Insurance Authority, National Insurance Sector Strategy",
+   "say_ar": null
+  },
+  {
+   "id": "index_misses",
+   "group": "G. Limits we state ourselves",
+   "label": "What the free index misses",
+   "value": "11 of 18 documented floods (61%) and 38 of 60 heavy station days (63%); in 13 of 37 of its events the station stayed dry",
+   "status": "measured",
+   "source": "analysis/outputs/index_compare.csv",
+   "say_ar": null
+  },
+  {
+   "id": "photo_check",
+   "group": "G. Limits we state ourselves",
+   "label": "Photo check in the prototype",
+   "value": "a demonstration; detection of forged photos is simulated",
+   "status": "design",
+   "source": "prototype scope (Table 23 of the submitted file)",
+   "say_ar": null
+  },
+  {
+   "id": "sharia",
+   "group": "G. Limits we state ourselves",
+   "label": "Sharia review of the two-condition payout",
+   "value": "not done yet; there is a Sharia-compliant parametric precedent; review by the partner insurer's Sharia committee",
+   "status": "target",
+   "source": "submitted file, sections 3 and 16",
+   "say_ar": null
+  },
+  {
+   "id": "novelty",
+   "group": "G. Limits we state ourselves",
+   "label": "What is new",
+   "value": "we found no retail parametric product in the Saudi market in public sources up to November 2026, and none that ties a rain index to a third-party motor policy",
+   "status": "estimate",
+   "source": "desk search of public sources",
+   "say_ar": "لم نجد في المصادر العلنية حتى نوفمبر 2026 منتجاً بارامترياً للأفراد في السوق السعودي، ولا منتجاً يربط مؤشر مطر بوثيقة ضد الغير."
+  }
+ ]
+}

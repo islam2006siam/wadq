@@ -1,0 +1,12 @@
+{
+  "name": "wadq-prototype",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Wadq: hybrid parametric rain cover for third-party motor policies. Browser prototype and trigger engine.",
+  "scripts": {
+    "test": "node --test tests/engine.test.mjs",
+    "check": "node tests/check_against_r.mjs",
+    "data": "node tools/build_data.mjs",
+    "build": "node tools/build_app.mjs"
+  }
+}

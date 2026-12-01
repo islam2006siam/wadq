@@ -1,0 +1,20 @@
+{
+  "heavy_threshold_mm": 20,
+  "ifs_days": 3287,
+  "days_any_point_heavy": 19,
+  "days_all_points_heavy": 2,
+  "share_all_given_any": 0.105263157894737,
+  "mean_cooccurrence_offdiag": 0.528095238095238,
+  "station_wet_mm": 10,
+  "station_dry_mm": 5,
+  "station_heavy_mm": 25,
+  "station_index_total": {
+    "dense_years": 21,
+    "index_events": 17,
+    "station_wet": 10,
+    "station_dry": 5,
+    "station_heavy_events": 7,
+    "index_also": 2
+  },
+  "stations_with_dense_years": 5
+}

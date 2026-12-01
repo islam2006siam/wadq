@@ -1,0 +1,2 @@
+# Keep every file byte for byte as it was written: the data files and the ledgers are reference outputs.
+* -text

@@ -1,0 +1,376 @@
+{
+ "run": "2026-12-01T17:42:55.151Z",
+ "engine": "1.0.0 (port of wadq_engine.R)",
+ "hours": 1314864,
+ "events": 46,
+ "ledger_records_compared": 24,
+ "checks": 73,
+ "failed": 0,
+ "detail": [
+  {
+   "name": "JED-2009: trigger decision",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "JED-2009: highest 24 h total",
+   "ok": true,
+   "detail": "37.23 vs 37.23"
+  },
+  {
+   "name": "JED-2009: trigger time",
+   "ok": true,
+   "detail": "2009-11-25 15:00 vs 2009-11-25 15:00"
+  },
+  {
+   "name": "JED-2009: approved claims",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "JED-2009: amount paid",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "JED-2009: R ledger passes the browser hash check",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "JED-2009: ledger length",
+   "ok": true,
+   "detail": "8 vs 8"
+  },
+  {
+   "name": "JED-2009: every ledger record and hash identical to R",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "JED-2009: customer messages identical to R",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "JED-2011: trigger decision",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "JED-2011: highest 24 h total",
+   "ok": true,
+   "detail": "6.37 vs 6.37"
+  },
+  {
+   "name": "JED-2011: trigger time",
+   "ok": true,
+   "detail": "(none) vs (none)"
+  },
+  {
+   "name": "JED-2011: approved claims",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "JED-2011: amount paid",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "JED-2011: R ledger passes the browser hash check",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "JED-2011: ledger length",
+   "ok": true,
+   "detail": "0 vs 0"
+  },
+  {
+   "name": "JED-2011: every ledger record and hash identical to R",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "JED-2011: customer messages identical to R",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "JED-2022: trigger decision",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "JED-2022: highest 24 h total",
+   "ok": true,
+   "detail": "62.23 vs 62.23"
+  },
+  {
+   "name": "JED-2022: trigger time",
+   "ok": true,
+   "detail": "2022-11-24 11:00 vs 2022-11-24 11:00"
+  },
+  {
+   "name": "JED-2022: approved claims",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "JED-2022: amount paid",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "JED-2022: R ledger passes the browser hash check",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "JED-2022: ledger length",
+   "ok": true,
+   "detail": "8 vs 8"
+  },
+  {
+   "name": "JED-2022: every ledger record and hash identical to R",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "JED-2022: customer messages identical to R",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "JED-2025: trigger decision",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "JED-2025: highest 24 h total",
+   "ok": true,
+   "detail": "48.77 vs 48.77"
+  },
+  {
+   "name": "JED-2025: trigger time",
+   "ok": true,
+   "detail": "2025-12-09 14:00 vs 2025-12-09 14:00"
+  },
+  {
+   "name": "JED-2025: approved claims",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "JED-2025: amount paid",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "JED-2025: R ledger passes the browser hash check",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "JED-2025: ledger length",
+   "ok": true,
+   "detail": "8 vs 8"
+  },
+  {
+   "name": "JED-2025: every ledger record and hash identical to R",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "JED-2025: customer messages identical to R",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Jeddah: hours read",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Jeddah: number of events",
+   "ok": true,
+   "detail": "8 vs 8"
+  },
+  {
+   "name": "Jeddah: years with a trigger",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Jeddah: hours above the threshold",
+   "ok": true,
+   "detail": "157 vs 157"
+  },
+  {
+   "name": "Jeddah: highest index",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Jeddah: every event time, index and peak identical to R",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Makkah: hours read",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Makkah: number of events",
+   "ok": true,
+   "detail": "8 vs 8"
+  },
+  {
+   "name": "Makkah: years with a trigger",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Makkah: hours above the threshold",
+   "ok": true,
+   "detail": "131 vs 131"
+  },
+  {
+   "name": "Makkah: highest index",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Makkah: every event time, index and peak identical to R",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Riyadh: hours read",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Riyadh: number of events",
+   "ok": true,
+   "detail": "6 vs 6"
+  },
+  {
+   "name": "Riyadh: years with a trigger",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Riyadh: hours above the threshold",
+   "ok": true,
+   "detail": "112 vs 112"
+  },
+  {
+   "name": "Riyadh: highest index",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Riyadh: every event time, index and peak identical to R",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Madinah: hours read",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Madinah: number of events",
+   "ok": true,
+   "detail": "9 vs 9"
+  },
+  {
+   "name": "Madinah: years with a trigger",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Madinah: hours above the threshold",
+   "ok": true,
+   "detail": "189 vs 189"
+  },
+  {
+   "name": "Madinah: highest index",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Madinah: every event time, index and peak identical to R",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Dammam: hours read",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Dammam: number of events",
+   "ok": true,
+   "detail": "6 vs 6"
+  },
+  {
+   "name": "Dammam: years with a trigger",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Dammam: hours above the threshold",
+   "ok": true,
+   "detail": "113 vs 113"
+  },
+  {
+   "name": "Dammam: highest index",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Dammam: every event time, index and peak identical to R",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Abha: hours read",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Abha: number of events",
+   "ok": true,
+   "detail": "9 vs 9"
+  },
+  {
+   "name": "Abha: years with a trigger",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Abha: hours above the threshold",
+   "ok": true,
+   "detail": "199 vs 199"
+  },
+  {
+   "name": "Abha: highest index",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Abha: every event time, index and peak identical to R",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "all cities: 46 events in 1,314,864 hours",
+   "ok": true,
+   "detail": "46 events, 1314864 hours"
+  }
+ ]
+}

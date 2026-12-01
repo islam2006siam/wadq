@@ -1,0 +1,7 @@
+point,n_heavy_days,North (Obhur),Airport (KAIA),Centre (Al-Balad),East (Wadi corridor),South-east (Quwaizah),South (Al-Khumra)
+North (Obhur),8,1,0.75,0.62,0.38,0.38,0.5
+Airport (KAIA),10,0.6,1,0.5,0.5,0.3,0.2
+Centre (Al-Balad),10,0.5,0.5,1,0.6,0.6,0.6
+East (Wadi corridor),10,0.3,0.5,0.6,1,0.5,0.4
+South-east (Quwaizah),8,0.38,0.38,0.75,0.62,1,0.75
+South (Al-Khumra),7,0.57,0.29,0.86,0.57,0.86,1

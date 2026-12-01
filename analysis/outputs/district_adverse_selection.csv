@@ -1,0 +1,5 @@
+mix,mix_ar,mean_rel,affected_share,lr_one_price,lr_district_price,share_buyers_flood_history,price_needed_one_price
+Buyers spread evenly over the districts (as priced),المشترون موزعون بالتساوي على الأحياء (أساس التسعير),1,0.03,0.407742360533333,0.407742360533333,0.6,75
+Take-up proportional to the relativity,الإقبال متناسب مع معامل الحي,1.14931562249019,0.0344794686747057,0.468624664911987,0.409525308533348,0.75417661097852,86.1986716867641
+Take-up proportional to the relativity squared,الإقبال متناسب مع مربع معامل الحي,1.26940970485982,0.0380822911457947,0.517592109543466,0.411056590322088,0.865320282492876,95.2057278644867
+Buyers only in districts with a flood history,المشترون من الأحياء التي غمرتها السيول فقط,1.25696101829753,0.037708830548926,0.512516252699018,0.408922542047089,1,94.272076372315

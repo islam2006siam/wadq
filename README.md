@@ -1,0 +1,56 @@
+# Wadq · ودق
+
+**«يهطل المطر… فيصلك التعويض»**
+
+Wadq is a rain add-on for third-party motor policies in Saudi Arabia. It pays a fixed amount when two
+conditions are met together:
+
+1. heavy rain in the policyholder's area, measured by a neutral index (rainfall over a rolling 24 hours
+   reaches the area's five-year level);
+2. two photos of the car, taken in the app within 72 hours, that confirm the damage.
+
+The amount is set in advance by the visible water line: SAR 1,500, 5,000 or 10,000. A licensed insurer
+carries the risk; Wadq is the engine behind it that measures, prices, verifies and orders the payment.
+
+Insurance Hackathon 2026 (Insurance Authority), track 3: embedded and on-demand insurance.
+
+## What is in this repository
+
+| Folder | What it holds |
+|---|---|
+| `analysis/` | The R analysis: data download and processing, extreme-value thresholds, pricing, portfolio simulation, basis risk, index comparison, and the trigger engine (`R/wadq_engine.R`) with its tests. See `analysis/README.md`. |
+| `Final Stage/02_prototype/` | The browser prototype and the browser version of the engine, checked against the R engine. See its README. |
+| `Final Stage/00_facts/` | The fact sheet: every figure used in the pitch material, with its kind and source, built from the analysis outputs. |
+| `docx_build/wadq_numbers.py` | The module that reads the analysis outputs for the documents and the fact sheet. |
+
+## Try it
+
+- **Prototype:** open `Final Stage/02_prototype/dist/wadq.html` in a browser. One file, no internet needed.
+- **Engine tests (browser version):** in `Final Stage/02_prototype`, run `npm test` and `npm run check`.
+- **Engine tests (R):** in `analysis`, run `Rscript -e "testthat::test_file('tests/test_engine.R')"`.
+- **Whole analysis:** in `analysis`, run `Rscript R/run_all.R` (about two minutes on the saved data).
+
+## What the evidence says
+
+All figures below are in `Final Stage/00_facts/FACT_SHEET.md` with their sources.
+
+- 25 years of hourly rainfall (2001–2025) for six cities that hold half of the Kingdom's population.
+- The engine ran over all 1,314,864 hours: 46 trigger events.
+- Four documented Jeddah floods replayed: the trigger fired in three (2009, 2022, 2025) and missed one (2011).
+- Across the six cities the free index caught 7 of 18 documented floods. It is the best of six free
+  candidates tested, and it is not good enough for live operation. The live index needs the radar and
+  stations of the National Center for Meteorology.
+- Proposed price: about SAR 75 a year (estimate), with an expected loss ratio of 41% under the stated
+  assumptions.
+
+## What is real and what is simulated
+
+Rainfall, thresholds, the trigger rules and the ledger are real and run as shown. Policies and claims
+in the prototype are test inputs with no personal data. The photo check and the bank transfer are not
+built yet.
+
+## Data
+
+NASA POWER (NASA Langley Research Center), NOAA GSOD, CHIRPS (Climate Hazards Center), ERA5 and IFS
+through Open-Meteo (Copernicus Climate Change Service information), Meteostat, Copernicus DEM, and the
+Saudi Census 2022. Each raw file is logged in `analysis/data/raw/MANIFEST.csv`.

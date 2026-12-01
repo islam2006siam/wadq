@@ -1,0 +1,22 @@
+# Only the code, data and results of the project are tracked.
+# Everything else in this folder (documents, videos, forms, notes) stays on this computer.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/analysis/
+!/docx_build/
+/docx_build/*
+!/docx_build/wadq_numbers.py
+!/Final Stage/
+/Final Stage/*
+!/Final Stage/00_facts/
+!/Final Stage/02_prototype/
+
+# never tracked, wherever they are
+node_modules/
+__pycache__/
+*.pyc
+.Rhistory
+/analysis/outputs/log_run_all.txt
+/Final Stage/02_prototype/tests/shots/

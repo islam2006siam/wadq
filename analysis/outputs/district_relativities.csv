@@ -1,0 +1,26 @@
+district,district_ar,lat,lon,elev_m,nb_mean,relief_m,flood09,flood11,f_flood,f_relief,rel,affected_share,price_district,band
+Obhur North,أبحر الشمالية,21.78,39.1,3,2.5,0.5,FALSE,FALSE,1,1,0.597,0.0179,45,low
+Al-Hamdaniyah,الحمدانية,21.76,39.2,26,26,0,FALSE,FALSE,1,1,0.597,0.0179,45,low
+Al-Shati,الشاطئ,21.6,39.11,6,3.5,2.5,FALSE,FALSE,1,1,0.597,0.0179,45,low
+Al-Naeem,النعيم,21.63,39.15,4,6.9,-2.9,FALSE,FALSE,1,1.3,0.776,0.0233,60,low
+Al-Salamah,السلامة,21.59,39.15,8,7.2,0.8,FALSE,FALSE,1,1,0.597,0.0179,45,low
+Al-Rawdah,الروضة,21.57,39.15,8,8.2,-0.2,FALSE,FALSE,1,1,0.597,0.0179,45,low
+Al-Safa,الصفا,21.585,39.21,34,33,1,FALSE,FALSE,1,1,0.597,0.0179,45,low
+Al-Marwah,المروة,21.62,39.2,25,25.4,-0.4,FALSE,FALSE,1,1,0.597,0.0179,45,low
+Al-Nakheel,النخيل,21.632,39.216,36,35.1,0.9,FALSE,TRUE,2,1,1.193,0.0358,90,medium
+Al-Samer,السامر,21.6,39.24,47,48.6,-1.6,FALSE,TRUE,2,1.3,1.492,0.0447,110,high
+Al-Ajwad,الأجواد,21.61,39.27,63,74.2,-11.2,FALSE,TRUE,2,1.3,1.492,0.0447,110,high
+Al-Rehab,الرحاب,21.55,39.22,26,29.5,-3.5,FALSE,TRUE,2,1.3,1.492,0.0447,110,high
+Bani Malik,بني مالك,21.535,39.21,25,20.4,4.6,FALSE,TRUE,2,0.7,0.835,0.0251,65,medium
+Al-Sharafiyah,الشرفية,21.52,39.19,16,10.8,5.2,FALSE,TRUE,2,0.7,0.835,0.0251,65,medium
+Al-Balad,البلد,21.485,39.187,18,8.2,9.8,FALSE,FALSE,1,0.7,0.418,0.0125,30,low
+Al-Nasim,النسيم,21.511,39.234,39,30.1,8.9,TRUE,FALSE,2,0.7,0.835,0.0251,65,medium
+Al-Jamiah,الجامعة,21.49,39.25,38,37.2,0.8,TRUE,FALSE,2,1,1.193,0.0358,90,medium
+Ghulail,غليل,21.45,39.21,12,13,-1,TRUE,FALSE,2,1.3,1.492,0.0447,110,high
+Al-Mahjar,المحجر,21.43,39.22,15,13.5,1.5,TRUE,FALSE,2,1,1.193,0.0358,90,medium
+Quwaizah,قويزة,21.45,39.28,49,54.6,-5.6,TRUE,FALSE,2,1.3,1.492,0.0447,110,high
+Kilo 14,كيلو 14,21.45,39.31,70,78.8,-8.8,TRUE,FALSE,2,1.3,1.492,0.0447,110,high
+Al-Harazat,الحرازات,21.47,39.33,125,110.3,14.7,TRUE,FALSE,2,0.7,0.835,0.0251,65,medium
+Prince Fawaz,الأمير فواز,21.424,39.285,58,59.9,-1.9,TRUE,FALSE,2,1.3,1.492,0.0447,110,high
+Al-Sanabel,السنابل,21.39,39.27,31,34.2,-3.2,TRUE,FALSE,2,1.3,1.492,0.0447,110,high
+Al-Khumrah,الخمرة,21.36,39.22,8,11,-3,FALSE,FALSE,1,1.3,0.776,0.0233,60,low

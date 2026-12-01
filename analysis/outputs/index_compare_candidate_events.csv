@@ -1,0 +1,247 @@
+cand,city,date,station_mm,cls
+CHIRPS,Abha,2004-04-12,,no station data
+CHIRPS,Abha,2006-04-06,8.9,wet
+CHIRPS,Abha,2023-03-13,58.9,heavy
+CHIRPS,Abha,2025-08-24,14.2,wet
+CHIRPS,Dammam,2005-01-23,,no station data
+CHIRPS,Dammam,2011-01-18,198.1,heavy
+CHIRPS,Dammam,2014-01-10,8.6,wet
+CHIRPS,Dammam,2017-02-16,,no station data
+CHIRPS,Dammam,2023-01-04,,no station data
+CHIRPS,Dammam,2023-11-20,,no station data
+CHIRPS,Dammam,2024-02-11,,no station data
+CHIRPS,Jeddah,2008-01-19,0,dry
+CHIRPS,Jeddah,2009-12-22,7.1,wet
+CHIRPS,Jeddah,2011-01-14,39.9,heavy
+CHIRPS,Jeddah,2025-12-08,,no station data
+CHIRPS,Madinah,2012-11-18,16,wet
+CHIRPS,Madinah,2015-11-17,10.9,wet
+CHIRPS,Madinah,2017-11-20,23.9,wet
+CHIRPS,Madinah,2022-11-24,4.1,dry
+CHIRPS,Madinah,2023-01-03,32,heavy
+CHIRPS,Madinah,2024-03-29,,no station data
+CHIRPS,Makkah,2009-12-22,,no station data
+CHIRPS,Makkah,2011-01-14,20.1,wet
+CHIRPS,Makkah,2014-11-16,,no station data
+CHIRPS,Makkah,2022-11-24,,no station data
+CHIRPS,Makkah,2022-12-30,,no station data
+CHIRPS,Riyadh,2002-04-08,,no station data
+CHIRPS,Riyadh,2005-03-13,0,dry
+CHIRPS,Riyadh,2005-04-28,0,dry
+CHIRPS,Riyadh,2009-04-02,18,wet
+CHIRPS,Riyadh,2017-03-19,9.9,wet
+CHIRPS,Riyadh,2020-04-20,14.2,wet
+CHIRPS,Riyadh,2023-01-02,15,wet
+CHIRPS,Riyadh,2023-03-12,4.1,dry
+CHIRPS,Riyadh,2024-03-22,5.6,wet
+ERA5,Abha,2001-08-26,0,dry
+ERA5,Abha,2001-09-05,0,dry
+ERA5,Abha,2002-08-24,0,dry
+ERA5,Abha,2002-09-10,0,dry
+ERA5,Abha,2003-08-04,0,dry
+ERA5,Abha,2004-09-12,0,dry
+ERA5,Abha,2006-08-28,0,dry
+ERA5,Abha,2011-05-21,0,dry
+ERA5,Abha,2021-08-30,0,dry
+ERA5,Dammam,2013-11-19,63,heavy
+ERA5,Dammam,2015-11-25,52.1,heavy
+ERA5,Dammam,2017-02-17,,no station data
+ERA5,Dammam,2019-04-13,,no station data
+ERA5,Dammam,2025-12-16,,no station data
+ERA5,Jeddah,2002-01-06,0,dry
+ERA5,Jeddah,2003-11-10,,no station data
+ERA5,Jeddah,2005-01-22,0,dry
+ERA5,Jeddah,2018-11-15,2,dry
+ERA5,Madinah,2001-12-31,2,dry
+ERA5,Madinah,2005-01-22,0,dry
+ERA5,Madinah,2019-01-28,27.9,heavy
+ERA5,Madinah,2020-12-27,15,wet
+ERA5,Madinah,2022-04-27,4.1,dry
+ERA5,Madinah,2023-01-02,32,heavy
+ERA5,Makkah,2002-01-06,0,dry
+ERA5,Makkah,2003-11-10,0,dry
+ERA5,Makkah,2005-01-22,0,dry
+ERA5,Makkah,2016-04-12,0,dry
+ERA5,Makkah,2018-04-26,0,dry
+ERA5,Makkah,2022-12-23,,no station data
+ERA5,Riyadh,2006-12-16,117.1,heavy
+ERA5,Riyadh,2009-04-03,18,wet
+ERA5,Riyadh,2011-11-29,9.9,wet
+ERA5,Riyadh,2013-04-29,9.9,wet
+ERA5,Riyadh,2013-11-19,11.9,wet
+ERA5,Riyadh,2015-03-26,,no station data
+P24,Abha,2016-04-14,175,heavy
+P24,Abha,2017-02-17,68.1,heavy
+P24,Abha,2021-07-20,,no station data
+P24,Abha,2021-08-06,4.1,dry
+P24,Abha,2023-03-13,58.9,heavy
+P24,Abha,2023-06-12,4.1,dry
+P24,Abha,2024-03-31,,no station data
+P24,Abha,2024-08-24,6.1,wet
+P24,Abha,2025-08-23,14.2,wet
+P24,Dammam,2006-12-17,8.9,wet
+P24,Dammam,2007-02-07,70.1,heavy
+P24,Dammam,2014-01-06,91.9,heavy
+P24,Dammam,2015-11-25,52.1,heavy
+P24,Dammam,2023-04-13,0,dry
+P24,Dammam,2024-04-16,0,dry
+P24,Jeddah,2002-11-30,0,dry
+P24,Jeddah,2003-11-10,0,dry
+P24,Jeddah,2005-04-28,0,dry
+P24,Jeddah,2009-11-25,,no station data
+P24,Jeddah,2010-12-30,40.9,heavy
+P24,Jeddah,2022-11-24,86.1,heavy
+P24,Jeddah,2022-12-30,48,heavy
+P24,Jeddah,2025-12-09,,no station data
+P24,Madinah,2004-08-25,0,dry
+P24,Madinah,2005-01-22,0,dry
+P24,Madinah,2010-04-04,51.6,heavy
+P24,Madinah,2019-01-28,27.9,heavy
+P24,Madinah,2023-01-03,32,heavy
+P24,Madinah,2023-05-29,31,heavy
+P24,Madinah,2023-12-27,18,wet
+P24,Madinah,2024-03-29,,no station data
+P24,Madinah,2024-08-30,37.1,heavy
+P24,Makkah,2002-11-30,0,dry
+P24,Makkah,2003-11-10,0,dry
+P24,Makkah,2005-04-28,45,heavy
+P24,Makkah,2006-10-29,54.1,heavy
+P24,Makkah,2010-12-30,40.9,heavy
+P24,Makkah,2022-11-24,,no station data
+P24,Makkah,2022-12-30,,no station data
+P24,Makkah,2025-12-09,,no station data
+P24,Riyadh,2003-12-03,0,dry
+P24,Riyadh,2005-02-25,0,dry
+P24,Riyadh,2011-01-18,,no station data
+P24,Riyadh,2014-01-06,91.9,heavy
+P24,Riyadh,2016-11-26,26.9,heavy
+P24,Riyadh,2022-12-10,37.1,heavy
+P3,Abha,2010-08-03,,no station data
+P3,Abha,2013-05-01,45,heavy
+P3,Abha,2016-04-14,175,heavy
+P3,Abha,2021-07-20,,no station data
+P3,Abha,2021-08-06,4.1,dry
+P3,Abha,2023-05-24,7.1,wet
+P3,Abha,2023-06-12,4.1,dry
+P3,Abha,2024-03-31,,no station data
+P3,Abha,2024-08-24,6.1,wet
+P3,Abha,2025-08-22,14.2,wet
+P3,Dammam,2007-02-07,70.1,heavy
+P3,Dammam,2023-04-13,,no station data
+P3,Dammam,2024-04-16,,no station data
+P3,Jeddah,2002-11-30,0,dry
+P3,Jeddah,2003-11-10,,no station data
+P3,Jeddah,2005-04-28,0,dry
+P3,Jeddah,2010-12-30,40.9,heavy
+P3,Jeddah,2022-11-23,86.1,heavy
+P3,Jeddah,2022-12-30,48,heavy
+P3,Madinah,2004-08-25,0,dry
+P3,Madinah,2005-01-22,0,dry
+P3,Madinah,2010-04-04,51.6,heavy
+P3,Madinah,2011-11-29,,no station data
+P3,Madinah,2023-01-03,32,heavy
+P3,Madinah,2023-12-27,18,wet
+P3,Madinah,2024-08-30,37.1,heavy
+P3,Makkah,2002-11-30,0,dry
+P3,Makkah,2003-11-10,0,dry
+P3,Makkah,2005-04-28,45,heavy
+P3,Makkah,2006-10-29,54.1,heavy
+P3,Makkah,2010-12-30,40.9,heavy
+P3,Makkah,2022-11-23,,no station data
+P3,Makkah,2022-12-30,,no station data
+P3,Makkah,2024-08-29,,no station data
+P3,Riyadh,2003-12-03,0,dry
+P3,Riyadh,2004-01-17,0,dry
+P3,Riyadh,2005-02-25,0,dry
+P3,Riyadh,2014-01-06,91.9,heavy
+P3,Riyadh,2022-01-14,18,wet
+P3,Riyadh,2022-12-10,37.1,heavy
+P3,Riyadh,2025-03-22,16.5,wet
+P6,Abha,2013-05-01,45,heavy
+P6,Abha,2016-04-14,175,heavy
+P6,Abha,2017-02-17,68.1,heavy
+P6,Abha,2021-07-20,,no station data
+P6,Abha,2021-08-06,4.1,dry
+P6,Abha,2023-05-24,7.1,wet
+P6,Abha,2023-06-12,4.1,dry
+P6,Abha,2024-03-31,,no station data
+P6,Abha,2024-08-24,6.1,wet
+P6,Abha,2025-08-23,14.2,wet
+P6,Dammam,2007-02-07,70.1,heavy
+P6,Dammam,2015-11-25,52.1,heavy
+P6,Dammam,2023-04-13,,no station data
+P6,Dammam,2024-04-16,,no station data
+P6,Jeddah,2002-11-30,0,dry
+P6,Jeddah,2003-11-10,,no station data
+P6,Jeddah,2005-04-28,0,dry
+P6,Jeddah,2010-12-30,40.9,heavy
+P6,Jeddah,2022-11-24,86.1,heavy
+P6,Jeddah,2022-12-30,48,heavy
+P6,Jeddah,2023-12-23,38.1,heavy
+P6,Madinah,2004-08-25,0,dry
+P6,Madinah,2005-01-22,0,dry
+P6,Madinah,2010-04-04,51.6,heavy
+P6,Madinah,2023-01-03,32,heavy
+P6,Madinah,2023-12-27,18,wet
+P6,Madinah,2024-03-29,,no station data
+P6,Madinah,2024-08-30,37.1,heavy
+P6,Makkah,2002-11-30,0,dry
+P6,Makkah,2003-11-10,0,dry
+P6,Makkah,2005-04-28,45,heavy
+P6,Makkah,2006-10-29,54.1,heavy
+P6,Makkah,2010-12-30,40.9,heavy
+P6,Makkah,2022-11-24,,no station data
+P6,Makkah,2022-12-30,,no station data
+P6,Riyadh,2003-12-03,0,dry
+P6,Riyadh,2005-02-25,0,dry
+P6,Riyadh,2014-01-06,91.9,heavy
+P6,Riyadh,2022-12-10,37.1,heavy
+P6+24,Abha,2013-05-01,45,heavy
+P6+24,Abha,2016-04-14,175,heavy
+P6+24,Abha,2017-02-17,68.1,heavy
+P6+24,Abha,2021-07-20,,no station data
+P6+24,Abha,2021-08-06,4.1,dry
+P6+24,Abha,2023-03-13,58.9,heavy
+P6+24,Abha,2023-05-24,7.1,wet
+P6+24,Abha,2023-06-12,4.1,dry
+P6+24,Abha,2024-03-31,,no station data
+P6+24,Abha,2024-08-24,6.1,wet
+P6+24,Abha,2025-08-23,14.2,wet
+P6+24,Dammam,2006-12-17,8.9,wet
+P6+24,Dammam,2007-02-07,70.1,heavy
+P6+24,Dammam,2014-01-06,91.9,heavy
+P6+24,Dammam,2015-11-25,52.1,heavy
+P6+24,Dammam,2023-04-13,0,dry
+P6+24,Dammam,2024-04-16,0,dry
+P6+24,Jeddah,2002-11-30,0,dry
+P6+24,Jeddah,2003-11-10,0,dry
+P6+24,Jeddah,2005-04-28,0,dry
+P6+24,Jeddah,2009-11-25,,no station data
+P6+24,Jeddah,2010-12-30,40.9,heavy
+P6+24,Jeddah,2022-11-24,86.1,heavy
+P6+24,Jeddah,2022-12-30,48,heavy
+P6+24,Jeddah,2023-12-23,38.1,heavy
+P6+24,Jeddah,2025-12-09,,no station data
+P6+24,Madinah,2004-08-25,0,dry
+P6+24,Madinah,2005-01-22,0,dry
+P6+24,Madinah,2010-04-04,51.6,heavy
+P6+24,Madinah,2019-01-28,27.9,heavy
+P6+24,Madinah,2023-01-03,32,heavy
+P6+24,Madinah,2023-05-29,31,heavy
+P6+24,Madinah,2023-12-27,18,wet
+P6+24,Madinah,2024-03-29,,no station data
+P6+24,Madinah,2024-08-30,37.1,heavy
+P6+24,Makkah,2002-11-30,0,dry
+P6+24,Makkah,2003-11-10,0,dry
+P6+24,Makkah,2005-04-28,45,heavy
+P6+24,Makkah,2006-10-29,54.1,heavy
+P6+24,Makkah,2010-12-30,40.9,heavy
+P6+24,Makkah,2022-11-24,,no station data
+P6+24,Makkah,2022-12-30,,no station data
+P6+24,Makkah,2025-12-09,,no station data
+P6+24,Riyadh,2003-12-03,0,dry
+P6+24,Riyadh,2005-02-25,0,dry
+P6+24,Riyadh,2011-01-18,,no station data
+P6+24,Riyadh,2014-01-06,91.9,heavy
+P6+24,Riyadh,2016-11-26,26.9,heavy
+P6+24,Riyadh,2022-12-10,37.1,heavy

@@ -1,0 +1,626 @@
+district,lat,lon,chunk
+Al-Ajwad,21.6,39.26,1
+Al-Ajwad,21.6,39.265,1
+Al-Ajwad,21.6,39.27,1
+Al-Ajwad,21.6,39.275,1
+Al-Ajwad,21.6,39.28,1
+Al-Ajwad,21.605,39.26,1
+Al-Ajwad,21.605,39.265,1
+Al-Ajwad,21.605,39.27,1
+Al-Ajwad,21.605,39.275,1
+Al-Ajwad,21.605,39.28,1
+Al-Ajwad,21.61,39.26,1
+Al-Ajwad,21.61,39.265,1
+Al-Ajwad,21.61,39.27,1
+Al-Ajwad,21.61,39.275,1
+Al-Ajwad,21.61,39.28,1
+Al-Ajwad,21.615,39.26,1
+Al-Ajwad,21.615,39.265,1
+Al-Ajwad,21.615,39.27,1
+Al-Ajwad,21.615,39.275,1
+Al-Ajwad,21.615,39.28,1
+Al-Ajwad,21.62,39.26,1
+Al-Ajwad,21.62,39.265,1
+Al-Ajwad,21.62,39.27,1
+Al-Ajwad,21.62,39.275,1
+Al-Ajwad,21.62,39.28,1
+Al-Balad,21.475,39.177,1
+Al-Balad,21.475,39.182,1
+Al-Balad,21.475,39.187,1
+Al-Balad,21.475,39.192,1
+Al-Balad,21.475,39.197,1
+Al-Balad,21.48,39.177,1
+Al-Balad,21.48,39.182,1
+Al-Balad,21.48,39.187,1
+Al-Balad,21.48,39.192,1
+Al-Balad,21.48,39.197,1
+Al-Balad,21.485,39.177,1
+Al-Balad,21.485,39.182,1
+Al-Balad,21.485,39.187,1
+Al-Balad,21.485,39.192,1
+Al-Balad,21.485,39.197,1
+Al-Balad,21.49,39.177,1
+Al-Balad,21.49,39.182,1
+Al-Balad,21.49,39.187,1
+Al-Balad,21.49,39.192,1
+Al-Balad,21.49,39.197,1
+Al-Balad,21.495,39.177,1
+Al-Balad,21.495,39.182,1
+Al-Balad,21.495,39.187,1
+Al-Balad,21.495,39.192,1
+Al-Balad,21.495,39.197,1
+Al-Hamdaniyah,21.75,39.19,1
+Al-Hamdaniyah,21.75,39.195,1
+Al-Hamdaniyah,21.75,39.2,1
+Al-Hamdaniyah,21.75,39.205,1
+Al-Hamdaniyah,21.75,39.21,1
+Al-Hamdaniyah,21.755,39.19,1
+Al-Hamdaniyah,21.755,39.195,1
+Al-Hamdaniyah,21.755,39.2,1
+Al-Hamdaniyah,21.755,39.205,1
+Al-Hamdaniyah,21.755,39.21,1
+Al-Hamdaniyah,21.76,39.19,1
+Al-Hamdaniyah,21.76,39.195,1
+Al-Hamdaniyah,21.76,39.2,1
+Al-Hamdaniyah,21.76,39.205,1
+Al-Hamdaniyah,21.76,39.21,1
+Al-Hamdaniyah,21.765,39.19,1
+Al-Hamdaniyah,21.765,39.195,1
+Al-Hamdaniyah,21.765,39.2,1
+Al-Hamdaniyah,21.765,39.205,1
+Al-Hamdaniyah,21.765,39.21,1
+Al-Hamdaniyah,21.77,39.19,1
+Al-Hamdaniyah,21.77,39.195,1
+Al-Hamdaniyah,21.77,39.2,1
+Al-Hamdaniyah,21.77,39.205,1
+Al-Hamdaniyah,21.77,39.21,1
+Al-Harazat,21.46,39.32,1
+Al-Harazat,21.46,39.325,1
+Al-Harazat,21.46,39.33,1
+Al-Harazat,21.46,39.335,1
+Al-Harazat,21.46,39.34,1
+Al-Harazat,21.465,39.32,1
+Al-Harazat,21.465,39.325,1
+Al-Harazat,21.465,39.33,1
+Al-Harazat,21.465,39.335,1
+Al-Harazat,21.465,39.34,1
+Al-Harazat,21.47,39.32,1
+Al-Harazat,21.47,39.325,1
+Al-Harazat,21.47,39.33,1
+Al-Harazat,21.47,39.335,1
+Al-Harazat,21.47,39.34,1
+Al-Harazat,21.475,39.32,1
+Al-Harazat,21.475,39.325,1
+Al-Harazat,21.475,39.33,1
+Al-Harazat,21.475,39.335,1
+Al-Harazat,21.475,39.34,1
+Al-Harazat,21.48,39.32,1
+Al-Harazat,21.48,39.325,1
+Al-Harazat,21.48,39.33,1
+Al-Harazat,21.48,39.335,1
+Al-Harazat,21.48,39.34,1
+Al-Jamiah,21.48,39.24,2
+Al-Jamiah,21.48,39.245,2
+Al-Jamiah,21.48,39.25,2
+Al-Jamiah,21.48,39.255,2
+Al-Jamiah,21.48,39.26,2
+Al-Jamiah,21.485,39.24,2
+Al-Jamiah,21.485,39.245,2
+Al-Jamiah,21.485,39.25,2
+Al-Jamiah,21.485,39.255,2
+Al-Jamiah,21.485,39.26,2
+Al-Jamiah,21.49,39.24,2
+Al-Jamiah,21.49,39.245,2
+Al-Jamiah,21.49,39.25,2
+Al-Jamiah,21.49,39.255,2
+Al-Jamiah,21.49,39.26,2
+Al-Jamiah,21.495,39.24,2
+Al-Jamiah,21.495,39.245,2
+Al-Jamiah,21.495,39.25,2
+Al-Jamiah,21.495,39.255,2
+Al-Jamiah,21.495,39.26,2
+Al-Jamiah,21.5,39.24,2
+Al-Jamiah,21.5,39.245,2
+Al-Jamiah,21.5,39.25,2
+Al-Jamiah,21.5,39.255,2
+Al-Jamiah,21.5,39.26,2
+Al-Khumrah,21.35,39.21,2
+Al-Khumrah,21.35,39.215,2
+Al-Khumrah,21.35,39.22,2
+Al-Khumrah,21.35,39.225,2
+Al-Khumrah,21.35,39.23,2
+Al-Khumrah,21.355,39.21,2
+Al-Khumrah,21.355,39.215,2
+Al-Khumrah,21.355,39.22,2
+Al-Khumrah,21.355,39.225,2
+Al-Khumrah,21.355,39.23,2
+Al-Khumrah,21.36,39.21,2
+Al-Khumrah,21.36,39.215,2
+Al-Khumrah,21.36,39.22,2
+Al-Khumrah,21.36,39.225,2
+Al-Khumrah,21.36,39.23,2
+Al-Khumrah,21.365,39.21,2
+Al-Khumrah,21.365,39.215,2
+Al-Khumrah,21.365,39.22,2
+Al-Khumrah,21.365,39.225,2
+Al-Khumrah,21.365,39.23,2
+Al-Khumrah,21.37,39.21,2
+Al-Khumrah,21.37,39.215,2
+Al-Khumrah,21.37,39.22,2
+Al-Khumrah,21.37,39.225,2
+Al-Khumrah,21.37,39.23,2
+Al-Mahjar,21.42,39.21,2
+Al-Mahjar,21.42,39.215,2
+Al-Mahjar,21.42,39.22,2
+Al-Mahjar,21.42,39.225,2
+Al-Mahjar,21.42,39.23,2
+Al-Mahjar,21.425,39.21,2
+Al-Mahjar,21.425,39.215,2
+Al-Mahjar,21.425,39.22,2
+Al-Mahjar,21.425,39.225,2
+Al-Mahjar,21.425,39.23,2
+Al-Mahjar,21.43,39.21,2
+Al-Mahjar,21.43,39.215,2
+Al-Mahjar,21.43,39.22,2
+Al-Mahjar,21.43,39.225,2
+Al-Mahjar,21.43,39.23,2
+Al-Mahjar,21.435,39.21,2
+Al-Mahjar,21.435,39.215,2
+Al-Mahjar,21.435,39.22,2
+Al-Mahjar,21.435,39.225,2
+Al-Mahjar,21.435,39.23,2
+Al-Mahjar,21.44,39.21,2
+Al-Mahjar,21.44,39.215,2
+Al-Mahjar,21.44,39.22,2
+Al-Mahjar,21.44,39.225,2
+Al-Mahjar,21.44,39.23,2
+Al-Marwah,21.61,39.19,2
+Al-Marwah,21.61,39.195,2
+Al-Marwah,21.61,39.2,2
+Al-Marwah,21.61,39.205,2
+Al-Marwah,21.61,39.21,2
+Al-Marwah,21.615,39.19,2
+Al-Marwah,21.615,39.195,2
+Al-Marwah,21.615,39.2,2
+Al-Marwah,21.615,39.205,2
+Al-Marwah,21.615,39.21,2
+Al-Marwah,21.62,39.19,2
+Al-Marwah,21.62,39.195,2
+Al-Marwah,21.62,39.2,2
+Al-Marwah,21.62,39.205,2
+Al-Marwah,21.62,39.21,2
+Al-Marwah,21.625,39.19,2
+Al-Marwah,21.625,39.195,2
+Al-Marwah,21.625,39.2,2
+Al-Marwah,21.625,39.205,2
+Al-Marwah,21.625,39.21,2
+Al-Marwah,21.63,39.19,2
+Al-Marwah,21.63,39.195,2
+Al-Marwah,21.63,39.2,2
+Al-Marwah,21.63,39.205,2
+Al-Marwah,21.63,39.21,2
+Al-Naeem,21.62,39.14,3
+Al-Naeem,21.62,39.145,3
+Al-Naeem,21.62,39.15,3
+Al-Naeem,21.62,39.155,3
+Al-Naeem,21.62,39.16,3
+Al-Naeem,21.625,39.14,3
+Al-Naeem,21.625,39.145,3
+Al-Naeem,21.625,39.15,3
+Al-Naeem,21.625,39.155,3
+Al-Naeem,21.625,39.16,3
+Al-Naeem,21.63,39.14,3
+Al-Naeem,21.63,39.145,3
+Al-Naeem,21.63,39.15,3
+Al-Naeem,21.63,39.155,3
+Al-Naeem,21.63,39.16,3
+Al-Naeem,21.635,39.14,3
+Al-Naeem,21.635,39.145,3
+Al-Naeem,21.635,39.15,3
+Al-Naeem,21.635,39.155,3
+Al-Naeem,21.635,39.16,3
+Al-Naeem,21.64,39.14,3
+Al-Naeem,21.64,39.145,3
+Al-Naeem,21.64,39.15,3
+Al-Naeem,21.64,39.155,3
+Al-Naeem,21.64,39.16,3
+Al-Nakheel,21.622,39.206,3
+Al-Nakheel,21.622,39.211,3
+Al-Nakheel,21.622,39.216,3
+Al-Nakheel,21.622,39.221,3
+Al-Nakheel,21.622,39.226,3
+Al-Nakheel,21.627,39.206,3
+Al-Nakheel,21.627,39.211,3
+Al-Nakheel,21.627,39.216,3
+Al-Nakheel,21.627,39.221,3
+Al-Nakheel,21.627,39.226,3
+Al-Nakheel,21.632,39.206,3
+Al-Nakheel,21.632,39.211,3
+Al-Nakheel,21.632,39.216,3
+Al-Nakheel,21.632,39.221,3
+Al-Nakheel,21.632,39.226,3
+Al-Nakheel,21.637,39.206,3
+Al-Nakheel,21.637,39.211,3
+Al-Nakheel,21.637,39.216,3
+Al-Nakheel,21.637,39.221,3
+Al-Nakheel,21.637,39.226,3
+Al-Nakheel,21.642,39.206,3
+Al-Nakheel,21.642,39.211,3
+Al-Nakheel,21.642,39.216,3
+Al-Nakheel,21.642,39.221,3
+Al-Nakheel,21.642,39.226,3
+Al-Nasim,21.501,39.224,3
+Al-Nasim,21.501,39.229,3
+Al-Nasim,21.501,39.234,3
+Al-Nasim,21.501,39.239,3
+Al-Nasim,21.501,39.244,3
+Al-Nasim,21.506,39.224,3
+Al-Nasim,21.506,39.229,3
+Al-Nasim,21.506,39.234,3
+Al-Nasim,21.506,39.239,3
+Al-Nasim,21.506,39.244,3
+Al-Nasim,21.511,39.224,3
+Al-Nasim,21.511,39.229,3
+Al-Nasim,21.511,39.234,3
+Al-Nasim,21.511,39.239,3
+Al-Nasim,21.511,39.244,3
+Al-Nasim,21.516,39.224,3
+Al-Nasim,21.516,39.229,3
+Al-Nasim,21.516,39.234,3
+Al-Nasim,21.516,39.239,3
+Al-Nasim,21.516,39.244,3
+Al-Nasim,21.521,39.224,3
+Al-Nasim,21.521,39.229,3
+Al-Nasim,21.521,39.234,3
+Al-Nasim,21.521,39.239,3
+Al-Nasim,21.521,39.244,3
+Al-Rawdah,21.56,39.14,3
+Al-Rawdah,21.56,39.145,3
+Al-Rawdah,21.56,39.15,3
+Al-Rawdah,21.56,39.155,3
+Al-Rawdah,21.56,39.16,3
+Al-Rawdah,21.565,39.14,3
+Al-Rawdah,21.565,39.145,3
+Al-Rawdah,21.565,39.15,3
+Al-Rawdah,21.565,39.155,3
+Al-Rawdah,21.565,39.16,3
+Al-Rawdah,21.57,39.14,3
+Al-Rawdah,21.57,39.145,3
+Al-Rawdah,21.57,39.15,3
+Al-Rawdah,21.57,39.155,3
+Al-Rawdah,21.57,39.16,3
+Al-Rawdah,21.575,39.14,3
+Al-Rawdah,21.575,39.145,3
+Al-Rawdah,21.575,39.15,3
+Al-Rawdah,21.575,39.155,3
+Al-Rawdah,21.575,39.16,3
+Al-Rawdah,21.58,39.14,3
+Al-Rawdah,21.58,39.145,3
+Al-Rawdah,21.58,39.15,3
+Al-Rawdah,21.58,39.155,3
+Al-Rawdah,21.58,39.16,3
+Al-Rehab,21.54,39.21,4
+Al-Rehab,21.54,39.215,4
+Al-Rehab,21.54,39.22,4
+Al-Rehab,21.54,39.225,4
+Al-Rehab,21.54,39.23,4
+Al-Rehab,21.545,39.21,4
+Al-Rehab,21.545,39.215,4
+Al-Rehab,21.545,39.22,4
+Al-Rehab,21.545,39.225,4
+Al-Rehab,21.545,39.23,4
+Al-Rehab,21.55,39.21,4
+Al-Rehab,21.55,39.215,4
+Al-Rehab,21.55,39.22,4
+Al-Rehab,21.55,39.225,4
+Al-Rehab,21.55,39.23,4
+Al-Rehab,21.555,39.21,4
+Al-Rehab,21.555,39.215,4
+Al-Rehab,21.555,39.22,4
+Al-Rehab,21.555,39.225,4
+Al-Rehab,21.555,39.23,4
+Al-Rehab,21.56,39.21,4
+Al-Rehab,21.56,39.215,4
+Al-Rehab,21.56,39.22,4
+Al-Rehab,21.56,39.225,4
+Al-Rehab,21.56,39.23,4
+Al-Safa,21.575,39.2,4
+Al-Safa,21.575,39.205,4
+Al-Safa,21.575,39.21,4
+Al-Safa,21.575,39.215,4
+Al-Safa,21.575,39.22,4
+Al-Safa,21.58,39.2,4
+Al-Safa,21.58,39.205,4
+Al-Safa,21.58,39.21,4
+Al-Safa,21.58,39.215,4
+Al-Safa,21.58,39.22,4
+Al-Safa,21.585,39.2,4
+Al-Safa,21.585,39.205,4
+Al-Safa,21.585,39.21,4
+Al-Safa,21.585,39.215,4
+Al-Safa,21.585,39.22,4
+Al-Safa,21.59,39.2,4
+Al-Safa,21.59,39.205,4
+Al-Safa,21.59,39.21,4
+Al-Safa,21.59,39.215,4
+Al-Safa,21.59,39.22,4
+Al-Safa,21.595,39.2,4
+Al-Safa,21.595,39.205,4
+Al-Safa,21.595,39.21,4
+Al-Safa,21.595,39.215,4
+Al-Safa,21.595,39.22,4
+Al-Salamah,21.58,39.14,4
+Al-Salamah,21.58,39.145,4
+Al-Salamah,21.58,39.15,4
+Al-Salamah,21.58,39.155,4
+Al-Salamah,21.58,39.16,4
+Al-Salamah,21.585,39.14,4
+Al-Salamah,21.585,39.145,4
+Al-Salamah,21.585,39.15,4
+Al-Salamah,21.585,39.155,4
+Al-Salamah,21.585,39.16,4
+Al-Salamah,21.59,39.14,4
+Al-Salamah,21.59,39.145,4
+Al-Salamah,21.59,39.15,4
+Al-Salamah,21.59,39.155,4
+Al-Salamah,21.59,39.16,4
+Al-Salamah,21.595,39.14,4
+Al-Salamah,21.595,39.145,4
+Al-Salamah,21.595,39.15,4
+Al-Salamah,21.595,39.155,4
+Al-Salamah,21.595,39.16,4
+Al-Salamah,21.6,39.14,4
+Al-Salamah,21.6,39.145,4
+Al-Salamah,21.6,39.15,4
+Al-Salamah,21.6,39.155,4
+Al-Salamah,21.6,39.16,4
+Al-Samer,21.59,39.23,4
+Al-Samer,21.59,39.235,4
+Al-Samer,21.59,39.24,4
+Al-Samer,21.59,39.245,4
+Al-Samer,21.59,39.25,4
+Al-Samer,21.595,39.23,4
+Al-Samer,21.595,39.235,4
+Al-Samer,21.595,39.24,4
+Al-Samer,21.595,39.245,4
+Al-Samer,21.595,39.25,4
+Al-Samer,21.6,39.23,4
+Al-Samer,21.6,39.235,4
+Al-Samer,21.6,39.24,4
+Al-Samer,21.6,39.245,4
+Al-Samer,21.6,39.25,4
+Al-Samer,21.605,39.23,4
+Al-Samer,21.605,39.235,4
+Al-Samer,21.605,39.24,4
+Al-Samer,21.605,39.245,4
+Al-Samer,21.605,39.25,4
+Al-Samer,21.61,39.23,4
+Al-Samer,21.61,39.235,4
+Al-Samer,21.61,39.24,4
+Al-Samer,21.61,39.245,4
+Al-Samer,21.61,39.25,4
+Al-Sanabel,21.38,39.26,5
+Al-Sanabel,21.38,39.265,5
+Al-Sanabel,21.38,39.27,5
+Al-Sanabel,21.38,39.275,5
+Al-Sanabel,21.38,39.28,5
+Al-Sanabel,21.385,39.26,5
+Al-Sanabel,21.385,39.265,5
+Al-Sanabel,21.385,39.27,5
+Al-Sanabel,21.385,39.275,5
+Al-Sanabel,21.385,39.28,5
+Al-Sanabel,21.39,39.26,5
+Al-Sanabel,21.39,39.265,5
+Al-Sanabel,21.39,39.27,5
+Al-Sanabel,21.39,39.275,5
+Al-Sanabel,21.39,39.28,5
+Al-Sanabel,21.395,39.26,5
+Al-Sanabel,21.395,39.265,5
+Al-Sanabel,21.395,39.27,5
+Al-Sanabel,21.395,39.275,5
+Al-Sanabel,21.395,39.28,5
+Al-Sanabel,21.4,39.26,5
+Al-Sanabel,21.4,39.265,5
+Al-Sanabel,21.4,39.27,5
+Al-Sanabel,21.4,39.275,5
+Al-Sanabel,21.4,39.28,5
+Al-Sharafiyah,21.51,39.18,5
+Al-Sharafiyah,21.51,39.185,5
+Al-Sharafiyah,21.51,39.19,5
+Al-Sharafiyah,21.51,39.195,5
+Al-Sharafiyah,21.51,39.2,5
+Al-Sharafiyah,21.515,39.18,5
+Al-Sharafiyah,21.515,39.185,5
+Al-Sharafiyah,21.515,39.19,5
+Al-Sharafiyah,21.515,39.195,5
+Al-Sharafiyah,21.515,39.2,5
+Al-Sharafiyah,21.52,39.18,5
+Al-Sharafiyah,21.52,39.185,5
+Al-Sharafiyah,21.52,39.19,5
+Al-Sharafiyah,21.52,39.195,5
+Al-Sharafiyah,21.52,39.2,5
+Al-Sharafiyah,21.525,39.18,5
+Al-Sharafiyah,21.525,39.185,5
+Al-Sharafiyah,21.525,39.19,5
+Al-Sharafiyah,21.525,39.195,5
+Al-Sharafiyah,21.525,39.2,5
+Al-Sharafiyah,21.53,39.18,5
+Al-Sharafiyah,21.53,39.185,5
+Al-Sharafiyah,21.53,39.19,5
+Al-Sharafiyah,21.53,39.195,5
+Al-Sharafiyah,21.53,39.2,5
+Al-Shati,21.59,39.1,5
+Al-Shati,21.59,39.105,5
+Al-Shati,21.59,39.11,5
+Al-Shati,21.59,39.115,5
+Al-Shati,21.59,39.12,5
+Al-Shati,21.595,39.1,5
+Al-Shati,21.595,39.105,5
+Al-Shati,21.595,39.11,5
+Al-Shati,21.595,39.115,5
+Al-Shati,21.595,39.12,5
+Al-Shati,21.6,39.1,5
+Al-Shati,21.6,39.105,5
+Al-Shati,21.6,39.11,5
+Al-Shati,21.6,39.115,5
+Al-Shati,21.6,39.12,5
+Al-Shati,21.605,39.1,5
+Al-Shati,21.605,39.105,5
+Al-Shati,21.605,39.11,5
+Al-Shati,21.605,39.115,5
+Al-Shati,21.605,39.12,5
+Al-Shati,21.61,39.1,5
+Al-Shati,21.61,39.105,5
+Al-Shati,21.61,39.11,5
+Al-Shati,21.61,39.115,5
+Al-Shati,21.61,39.12,5
+Bani Malik,21.525,39.2,5
+Bani Malik,21.525,39.205,5
+Bani Malik,21.525,39.21,5
+Bani Malik,21.525,39.215,5
+Bani Malik,21.525,39.22,5
+Bani Malik,21.53,39.2,5
+Bani Malik,21.53,39.205,5
+Bani Malik,21.53,39.21,5
+Bani Malik,21.53,39.215,5
+Bani Malik,21.53,39.22,5
+Bani Malik,21.535,39.2,5
+Bani Malik,21.535,39.205,5
+Bani Malik,21.535,39.21,5
+Bani Malik,21.535,39.215,5
+Bani Malik,21.535,39.22,5
+Bani Malik,21.54,39.2,5
+Bani Malik,21.54,39.205,5
+Bani Malik,21.54,39.21,5
+Bani Malik,21.54,39.215,5
+Bani Malik,21.54,39.22,5
+Bani Malik,21.545,39.2,5
+Bani Malik,21.545,39.205,5
+Bani Malik,21.545,39.21,5
+Bani Malik,21.545,39.215,5
+Bani Malik,21.545,39.22,5
+Ghulail,21.44,39.2,6
+Ghulail,21.44,39.205,6
+Ghulail,21.44,39.21,6
+Ghulail,21.44,39.215,6
+Ghulail,21.44,39.22,6
+Ghulail,21.445,39.2,6
+Ghulail,21.445,39.205,6
+Ghulail,21.445,39.21,6
+Ghulail,21.445,39.215,6
+Ghulail,21.445,39.22,6
+Ghulail,21.45,39.2,6
+Ghulail,21.45,39.205,6
+Ghulail,21.45,39.21,6
+Ghulail,21.45,39.215,6
+Ghulail,21.45,39.22,6
+Ghulail,21.455,39.2,6
+Ghulail,21.455,39.205,6
+Ghulail,21.455,39.21,6
+Ghulail,21.455,39.215,6
+Ghulail,21.455,39.22,6
+Ghulail,21.46,39.2,6
+Ghulail,21.46,39.205,6
+Ghulail,21.46,39.21,6
+Ghulail,21.46,39.215,6
+Ghulail,21.46,39.22,6
+Kilo 14,21.44,39.3,6
+Kilo 14,21.44,39.305,6
+Kilo 14,21.44,39.31,6
+Kilo 14,21.44,39.315,6
+Kilo 14,21.44,39.32,6
+Kilo 14,21.445,39.3,6
+Kilo 14,21.445,39.305,6
+Kilo 14,21.445,39.31,6
+Kilo 14,21.445,39.315,6
+Kilo 14,21.445,39.32,6
+Kilo 14,21.45,39.3,6
+Kilo 14,21.45,39.305,6
+Kilo 14,21.45,39.31,6
+Kilo 14,21.45,39.315,6
+Kilo 14,21.45,39.32,6
+Kilo 14,21.455,39.3,6
+Kilo 14,21.455,39.305,6
+Kilo 14,21.455,39.31,6
+Kilo 14,21.455,39.315,6
+Kilo 14,21.455,39.32,6
+Kilo 14,21.46,39.3,6
+Kilo 14,21.46,39.305,6
+Kilo 14,21.46,39.31,6
+Kilo 14,21.46,39.315,6
+Kilo 14,21.46,39.32,6
+Obhur North,21.77,39.09,6
+Obhur North,21.77,39.095,6
+Obhur North,21.77,39.1,6
+Obhur North,21.77,39.105,6
+Obhur North,21.77,39.11,6
+Obhur North,21.775,39.09,6
+Obhur North,21.775,39.095,6
+Obhur North,21.775,39.1,6
+Obhur North,21.775,39.105,6
+Obhur North,21.775,39.11,6
+Obhur North,21.78,39.09,6
+Obhur North,21.78,39.095,6
+Obhur North,21.78,39.1,6
+Obhur North,21.78,39.105,6
+Obhur North,21.78,39.11,6
+Obhur North,21.785,39.09,6
+Obhur North,21.785,39.095,6
+Obhur North,21.785,39.1,6
+Obhur North,21.785,39.105,6
+Obhur North,21.785,39.11,6
+Obhur North,21.79,39.09,6
+Obhur North,21.79,39.095,6
+Obhur North,21.79,39.1,6
+Obhur North,21.79,39.105,6
+Obhur North,21.79,39.11,6
+Prince Fawaz,21.414,39.275,6
+Prince Fawaz,21.414,39.28,6
+Prince Fawaz,21.414,39.285,6
+Prince Fawaz,21.414,39.29,6
+Prince Fawaz,21.414,39.295,6
+Prince Fawaz,21.419,39.275,6
+Prince Fawaz,21.419,39.28,6
+Prince Fawaz,21.419,39.285,6
+Prince Fawaz,21.419,39.29,6
+Prince Fawaz,21.419,39.295,6
+Prince Fawaz,21.424,39.275,6
+Prince Fawaz,21.424,39.28,6
+Prince Fawaz,21.424,39.285,6
+Prince Fawaz,21.424,39.29,6
+Prince Fawaz,21.424,39.295,6
+Prince Fawaz,21.429,39.275,6
+Prince Fawaz,21.429,39.28,6
+Prince Fawaz,21.429,39.285,6
+Prince Fawaz,21.429,39.29,6
+Prince Fawaz,21.429,39.295,6
+Prince Fawaz,21.434,39.275,6
+Prince Fawaz,21.434,39.28,6
+Prince Fawaz,21.434,39.285,6
+Prince Fawaz,21.434,39.29,6
+Prince Fawaz,21.434,39.295,6
+Quwaizah,21.44,39.27,7
+Quwaizah,21.44,39.275,7
+Quwaizah,21.44,39.28,7
+Quwaizah,21.44,39.285,7
+Quwaizah,21.44,39.29,7
+Quwaizah,21.445,39.27,7
+Quwaizah,21.445,39.275,7
+Quwaizah,21.445,39.28,7
+Quwaizah,21.445,39.285,7
+Quwaizah,21.445,39.29,7
+Quwaizah,21.45,39.27,7
+Quwaizah,21.45,39.275,7
+Quwaizah,21.45,39.28,7
+Quwaizah,21.45,39.285,7
+Quwaizah,21.45,39.29,7
+Quwaizah,21.455,39.27,7
+Quwaizah,21.455,39.275,7
+Quwaizah,21.455,39.28,7
+Quwaizah,21.455,39.285,7
+Quwaizah,21.455,39.29,7
+Quwaizah,21.46,39.27,7
+Quwaizah,21.46,39.275,7
+Quwaizah,21.46,39.28,7
+Quwaizah,21.46,39.285,7
+Quwaizah,21.46,39.29,7

@@ -1,0 +1,7 @@
+city,years,index_full,near_only,station_only,station_years,effective_freq,station_thr
+Jeddah,25,7,1,2,24,0.38,33.24
+Makkah,25,7,1,1,17,0.34,40.7
+Riyadh,25,6,3,2,24,0.38,30.98
+Madinah,25,6,0,2,24,0.32,28.02
+Dammam,25,6,1,4,24,0.42,85.96
+Abha,25,6,1,2,23,0.34,44.96

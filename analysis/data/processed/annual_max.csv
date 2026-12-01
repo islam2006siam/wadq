@@ -1,0 +1,1430 @@
+source,city,year,am,date_max,n_obs,complete,index
+ERA5,Jeddah,1940,19.7,1940-01-09,365,TRUE,24h (calendar day)
+ERA5,Jeddah,1941,4.4,1941-03-01,365,TRUE,24h (calendar day)
+ERA5,Jeddah,1942,34.2,1942-12-25,365,TRUE,24h (calendar day)
+ERA5,Jeddah,1943,16.3,1943-12-17,365,TRUE,24h (calendar day)
+ERA5,Jeddah,1944,13.6,1944-04-22,366,TRUE,24h (calendar day)
+ERA5,Jeddah,1945,15.5,1945-11-30,365,TRUE,24h (calendar day)
+ERA5,Jeddah,1946,10,1946-11-10,365,TRUE,24h (calendar day)
+ERA5,Jeddah,1947,34.3,1947-11-20,365,TRUE,24h (calendar day)
+ERA5,Jeddah,1948,32.7,1948-02-02,366,TRUE,24h (calendar day)
+ERA5,Jeddah,1949,54,1949-12-19,365,TRUE,24h (calendar day)
+ERA5,Jeddah,1950,67.9,1950-05-12,365,TRUE,24h (calendar day)
+ERA5,Jeddah,1951,21.9,1951-12-13,365,TRUE,24h (calendar day)
+ERA5,Jeddah,1952,49.6,1952-11-17,366,TRUE,24h (calendar day)
+ERA5,Jeddah,1953,42.4,1953-11-17,365,TRUE,24h (calendar day)
+ERA5,Jeddah,1954,16.2,1954-12-11,365,TRUE,24h (calendar day)
+ERA5,Jeddah,1955,20.3,1955-12-25,365,TRUE,24h (calendar day)
+ERA5,Jeddah,1956,38.9,1956-12-17,366,TRUE,24h (calendar day)
+ERA5,Jeddah,1957,16.4,1957-05-06,365,TRUE,24h (calendar day)
+ERA5,Jeddah,1958,20.3,1958-12-14,365,TRUE,24h (calendar day)
+ERA5,Jeddah,1959,33.2,1959-12-28,365,TRUE,24h (calendar day)
+ERA5,Jeddah,1960,28.2,1960-03-22,366,TRUE,24h (calendar day)
+ERA5,Jeddah,1961,37.5,1961-12-06,365,TRUE,24h (calendar day)
+ERA5,Jeddah,1962,36.5,1962-12-01,365,TRUE,24h (calendar day)
+ERA5,Jeddah,1963,43,1963-11-06,365,TRUE,24h (calendar day)
+ERA5,Jeddah,1964,45,1964-12-09,366,TRUE,24h (calendar day)
+ERA5,Jeddah,1965,23.2,1965-11-07,365,TRUE,24h (calendar day)
+ERA5,Jeddah,1966,11.9,1966-10-17,365,TRUE,24h (calendar day)
+ERA5,Jeddah,1967,36.9,1967-11-25,365,TRUE,24h (calendar day)
+ERA5,Jeddah,1968,37,1968-02-10,366,TRUE,24h (calendar day)
+ERA5,Jeddah,1969,30.9,1969-02-19,365,TRUE,24h (calendar day)
+ERA5,Jeddah,1970,43.6,1970-01-19,365,TRUE,24h (calendar day)
+ERA5,Jeddah,1971,30.9,1971-02-04,365,TRUE,24h (calendar day)
+ERA5,Jeddah,1972,21.4,1972-01-22,366,TRUE,24h (calendar day)
+ERA5,Jeddah,1973,24.1,1973-12-26,365,TRUE,24h (calendar day)
+ERA5,Jeddah,1974,34.2,1974-12-05,365,TRUE,24h (calendar day)
+ERA5,Jeddah,1975,45.8,1975-01-16,365,TRUE,24h (calendar day)
+ERA5,Jeddah,1976,4.2,1976-10-04,366,TRUE,24h (calendar day)
+ERA5,Jeddah,1977,52.2,1977-12-13,365,TRUE,24h (calendar day)
+ERA5,Jeddah,1978,43.5,1978-01-03,365,TRUE,24h (calendar day)
+ERA5,Jeddah,1979,52.2,1979-01-16,365,TRUE,24h (calendar day)
+ERA5,Jeddah,1980,11.9,1980-02-09,366,TRUE,24h (calendar day)
+ERA5,Jeddah,1981,18.7,1981-03-25,365,TRUE,24h (calendar day)
+ERA5,Jeddah,1982,19.7,1982-04-15,365,TRUE,24h (calendar day)
+ERA5,Jeddah,1983,29.1,1983-04-22,365,TRUE,24h (calendar day)
+ERA5,Jeddah,1984,5.8,1984-12-16,366,TRUE,24h (calendar day)
+ERA5,Jeddah,1985,39.5,1985-12-18,365,TRUE,24h (calendar day)
+ERA5,Jeddah,1986,5.3,1986-11-30,365,TRUE,24h (calendar day)
+ERA5,Jeddah,1987,35,1987-03-03,365,TRUE,24h (calendar day)
+ERA5,Jeddah,1988,26.1,1988-12-30,366,TRUE,24h (calendar day)
+ERA5,Jeddah,1989,48.5,1989-12-11,365,TRUE,24h (calendar day)
+ERA5,Jeddah,1990,13.3,1990-04-27,365,TRUE,24h (calendar day)
+ERA5,Jeddah,1991,22.6,1991-11-30,365,TRUE,24h (calendar day)
+ERA5,Jeddah,1992,75.6,1992-01-10,366,TRUE,24h (calendar day)
+ERA5,Jeddah,1993,19.9,1993-12-23,365,TRUE,24h (calendar day)
+ERA5,Jeddah,1994,26.6,1994-01-15,365,TRUE,24h (calendar day)
+ERA5,Jeddah,1995,39.8,1995-12-20,365,TRUE,24h (calendar day)
+ERA5,Jeddah,1996,45,1996-11-15,366,TRUE,24h (calendar day)
+ERA5,Jeddah,1997,36.4,1997-11-30,365,TRUE,24h (calendar day)
+ERA5,Jeddah,1998,17,1998-01-04,365,TRUE,24h (calendar day)
+ERA5,Jeddah,1999,39.3,1999-01-08,365,TRUE,24h (calendar day)
+ERA5,Jeddah,2000,88.7,2000-11-16,366,TRUE,24h (calendar day)
+ERA5,Jeddah,2001,19.7,2001-12-31,365,TRUE,24h (calendar day)
+ERA5,Jeddah,2002,56.7,2002-01-06,365,TRUE,24h (calendar day)
+ERA5,Jeddah,2003,53.6,2003-11-10,365,TRUE,24h (calendar day)
+ERA5,Jeddah,2004,11.9,2004-01-23,366,TRUE,24h (calendar day)
+ERA5,Jeddah,2005,43.9,2005-01-22,365,TRUE,24h (calendar day)
+ERA5,Jeddah,2006,4.8,2006-10-29,365,TRUE,24h (calendar day)
+ERA5,Jeddah,2007,4.6,2007-01-11,365,TRUE,24h (calendar day)
+ERA5,Jeddah,2008,14.6,2008-01-11,366,TRUE,24h (calendar day)
+ERA5,Jeddah,2009,23.3,2009-01-25,365,TRUE,24h (calendar day)
+ERA5,Jeddah,2010,23.4,2010-12-30,365,TRUE,24h (calendar day)
+ERA5,Jeddah,2011,18.3,2011-01-15,365,TRUE,24h (calendar day)
+ERA5,Jeddah,2012,17.7,2012-12-25,366,TRUE,24h (calendar day)
+ERA5,Jeddah,2013,7.3,2013-12-30,365,TRUE,24h (calendar day)
+ERA5,Jeddah,2014,12,2014-11-22,365,TRUE,24h (calendar day)
+ERA5,Jeddah,2015,21.4,2015-12-30,365,TRUE,24h (calendar day)
+ERA5,Jeddah,2016,26.9,2016-04-12,366,TRUE,24h (calendar day)
+ERA5,Jeddah,2017,8.9,2017-11-21,365,TRUE,24h (calendar day)
+ERA5,Jeddah,2018,27.9,2018-11-15,365,TRUE,24h (calendar day)
+ERA5,Jeddah,2019,8.1,2019-01-28,365,TRUE,24h (calendar day)
+ERA5,Jeddah,2020,15.2,2020-11-26,366,TRUE,24h (calendar day)
+ERA5,Jeddah,2021,16.4,2021-02-05,365,TRUE,24h (calendar day)
+ERA5,Jeddah,2022,23.3,2022-12-23,365,TRUE,24h (calendar day)
+ERA5,Jeddah,2023,13.2,2023-01-04,365,TRUE,24h (calendar day)
+ERA5,Jeddah,2024,9.8,2024-11-25,366,TRUE,24h (calendar day)
+ERA5,Jeddah,2025,21.2,2025-01-06,365,TRUE,24h (calendar day)
+ERA5,Jeddah,2026,11.3,2026-03-26,308,FALSE,24h (calendar day)
+ERA5,Makkah,1940,20.5,1940-02-10,365,TRUE,24h (calendar day)
+ERA5,Makkah,1941,5.6,1941-03-01,365,TRUE,24h (calendar day)
+ERA5,Makkah,1942,26.2,1942-12-25,365,TRUE,24h (calendar day)
+ERA5,Makkah,1943,28.4,1943-07-13,365,TRUE,24h (calendar day)
+ERA5,Makkah,1944,9.4,1944-04-23,366,TRUE,24h (calendar day)
+ERA5,Makkah,1945,12.8,1945-12-30,365,TRUE,24h (calendar day)
+ERA5,Makkah,1946,13.4,1946-01-04,365,TRUE,24h (calendar day)
+ERA5,Makkah,1947,59.9,1947-11-30,365,TRUE,24h (calendar day)
+ERA5,Makkah,1948,45.9,1948-04-23,366,TRUE,24h (calendar day)
+ERA5,Makkah,1949,74.6,1949-11-21,365,TRUE,24h (calendar day)
+ERA5,Makkah,1950,57.6,1950-12-01,365,TRUE,24h (calendar day)
+ERA5,Makkah,1951,21.2,1951-12-07,365,TRUE,24h (calendar day)
+ERA5,Makkah,1952,88.6,1952-04-22,366,TRUE,24h (calendar day)
+ERA5,Makkah,1953,82.3,1953-11-17,365,TRUE,24h (calendar day)
+ERA5,Makkah,1954,31.2,1954-12-11,365,TRUE,24h (calendar day)
+ERA5,Makkah,1955,19,1955-12-25,365,TRUE,24h (calendar day)
+ERA5,Makkah,1956,48.5,1956-12-18,366,TRUE,24h (calendar day)
+ERA5,Makkah,1957,28.9,1957-04-28,365,TRUE,24h (calendar day)
+ERA5,Makkah,1958,33.6,1958-01-21,365,TRUE,24h (calendar day)
+ERA5,Makkah,1959,38.5,1959-01-19,365,TRUE,24h (calendar day)
+ERA5,Makkah,1960,32.2,1960-03-22,366,TRUE,24h (calendar day)
+ERA5,Makkah,1961,30.1,1961-12-06,365,TRUE,24h (calendar day)
+ERA5,Makkah,1962,67.2,1962-12-29,365,TRUE,24h (calendar day)
+ERA5,Makkah,1963,57.9,1963-12-01,365,TRUE,24h (calendar day)
+ERA5,Makkah,1964,61.7,1964-12-10,366,TRUE,24h (calendar day)
+ERA5,Makkah,1965,23.1,1965-01-09,365,TRUE,24h (calendar day)
+ERA5,Makkah,1966,11.2,1966-01-20,365,TRUE,24h (calendar day)
+ERA5,Makkah,1967,21.6,1967-03-20,365,TRUE,24h (calendar day)
+ERA5,Makkah,1968,34.9,1968-02-10,366,TRUE,24h (calendar day)
+ERA5,Makkah,1969,41.5,1969-01-05,365,TRUE,24h (calendar day)
+ERA5,Makkah,1970,54.9,1970-01-19,365,TRUE,24h (calendar day)
+ERA5,Makkah,1971,55.8,1971-03-27,365,TRUE,24h (calendar day)
+ERA5,Makkah,1972,29.3,1972-12-10,366,TRUE,24h (calendar day)
+ERA5,Makkah,1973,11.2,1973-12-26,365,TRUE,24h (calendar day)
+ERA5,Makkah,1974,30.7,1974-03-18,365,TRUE,24h (calendar day)
+ERA5,Makkah,1975,35.9,1975-04-07,365,TRUE,24h (calendar day)
+ERA5,Makkah,1976,18.2,1976-03-24,366,TRUE,24h (calendar day)
+ERA5,Makkah,1977,63.2,1977-12-13,365,TRUE,24h (calendar day)
+ERA5,Makkah,1978,36.5,1978-12-11,365,TRUE,24h (calendar day)
+ERA5,Makkah,1979,44.6,1979-01-16,365,TRUE,24h (calendar day)
+ERA5,Makkah,1980,16.2,1980-02-09,366,TRUE,24h (calendar day)
+ERA5,Makkah,1981,31.5,1981-03-25,365,TRUE,24h (calendar day)
+ERA5,Makkah,1982,28.5,1982-01-05,365,TRUE,24h (calendar day)
+ERA5,Makkah,1983,46.8,1983-12-25,365,TRUE,24h (calendar day)
+ERA5,Makkah,1984,39.7,1984-11-26,366,TRUE,24h (calendar day)
+ERA5,Makkah,1985,55.4,1985-12-18,365,TRUE,24h (calendar day)
+ERA5,Makkah,1986,15.2,1986-04-09,365,TRUE,24h (calendar day)
+ERA5,Makkah,1987,37.1,1987-03-03,365,TRUE,24h (calendar day)
+ERA5,Makkah,1988,26.6,1988-04-14,366,TRUE,24h (calendar day)
+ERA5,Makkah,1989,41.1,1989-12-04,365,TRUE,24h (calendar day)
+ERA5,Makkah,1990,13.4,1990-04-27,365,TRUE,24h (calendar day)
+ERA5,Makkah,1991,81.2,1991-01-13,365,TRUE,24h (calendar day)
+ERA5,Makkah,1992,68.3,1992-01-10,366,TRUE,24h (calendar day)
+ERA5,Makkah,1993,43.4,1993-01-31,365,TRUE,24h (calendar day)
+ERA5,Makkah,1994,20.9,1994-01-15,365,TRUE,24h (calendar day)
+ERA5,Makkah,1995,68.8,1995-12-20,365,TRUE,24h (calendar day)
+ERA5,Makkah,1996,32.6,1996-01-10,366,TRUE,24h (calendar day)
+ERA5,Makkah,1997,26.7,1997-03-28,365,TRUE,24h (calendar day)
+ERA5,Makkah,1998,26.4,1998-01-09,365,TRUE,24h (calendar day)
+ERA5,Makkah,1999,35.7,1999-12-09,365,TRUE,24h (calendar day)
+ERA5,Makkah,2000,51.1,2000-11-16,366,TRUE,24h (calendar day)
+ERA5,Makkah,2001,26.4,2001-12-31,365,TRUE,24h (calendar day)
+ERA5,Makkah,2002,91.8,2002-01-06,365,TRUE,24h (calendar day)
+ERA5,Makkah,2003,49.7,2003-11-10,365,TRUE,24h (calendar day)
+ERA5,Makkah,2004,21.6,2004-01-23,366,TRUE,24h (calendar day)
+ERA5,Makkah,2005,54.6,2005-01-22,365,TRUE,24h (calendar day)
+ERA5,Makkah,2006,9.7,2006-12-10,365,TRUE,24h (calendar day)
+ERA5,Makkah,2007,18,2007-01-20,365,TRUE,24h (calendar day)
+ERA5,Makkah,2008,26.2,2008-01-11,366,TRUE,24h (calendar day)
+ERA5,Makkah,2009,11.2,2009-01-25,365,TRUE,24h (calendar day)
+ERA5,Makkah,2010,34.7,2010-12-30,365,TRUE,24h (calendar day)
+ERA5,Makkah,2011,23.3,2011-01-15,365,TRUE,24h (calendar day)
+ERA5,Makkah,2012,13.8,2012-12-25,366,TRUE,24h (calendar day)
+ERA5,Makkah,2013,10.9,2013-04-29,365,TRUE,24h (calendar day)
+ERA5,Makkah,2014,39.6,2014-01-05,365,TRUE,24h (calendar day)
+ERA5,Makkah,2015,29.2,2015-12-30,365,TRUE,24h (calendar day)
+ERA5,Makkah,2016,55.8,2016-04-12,366,TRUE,24h (calendar day)
+ERA5,Makkah,2017,8.2,2017-11-22,365,TRUE,24h (calendar day)
+ERA5,Makkah,2018,42.8,2018-04-26,365,TRUE,24h (calendar day)
+ERA5,Makkah,2019,9.7,2019-05-17,365,TRUE,24h (calendar day)
+ERA5,Makkah,2020,17,2020-11-26,366,TRUE,24h (calendar day)
+ERA5,Makkah,2021,19.8,2021-02-05,365,TRUE,24h (calendar day)
+ERA5,Makkah,2022,50.6,2022-12-23,365,TRUE,24h (calendar day)
+ERA5,Makkah,2023,30.9,2023-01-09,365,TRUE,24h (calendar day)
+ERA5,Makkah,2024,22.4,2024-02-10,366,TRUE,24h (calendar day)
+ERA5,Makkah,2025,26,2025-01-06,365,TRUE,24h (calendar day)
+ERA5,Makkah,2026,31,2026-03-26,308,FALSE,24h (calendar day)
+ERA5,Riyadh,1940,6.9,1940-03-02,365,TRUE,24h (calendar day)
+ERA5,Riyadh,1941,2.2,1941-05-01,365,TRUE,24h (calendar day)
+ERA5,Riyadh,1942,24.6,1942-12-20,365,TRUE,24h (calendar day)
+ERA5,Riyadh,1943,8.8,1943-03-21,365,TRUE,24h (calendar day)
+ERA5,Riyadh,1944,9.6,1944-01-26,366,TRUE,24h (calendar day)
+ERA5,Riyadh,1945,1.8,1945-01-27,365,TRUE,24h (calendar day)
+ERA5,Riyadh,1946,5.6,1946-03-13,365,TRUE,24h (calendar day)
+ERA5,Riyadh,1947,7.8,1947-03-18,365,TRUE,24h (calendar day)
+ERA5,Riyadh,1948,27.9,1948-04-13,366,TRUE,24h (calendar day)
+ERA5,Riyadh,1949,12,1949-12-06,365,TRUE,24h (calendar day)
+ERA5,Riyadh,1950,25.4,1950-05-13,365,TRUE,24h (calendar day)
+ERA5,Riyadh,1951,16.1,1951-02-16,365,TRUE,24h (calendar day)
+ERA5,Riyadh,1952,14.6,1952-04-22,366,TRUE,24h (calendar day)
+ERA5,Riyadh,1953,13.7,1953-12-10,365,TRUE,24h (calendar day)
+ERA5,Riyadh,1954,8.5,1954-12-02,365,TRUE,24h (calendar day)
+ERA5,Riyadh,1955,15.1,1955-01-17,365,TRUE,24h (calendar day)
+ERA5,Riyadh,1956,12.6,1956-01-14,366,TRUE,24h (calendar day)
+ERA5,Riyadh,1957,7.4,1957-01-12,365,TRUE,24h (calendar day)
+ERA5,Riyadh,1958,18.8,1958-01-08,365,TRUE,24h (calendar day)
+ERA5,Riyadh,1959,16.2,1959-11-28,365,TRUE,24h (calendar day)
+ERA5,Riyadh,1960,7.7,1960-12-10,366,TRUE,24h (calendar day)
+ERA5,Riyadh,1961,10,1961-04-30,365,TRUE,24h (calendar day)
+ERA5,Riyadh,1962,11.7,1962-11-22,365,TRUE,24h (calendar day)
+ERA5,Riyadh,1963,13.7,1963-11-07,365,TRUE,24h (calendar day)
+ERA5,Riyadh,1964,19.9,1964-12-16,366,TRUE,24h (calendar day)
+ERA5,Riyadh,1965,9.1,1965-01-29,365,TRUE,24h (calendar day)
+ERA5,Riyadh,1966,4.4,1966-02-04,365,TRUE,24h (calendar day)
+ERA5,Riyadh,1967,9,1967-03-01,365,TRUE,24h (calendar day)
+ERA5,Riyadh,1968,14.5,1968-02-10,366,TRUE,24h (calendar day)
+ERA5,Riyadh,1969,8.5,1969-01-05,365,TRUE,24h (calendar day)
+ERA5,Riyadh,1970,4.4,1970-01-21,365,TRUE,24h (calendar day)
+ERA5,Riyadh,1971,17.1,1971-04-09,365,TRUE,24h (calendar day)
+ERA5,Riyadh,1972,8.6,1972-04-29,366,TRUE,24h (calendar day)
+ERA5,Riyadh,1973,9.5,1973-12-28,365,TRUE,24h (calendar day)
+ERA5,Riyadh,1974,17,1974-03-23,365,TRUE,24h (calendar day)
+ERA5,Riyadh,1975,14.5,1975-03-31,365,TRUE,24h (calendar day)
+ERA5,Riyadh,1976,7.7,1976-03-24,366,TRUE,24h (calendar day)
+ERA5,Riyadh,1977,12.5,1977-04-10,365,TRUE,24h (calendar day)
+ERA5,Riyadh,1978,7.9,1978-02-09,365,TRUE,24h (calendar day)
+ERA5,Riyadh,1979,6.9,1979-01-10,365,TRUE,24h (calendar day)
+ERA5,Riyadh,1980,11.4,1980-02-11,366,TRUE,24h (calendar day)
+ERA5,Riyadh,1981,10.4,1981-03-06,365,TRUE,24h (calendar day)
+ERA5,Riyadh,1982,17.8,1982-11-06,365,TRUE,24h (calendar day)
+ERA5,Riyadh,1983,21.7,1983-04-03,365,TRUE,24h (calendar day)
+ERA5,Riyadh,1984,8.5,1984-12-28,366,TRUE,24h (calendar day)
+ERA5,Riyadh,1985,8.3,1985-01-24,365,TRUE,24h (calendar day)
+ERA5,Riyadh,1986,21.9,1986-04-20,365,TRUE,24h (calendar day)
+ERA5,Riyadh,1987,10.5,1987-03-29,365,TRUE,24h (calendar day)
+ERA5,Riyadh,1988,18.4,1988-02-24,366,TRUE,24h (calendar day)
+ERA5,Riyadh,1989,7.6,1989-03-28,365,TRUE,24h (calendar day)
+ERA5,Riyadh,1990,2.3,1990-01-28,365,TRUE,24h (calendar day)
+ERA5,Riyadh,1991,5.5,1991-01-12,365,TRUE,24h (calendar day)
+ERA5,Riyadh,1992,9.9,1992-03-16,366,TRUE,24h (calendar day)
+ERA5,Riyadh,1993,18.2,1993-01-12,365,TRUE,24h (calendar day)
+ERA5,Riyadh,1994,1.8,1994-01-16,365,TRUE,24h (calendar day)
+ERA5,Riyadh,1995,28.8,1995-03-21,365,TRUE,24h (calendar day)
+ERA5,Riyadh,1996,17,1996-01-23,366,TRUE,24h (calendar day)
+ERA5,Riyadh,1997,16.6,1997-11-12,365,TRUE,24h (calendar day)
+ERA5,Riyadh,1998,18.8,1998-01-05,365,TRUE,24h (calendar day)
+ERA5,Riyadh,1999,6.8,1999-01-15,365,TRUE,24h (calendar day)
+ERA5,Riyadh,2000,10.8,2000-01-17,366,TRUE,24h (calendar day)
+ERA5,Riyadh,2001,7.3,2001-12-08,365,TRUE,24h (calendar day)
+ERA5,Riyadh,2002,13.4,2002-03-02,365,TRUE,24h (calendar day)
+ERA5,Riyadh,2003,17.4,2003-04-21,365,TRUE,24h (calendar day)
+ERA5,Riyadh,2004,15.9,2004-01-17,366,TRUE,24h (calendar day)
+ERA5,Riyadh,2005,9.4,2005-02-25,365,TRUE,24h (calendar day)
+ERA5,Riyadh,2006,22.4,2006-12-16,365,TRUE,24h (calendar day)
+ERA5,Riyadh,2007,15.2,2007-04-12,365,TRUE,24h (calendar day)
+ERA5,Riyadh,2008,18.8,2008-11-03,366,TRUE,24h (calendar day)
+ERA5,Riyadh,2009,31.4,2009-04-03,365,TRUE,24h (calendar day)
+ERA5,Riyadh,2010,9.2,2010-05-03,365,TRUE,24h (calendar day)
+ERA5,Riyadh,2011,25.1,2011-11-29,365,TRUE,24h (calendar day)
+ERA5,Riyadh,2012,7.9,2012-12-16,366,TRUE,24h (calendar day)
+ERA5,Riyadh,2013,40.1,2013-04-30,365,TRUE,24h (calendar day)
+ERA5,Riyadh,2014,8.3,2014-01-06,365,TRUE,24h (calendar day)
+ERA5,Riyadh,2015,25.6,2015-03-26,365,TRUE,24h (calendar day)
+ERA5,Riyadh,2016,13.2,2016-11-28,366,TRUE,24h (calendar day)
+ERA5,Riyadh,2017,19.4,2017-02-16,365,TRUE,24h (calendar day)
+ERA5,Riyadh,2018,6.1,2018-03-01,365,TRUE,24h (calendar day)
+ERA5,Riyadh,2019,6.6,2019-12-10,365,TRUE,24h (calendar day)
+ERA5,Riyadh,2020,14.1,2020-01-05,366,TRUE,24h (calendar day)
+ERA5,Riyadh,2021,4.4,2021-01-08,365,TRUE,24h (calendar day)
+ERA5,Riyadh,2022,13.6,2022-12-30,365,TRUE,24h (calendar day)
+ERA5,Riyadh,2023,15.2,2023-01-06,365,TRUE,24h (calendar day)
+ERA5,Riyadh,2024,7.3,2024-05-01,366,TRUE,24h (calendar day)
+ERA5,Riyadh,2025,10.6,2025-12-18,365,TRUE,24h (calendar day)
+ERA5,Riyadh,2026,6.4,2026-03-03,308,FALSE,24h (calendar day)
+ERA5,Madinah,1940,10.4,1940-04-04,365,TRUE,24h (calendar day)
+ERA5,Madinah,1941,2.3,1941-04-03,365,TRUE,24h (calendar day)
+ERA5,Madinah,1942,8.1,1942-03-06,365,TRUE,24h (calendar day)
+ERA5,Madinah,1943,11.5,1943-01-11,365,TRUE,24h (calendar day)
+ERA5,Madinah,1944,10.6,1944-12-09,366,TRUE,24h (calendar day)
+ERA5,Madinah,1945,2.5,1945-12-29,365,TRUE,24h (calendar day)
+ERA5,Madinah,1946,4.2,1946-03-13,365,TRUE,24h (calendar day)
+ERA5,Madinah,1947,10.6,1947-11-19,365,TRUE,24h (calendar day)
+ERA5,Madinah,1948,2.5,1948-10-30,366,TRUE,24h (calendar day)
+ERA5,Madinah,1949,17.4,1949-03-16,365,TRUE,24h (calendar day)
+ERA5,Madinah,1950,6.6,1950-05-12,365,TRUE,24h (calendar day)
+ERA5,Madinah,1951,3.5,1951-05-28,365,TRUE,24h (calendar day)
+ERA5,Madinah,1952,36.4,1952-04-21,366,TRUE,24h (calendar day)
+ERA5,Madinah,1953,17.1,1953-11-16,365,TRUE,24h (calendar day)
+ERA5,Madinah,1954,2.3,1954-02-20,365,TRUE,24h (calendar day)
+ERA5,Madinah,1955,22.2,1955-12-25,365,TRUE,24h (calendar day)
+ERA5,Madinah,1956,7.8,1956-12-16,366,TRUE,24h (calendar day)
+ERA5,Madinah,1957,14.2,1957-04-27,365,TRUE,24h (calendar day)
+ERA5,Madinah,1958,7.1,1958-12-14,365,TRUE,24h (calendar day)
+ERA5,Madinah,1959,20.5,1959-12-28,365,TRUE,24h (calendar day)
+ERA5,Madinah,1960,14.6,1960-03-20,366,TRUE,24h (calendar day)
+ERA5,Madinah,1961,42.7,1961-12-05,365,TRUE,24h (calendar day)
+ERA5,Madinah,1962,12.5,1962-11-30,365,TRUE,24h (calendar day)
+ERA5,Madinah,1963,13.2,1963-04-10,365,TRUE,24h (calendar day)
+ERA5,Madinah,1964,29.2,1964-12-09,366,TRUE,24h (calendar day)
+ERA5,Madinah,1965,23.9,1965-11-08,365,TRUE,24h (calendar day)
+ERA5,Madinah,1966,25.2,1966-02-26,365,TRUE,24h (calendar day)
+ERA5,Madinah,1967,18.3,1967-11-25,365,TRUE,24h (calendar day)
+ERA5,Madinah,1968,10.2,1968-02-08,366,TRUE,24h (calendar day)
+ERA5,Madinah,1969,10,1969-01-04,365,TRUE,24h (calendar day)
+ERA5,Madinah,1970,5,1970-01-10,365,TRUE,24h (calendar day)
+ERA5,Madinah,1971,13.9,1971-04-12,365,TRUE,24h (calendar day)
+ERA5,Madinah,1972,16.5,1972-04-27,366,TRUE,24h (calendar day)
+ERA5,Madinah,1973,5.6,1973-11-09,365,TRUE,24h (calendar day)
+ERA5,Madinah,1974,20.5,1974-12-04,365,TRUE,24h (calendar day)
+ERA5,Madinah,1975,12.4,1975-04-07,365,TRUE,24h (calendar day)
+ERA5,Madinah,1976,6,1976-02-13,366,TRUE,24h (calendar day)
+ERA5,Madinah,1977,4.1,1977-12-13,365,TRUE,24h (calendar day)
+ERA5,Madinah,1978,4.3,1978-01-02,365,TRUE,24h (calendar day)
+ERA5,Madinah,1979,14.4,1979-01-17,365,TRUE,24h (calendar day)
+ERA5,Madinah,1980,2.7,1980-12-27,366,TRUE,24h (calendar day)
+ERA5,Madinah,1981,12.6,1981-03-25,365,TRUE,24h (calendar day)
+ERA5,Madinah,1982,44.2,1982-03-01,365,TRUE,24h (calendar day)
+ERA5,Madinah,1983,3.3,1983-04-21,365,TRUE,24h (calendar day)
+ERA5,Madinah,1984,4.4,1984-11-26,366,TRUE,24h (calendar day)
+ERA5,Madinah,1985,16.1,1985-01-28,365,TRUE,24h (calendar day)
+ERA5,Madinah,1986,9.8,1986-02-24,365,TRUE,24h (calendar day)
+ERA5,Madinah,1987,14.1,1987-03-03,365,TRUE,24h (calendar day)
+ERA5,Madinah,1988,3.3,1988-04-09,366,TRUE,24h (calendar day)
+ERA5,Madinah,1989,24.1,1989-03-13,365,TRUE,24h (calendar day)
+ERA5,Madinah,1990,3.9,1990-03-10,365,TRUE,24h (calendar day)
+ERA5,Madinah,1991,13.4,1991-01-02,365,TRUE,24h (calendar day)
+ERA5,Madinah,1992,13.9,1992-12-13,366,TRUE,24h (calendar day)
+ERA5,Madinah,1993,16.2,1993-12-23,365,TRUE,24h (calendar day)
+ERA5,Madinah,1994,18.1,1994-01-15,365,TRUE,24h (calendar day)
+ERA5,Madinah,1995,16.9,1995-03-20,365,TRUE,24h (calendar day)
+ERA5,Madinah,1996,7.2,1996-11-15,366,TRUE,24h (calendar day)
+ERA5,Madinah,1997,11.9,1997-01-15,365,TRUE,24h (calendar day)
+ERA5,Madinah,1998,2.3,1998-08-28,365,TRUE,24h (calendar day)
+ERA5,Madinah,1999,30,1999-12-09,365,TRUE,24h (calendar day)
+ERA5,Madinah,2000,5.2,2000-11-14,366,TRUE,24h (calendar day)
+ERA5,Madinah,2001,19.1,2001-12-31,365,TRUE,24h (calendar day)
+ERA5,Madinah,2002,3.9,2002-11-29,365,TRUE,24h (calendar day)
+ERA5,Madinah,2003,2.8,2003-08-07,365,TRUE,24h (calendar day)
+ERA5,Madinah,2004,12.1,2004-01-07,366,TRUE,24h (calendar day)
+ERA5,Madinah,2005,58,2005-01-22,365,TRUE,24h (calendar day)
+ERA5,Madinah,2006,11.5,2006-02-03,365,TRUE,24h (calendar day)
+ERA5,Madinah,2007,4.5,2007-01-05,365,TRUE,24h (calendar day)
+ERA5,Madinah,2008,13.1,2008-01-22,366,TRUE,24h (calendar day)
+ERA5,Madinah,2009,4.6,2009-12-22,365,TRUE,24h (calendar day)
+ERA5,Madinah,2010,12.5,2010-03-23,365,TRUE,24h (calendar day)
+ERA5,Madinah,2011,10.8,2011-01-26,365,TRUE,24h (calendar day)
+ERA5,Madinah,2012,7,2012-11-28,366,TRUE,24h (calendar day)
+ERA5,Madinah,2013,6.5,2013-01-29,365,TRUE,24h (calendar day)
+ERA5,Madinah,2014,5.2,2014-04-12,365,TRUE,24h (calendar day)
+ERA5,Madinah,2015,11.6,2015-12-30,365,TRUE,24h (calendar day)
+ERA5,Madinah,2016,3.9,2016-04-29,366,TRUE,24h (calendar day)
+ERA5,Madinah,2017,1.3,2017-11-21,365,TRUE,24h (calendar day)
+ERA5,Madinah,2018,8.5,2018-11-03,365,TRUE,24h (calendar day)
+ERA5,Madinah,2019,19.2,2019-01-28,365,TRUE,24h (calendar day)
+ERA5,Madinah,2020,20.4,2020-12-27,366,TRUE,24h (calendar day)
+ERA5,Madinah,2021,3.4,2021-02-05,365,TRUE,24h (calendar day)
+ERA5,Madinah,2022,18.6,2022-04-27,365,TRUE,24h (calendar day)
+ERA5,Madinah,2023,48.9,2023-01-03,365,TRUE,24h (calendar day)
+ERA5,Madinah,2024,9.7,2024-03-29,366,TRUE,24h (calendar day)
+ERA5,Madinah,2025,6.2,2025-12-09,365,TRUE,24h (calendar day)
+ERA5,Madinah,2026,10.1,2026-03-26,308,FALSE,24h (calendar day)
+ERA5,Dammam,1940,7.3,1940-02-10,365,TRUE,24h (calendar day)
+ERA5,Dammam,1941,1.2,1941-04-06,365,TRUE,24h (calendar day)
+ERA5,Dammam,1942,15.2,1942-12-20,365,TRUE,24h (calendar day)
+ERA5,Dammam,1943,9,1943-03-22,365,TRUE,24h (calendar day)
+ERA5,Dammam,1944,7.6,1944-01-26,366,TRUE,24h (calendar day)
+ERA5,Dammam,1945,4.6,1945-01-16,365,TRUE,24h (calendar day)
+ERA5,Dammam,1946,10.3,1946-12-02,365,TRUE,24h (calendar day)
+ERA5,Dammam,1947,21.8,1947-11-25,365,TRUE,24h (calendar day)
+ERA5,Dammam,1948,18.4,1948-02-29,366,TRUE,24h (calendar day)
+ERA5,Dammam,1949,14.7,1949-01-26,365,TRUE,24h (calendar day)
+ERA5,Dammam,1950,9.7,1950-12-01,365,TRUE,24h (calendar day)
+ERA5,Dammam,1951,26.3,1951-02-16,365,TRUE,24h (calendar day)
+ERA5,Dammam,1952,11.6,1952-12-23,366,TRUE,24h (calendar day)
+ERA5,Dammam,1953,26.6,1953-02-26,365,TRUE,24h (calendar day)
+ERA5,Dammam,1954,26.8,1954-11-13,365,TRUE,24h (calendar day)
+ERA5,Dammam,1955,22.4,1955-01-18,365,TRUE,24h (calendar day)
+ERA5,Dammam,1956,11.3,1956-01-15,366,TRUE,24h (calendar day)
+ERA5,Dammam,1957,35.4,1957-04-12,365,TRUE,24h (calendar day)
+ERA5,Dammam,1958,27.9,1958-01-08,365,TRUE,24h (calendar day)
+ERA5,Dammam,1959,18.2,1959-01-16,365,TRUE,24h (calendar day)
+ERA5,Dammam,1960,3.4,1960-12-09,366,TRUE,24h (calendar day)
+ERA5,Dammam,1961,18.9,1961-02-02,365,TRUE,24h (calendar day)
+ERA5,Dammam,1962,17.7,1962-04-24,365,TRUE,24h (calendar day)
+ERA5,Dammam,1963,10.6,1963-05-10,365,TRUE,24h (calendar day)
+ERA5,Dammam,1964,30.5,1964-12-16,366,TRUE,24h (calendar day)
+ERA5,Dammam,1965,16.1,1965-01-27,365,TRUE,24h (calendar day)
+ERA5,Dammam,1966,8.8,1966-02-09,365,TRUE,24h (calendar day)
+ERA5,Dammam,1967,5.7,1967-11-19,365,TRUE,24h (calendar day)
+ERA5,Dammam,1968,19.5,1968-02-11,366,TRUE,24h (calendar day)
+ERA5,Dammam,1969,9,1969-01-05,365,TRUE,24h (calendar day)
+ERA5,Dammam,1970,10.6,1970-01-11,365,TRUE,24h (calendar day)
+ERA5,Dammam,1971,5.5,1971-04-01,365,TRUE,24h (calendar day)
+ERA5,Dammam,1972,23.8,1972-01-28,366,TRUE,24h (calendar day)
+ERA5,Dammam,1973,10,1973-12-29,365,TRUE,24h (calendar day)
+ERA5,Dammam,1974,10.7,1974-12-26,365,TRUE,24h (calendar day)
+ERA5,Dammam,1975,6.6,1975-02-02,365,TRUE,24h (calendar day)
+ERA5,Dammam,1976,15.8,1976-02-13,366,TRUE,24h (calendar day)
+ERA5,Dammam,1977,23.2,1977-01-05,365,TRUE,24h (calendar day)
+ERA5,Dammam,1978,5.9,1978-11-17,365,TRUE,24h (calendar day)
+ERA5,Dammam,1979,11.5,1979-03-12,365,TRUE,24h (calendar day)
+ERA5,Dammam,1980,12.8,1980-02-10,366,TRUE,24h (calendar day)
+ERA5,Dammam,1981,2.5,1981-01-12,365,TRUE,24h (calendar day)
+ERA5,Dammam,1982,29.5,1982-11-03,365,TRUE,24h (calendar day)
+ERA5,Dammam,1983,37.7,1983-03-15,365,TRUE,24h (calendar day)
+ERA5,Dammam,1984,10.7,1984-03-21,366,TRUE,24h (calendar day)
+ERA5,Dammam,1985,10.8,1985-12-05,365,TRUE,24h (calendar day)
+ERA5,Dammam,1986,16.7,1986-04-22,365,TRUE,24h (calendar day)
+ERA5,Dammam,1987,8.3,1987-03-29,365,TRUE,24h (calendar day)
+ERA5,Dammam,1988,18.9,1988-02-23,366,TRUE,24h (calendar day)
+ERA5,Dammam,1989,15.2,1989-03-28,365,TRUE,24h (calendar day)
+ERA5,Dammam,1990,7.9,1990-01-14,365,TRUE,24h (calendar day)
+ERA5,Dammam,1991,21.8,1991-12-06,365,TRUE,24h (calendar day)
+ERA5,Dammam,1992,14.1,1992-12-27,366,TRUE,24h (calendar day)
+ERA5,Dammam,1993,20.7,1993-02-03,365,TRUE,24h (calendar day)
+ERA5,Dammam,1994,9.5,1994-03-26,365,TRUE,24h (calendar day)
+ERA5,Dammam,1995,37.1,1995-03-21,365,TRUE,24h (calendar day)
+ERA5,Dammam,1996,26.3,1996-01-11,366,TRUE,24h (calendar day)
+ERA5,Dammam,1997,57.5,1997-11-12,365,TRUE,24h (calendar day)
+ERA5,Dammam,1998,18,1998-03-09,365,TRUE,24h (calendar day)
+ERA5,Dammam,1999,14.6,1999-01-16,365,TRUE,24h (calendar day)
+ERA5,Dammam,2000,12.5,2000-11-09,366,TRUE,24h (calendar day)
+ERA5,Dammam,2001,26.5,2001-01-08,365,TRUE,24h (calendar day)
+ERA5,Dammam,2002,6.6,2002-04-11,365,TRUE,24h (calendar day)
+ERA5,Dammam,2003,24.8,2003-12-05,365,TRUE,24h (calendar day)
+ERA5,Dammam,2004,14.2,2004-12-08,366,TRUE,24h (calendar day)
+ERA5,Dammam,2005,8.6,2005-01-23,365,TRUE,24h (calendar day)
+ERA5,Dammam,2006,26.8,2006-12-01,365,TRUE,24h (calendar day)
+ERA5,Dammam,2007,14.6,2007-02-02,365,TRUE,24h (calendar day)
+ERA5,Dammam,2008,13.3,2008-01-13,366,TRUE,24h (calendar day)
+ERA5,Dammam,2009,11.7,2009-04-03,365,TRUE,24h (calendar day)
+ERA5,Dammam,2010,2.1,2010-05-03,365,TRUE,24h (calendar day)
+ERA5,Dammam,2011,23.1,2011-11-29,365,TRUE,24h (calendar day)
+ERA5,Dammam,2012,9.2,2012-12-16,366,TRUE,24h (calendar day)
+ERA5,Dammam,2013,50.3,2013-11-20,365,TRUE,24h (calendar day)
+ERA5,Dammam,2014,20.4,2014-01-06,365,TRUE,24h (calendar day)
+ERA5,Dammam,2015,31.8,2015-11-25,365,TRUE,24h (calendar day)
+ERA5,Dammam,2016,13.3,2016-11-27,366,TRUE,24h (calendar day)
+ERA5,Dammam,2017,44.4,2017-02-17,365,TRUE,24h (calendar day)
+ERA5,Dammam,2018,13.9,2018-11-25,365,TRUE,24h (calendar day)
+ERA5,Dammam,2019,27.7,2019-04-13,365,TRUE,24h (calendar day)
+ERA5,Dammam,2020,8.9,2020-01-05,366,TRUE,24h (calendar day)
+ERA5,Dammam,2021,2.9,2021-02-25,365,TRUE,24h (calendar day)
+ERA5,Dammam,2022,11.6,2022-01-02,365,TRUE,24h (calendar day)
+ERA5,Dammam,2023,24.9,2023-01-05,365,TRUE,24h (calendar day)
+ERA5,Dammam,2024,22.1,2024-04-16,366,TRUE,24h (calendar day)
+ERA5,Dammam,2025,28.6,2025-12-16,365,TRUE,24h (calendar day)
+ERA5,Dammam,2026,29.4,2026-03-26,308,FALSE,24h (calendar day)
+ERA5,Abha,1940,13.1,1940-06-19,365,TRUE,24h (calendar day)
+ERA5,Abha,1941,28.7,1941-07-22,365,TRUE,24h (calendar day)
+ERA5,Abha,1942,92.5,1942-10-18,365,TRUE,24h (calendar day)
+ERA5,Abha,1943,31.7,1943-08-29,365,TRUE,24h (calendar day)
+ERA5,Abha,1944,27.8,1944-04-21,366,TRUE,24h (calendar day)
+ERA5,Abha,1945,26.6,1945-06-03,365,TRUE,24h (calendar day)
+ERA5,Abha,1946,29.6,1946-08-18,365,TRUE,24h (calendar day)
+ERA5,Abha,1947,65.3,1947-09-14,365,TRUE,24h (calendar day)
+ERA5,Abha,1948,63.9,1948-08-04,366,TRUE,24h (calendar day)
+ERA5,Abha,1949,58.2,1949-08-30,365,TRUE,24h (calendar day)
+ERA5,Abha,1950,76.1,1950-07-19,365,TRUE,24h (calendar day)
+ERA5,Abha,1951,40.1,1951-08-31,365,TRUE,24h (calendar day)
+ERA5,Abha,1952,34.7,1952-09-06,366,TRUE,24h (calendar day)
+ERA5,Abha,1953,70.9,1953-01-01,365,TRUE,24h (calendar day)
+ERA5,Abha,1954,67.7,1954-09-04,365,TRUE,24h (calendar day)
+ERA5,Abha,1955,51,1955-08-05,365,TRUE,24h (calendar day)
+ERA5,Abha,1956,31.8,1956-07-31,366,TRUE,24h (calendar day)
+ERA5,Abha,1957,146.7,1957-08-17,365,TRUE,24h (calendar day)
+ERA5,Abha,1958,49.7,1958-01-08,365,TRUE,24h (calendar day)
+ERA5,Abha,1959,22.8,1959-08-17,365,TRUE,24h (calendar day)
+ERA5,Abha,1960,33.9,1960-08-24,366,TRUE,24h (calendar day)
+ERA5,Abha,1961,17.1,1961-07-25,365,TRUE,24h (calendar day)
+ERA5,Abha,1962,105.8,1962-08-25,365,TRUE,24h (calendar day)
+ERA5,Abha,1963,25.4,1963-08-07,365,TRUE,24h (calendar day)
+ERA5,Abha,1964,65.5,1964-12-16,366,TRUE,24h (calendar day)
+ERA5,Abha,1965,44.5,1965-08-28,365,TRUE,24h (calendar day)
+ERA5,Abha,1966,131.9,1966-07-15,365,TRUE,24h (calendar day)
+ERA5,Abha,1967,26.4,1967-07-18,365,TRUE,24h (calendar day)
+ERA5,Abha,1968,29.9,1968-02-11,366,TRUE,24h (calendar day)
+ERA5,Abha,1969,35,1969-08-23,365,TRUE,24h (calendar day)
+ERA5,Abha,1970,92.1,1970-08-30,365,TRUE,24h (calendar day)
+ERA5,Abha,1971,116.9,1971-09-05,365,TRUE,24h (calendar day)
+ERA5,Abha,1972,19.9,1972-08-24,366,TRUE,24h (calendar day)
+ERA5,Abha,1973,110.9,1973-09-14,365,TRUE,24h (calendar day)
+ERA5,Abha,1974,29,1974-08-04,365,TRUE,24h (calendar day)
+ERA5,Abha,1975,27,1975-08-03,365,TRUE,24h (calendar day)
+ERA5,Abha,1976,16.7,1976-09-13,366,TRUE,24h (calendar day)
+ERA5,Abha,1977,59.9,1977-01-19,365,TRUE,24h (calendar day)
+ERA5,Abha,1978,26.5,1978-07-16,365,TRUE,24h (calendar day)
+ERA5,Abha,1979,35.8,1979-07-25,365,TRUE,24h (calendar day)
+ERA5,Abha,1980,78.2,1980-06-05,366,TRUE,24h (calendar day)
+ERA5,Abha,1981,22.6,1981-08-08,365,TRUE,24h (calendar day)
+ERA5,Abha,1982,55.6,1982-02-13,365,TRUE,24h (calendar day)
+ERA5,Abha,1983,52.3,1983-02-03,365,TRUE,24h (calendar day)
+ERA5,Abha,1984,22.7,1984-05-14,366,TRUE,24h (calendar day)
+ERA5,Abha,1985,89.1,1985-09-08,365,TRUE,24h (calendar day)
+ERA5,Abha,1986,32.1,1986-08-03,365,TRUE,24h (calendar day)
+ERA5,Abha,1987,20.2,1987-06-08,365,TRUE,24h (calendar day)
+ERA5,Abha,1988,233.4,1988-09-11,366,TRUE,24h (calendar day)
+ERA5,Abha,1989,47.5,1989-06-09,365,TRUE,24h (calendar day)
+ERA5,Abha,1990,34.2,1990-04-27,365,TRUE,24h (calendar day)
+ERA5,Abha,1991,17.8,1991-07-04,365,TRUE,24h (calendar day)
+ERA5,Abha,1992,41.2,1992-01-11,366,TRUE,24h (calendar day)
+ERA5,Abha,1993,41.2,1993-07-28,365,TRUE,24h (calendar day)
+ERA5,Abha,1994,17.6,1994-07-22,365,TRUE,24h (calendar day)
+ERA5,Abha,1995,79.8,1995-08-15,365,TRUE,24h (calendar day)
+ERA5,Abha,1996,264,1996-09-04,366,TRUE,24h (calendar day)
+ERA5,Abha,1997,41.9,1997-08-13,365,TRUE,24h (calendar day)
+ERA5,Abha,1998,214.9,1998-09-10,365,TRUE,24h (calendar day)
+ERA5,Abha,1999,181.8,1999-08-24,365,TRUE,24h (calendar day)
+ERA5,Abha,2000,122.7,2000-07-22,366,TRUE,24h (calendar day)
+ERA5,Abha,2001,164.3,2001-09-05,365,TRUE,24h (calendar day)
+ERA5,Abha,2002,149,2002-08-24,365,TRUE,24h (calendar day)
+ERA5,Abha,2003,152.6,2003-08-04,365,TRUE,24h (calendar day)
+ERA5,Abha,2004,158.3,2004-09-12,366,TRUE,24h (calendar day)
+ERA5,Abha,2005,49.4,2005-08-30,365,TRUE,24h (calendar day)
+ERA5,Abha,2006,129.8,2006-08-28,365,TRUE,24h (calendar day)
+ERA5,Abha,2007,30,2007-08-18,365,TRUE,24h (calendar day)
+ERA5,Abha,2008,15.6,2008-05-31,366,TRUE,24h (calendar day)
+ERA5,Abha,2009,55,2009-08-30,365,TRUE,24h (calendar day)
+ERA5,Abha,2010,27.5,2010-07-11,365,TRUE,24h (calendar day)
+ERA5,Abha,2011,119.4,2011-05-21,365,TRUE,24h (calendar day)
+ERA5,Abha,2012,38.3,2012-10-28,366,TRUE,24h (calendar day)
+ERA5,Abha,2013,25.8,2013-08-13,365,TRUE,24h (calendar day)
+ERA5,Abha,2014,16.5,2014-08-26,365,TRUE,24h (calendar day)
+ERA5,Abha,2015,19.2,2015-09-16,365,TRUE,24h (calendar day)
+ERA5,Abha,2016,48.6,2016-04-13,366,TRUE,24h (calendar day)
+ERA5,Abha,2017,65.2,2017-09-16,365,TRUE,24h (calendar day)
+ERA5,Abha,2018,48.9,2018-09-14,365,TRUE,24h (calendar day)
+ERA5,Abha,2019,71.2,2019-06-11,365,TRUE,24h (calendar day)
+ERA5,Abha,2020,19.3,2020-08-03,366,TRUE,24h (calendar day)
+ERA5,Abha,2021,208,2021-08-30,365,TRUE,24h (calendar day)
+ERA5,Abha,2022,29.4,2022-08-05,365,TRUE,24h (calendar day)
+ERA5,Abha,2023,33.6,2023-09-26,365,TRUE,24h (calendar day)
+ERA5,Abha,2024,95,2024-08-14,366,TRUE,24h (calendar day)
+ERA5,Abha,2025,21.3,2025-08-10,365,TRUE,24h (calendar day)
+ERA5,Abha,2026,28.3,2026-04-05,308,FALSE,24h (calendar day)
+POWER,Jeddah,1981,2.51,1981-09-25,365,TRUE,24h (calendar day)
+POWER,Jeddah,1982,8.87,1982-11-22,365,TRUE,24h (calendar day)
+POWER,Jeddah,1983,40.14,1983-03-28,365,TRUE,24h (calendar day)
+POWER,Jeddah,1984,4.28,1984-08-19,366,TRUE,24h (calendar day)
+POWER,Jeddah,1985,5.16,1985-05-19,365,TRUE,24h (calendar day)
+POWER,Jeddah,1986,5.63,1986-03-28,365,TRUE,24h (calendar day)
+POWER,Jeddah,1987,6.82,1987-05-11,365,TRUE,24h (calendar day)
+POWER,Jeddah,1988,8.2,1988-12-30,366,TRUE,24h (calendar day)
+POWER,Jeddah,1989,1.68,1989-01-02,365,TRUE,24h (calendar day)
+POWER,Jeddah,1990,0.38,1990-04-27,365,TRUE,24h (calendar day)
+POWER,Jeddah,1991,2.98,1991-11-30,365,TRUE,24h (calendar day)
+POWER,Jeddah,1992,11.49,1992-01-10,366,TRUE,24h (calendar day)
+POWER,Jeddah,1993,12.44,1993-12-23,365,TRUE,24h (calendar day)
+POWER,Jeddah,1994,1.97,1994-01-15,365,TRUE,24h (calendar day)
+POWER,Jeddah,1995,3.89,1995-01-13,365,TRUE,24h (calendar day)
+POWER,Jeddah,1996,7.18,1996-11-19,366,TRUE,24h (calendar day)
+POWER,Jeddah,1997,9.43,1997-10-19,365,TRUE,24h (calendar day)
+POWER,Jeddah,1998,34.2,1998-11-11,365,TRUE,24h (calendar day)
+POWER,Jeddah,1999,14.77,1999-01-08,365,TRUE,24h (calendar day)
+POWER,Jeddah,2000,0.95,2000-11-09,366,TRUE,24h (calendar day)
+POWER,Jeddah,2001,1.78,2001-12-31,365,TRUE,24h (calendar day)
+POWER,Jeddah,2002,32.4,2002-11-30,365,TRUE,24h (calendar day)
+POWER,Jeddah,2003,46.63,2003-11-10,365,TRUE,24h (calendar day)
+POWER,Jeddah,2004,23.35,2004-01-23,366,TRUE,24h (calendar day)
+POWER,Jeddah,2005,40.95,2005-04-28,365,TRUE,24h (calendar day)
+POWER,Jeddah,2006,26.65,2006-10-29,365,TRUE,24h (calendar day)
+POWER,Jeddah,2007,4.65,2007-01-30,365,TRUE,24h (calendar day)
+POWER,Jeddah,2008,16.2,2008-01-11,366,TRUE,24h (calendar day)
+POWER,Jeddah,2009,35.7,2009-11-25,365,TRUE,24h (calendar day)
+POWER,Jeddah,2010,37.52,2010-12-30,365,TRUE,24h (calendar day)
+POWER,Jeddah,2011,6.32,2011-01-26,365,TRUE,24h (calendar day)
+POWER,Jeddah,2012,9.08,2012-12-25,366,TRUE,24h (calendar day)
+POWER,Jeddah,2013,3.64,2013-04-29,365,TRUE,24h (calendar day)
+POWER,Jeddah,2014,12.88,2014-01-05,365,TRUE,24h (calendar day)
+POWER,Jeddah,2015,10.99,2015-11-17,365,TRUE,24h (calendar day)
+POWER,Jeddah,2016,6.47,2016-04-29,366,TRUE,24h (calendar day)
+POWER,Jeddah,2017,4.57,2017-04-29,365,TRUE,24h (calendar day)
+POWER,Jeddah,2018,11.28,2018-11-23,365,TRUE,24h (calendar day)
+POWER,Jeddah,2019,13.72,2019-01-28,365,TRUE,24h (calendar day)
+POWER,Jeddah,2020,9.18,2020-09-05,366,TRUE,24h (calendar day)
+POWER,Jeddah,2021,16.6,2021-02-06,365,TRUE,24h (calendar day)
+POWER,Jeddah,2022,55.31,2022-11-24,365,TRUE,24h (calendar day)
+POWER,Jeddah,2023,22.98,2023-12-23,365,TRUE,24h (calendar day)
+POWER,Jeddah,2024,9.39,2024-09-01,366,TRUE,24h (calendar day)
+POWER,Jeddah,2025,45.22,2025-12-09,365,TRUE,24h (calendar day)
+POWER,Makkah,1981,4.96,1981-09-25,365,TRUE,24h (calendar day)
+POWER,Makkah,1982,8.07,1982-11-22,365,TRUE,24h (calendar day)
+POWER,Makkah,1983,38,1983-03-28,365,TRUE,24h (calendar day)
+POWER,Makkah,1984,4.86,1984-08-19,366,TRUE,24h (calendar day)
+POWER,Makkah,1985,6.14,1985-05-19,365,TRUE,24h (calendar day)
+POWER,Makkah,1986,6.31,1986-03-28,365,TRUE,24h (calendar day)
+POWER,Makkah,1987,8.34,1987-05-11,365,TRUE,24h (calendar day)
+POWER,Makkah,1988,9.03,1988-12-30,366,TRUE,24h (calendar day)
+POWER,Makkah,1989,2.52,1989-04-10,365,TRUE,24h (calendar day)
+POWER,Makkah,1990,0.74,1990-04-27,365,TRUE,24h (calendar day)
+POWER,Makkah,1991,3.19,1991-11-30,365,TRUE,24h (calendar day)
+POWER,Makkah,1992,6.71,1992-11-02,366,TRUE,24h (calendar day)
+POWER,Makkah,1993,8.15,1993-12-08,365,TRUE,24h (calendar day)
+POWER,Makkah,1994,1.22,1994-01-15,365,TRUE,24h (calendar day)
+POWER,Makkah,1995,2.49,1995-01-13,365,TRUE,24h (calendar day)
+POWER,Makkah,1996,14.97,1996-11-15,366,TRUE,24h (calendar day)
+POWER,Makkah,1997,5.63,1997-10-19,365,TRUE,24h (calendar day)
+POWER,Makkah,1998,19.69,1998-11-11,365,TRUE,24h (calendar day)
+POWER,Makkah,1999,10.03,1999-01-08,365,TRUE,24h (calendar day)
+POWER,Makkah,2000,0.98,2000-11-09,366,TRUE,24h (calendar day)
+POWER,Makkah,2001,1.57,2001-12-17,365,TRUE,24h (calendar day)
+POWER,Makkah,2002,31.25,2002-11-30,365,TRUE,24h (calendar day)
+POWER,Makkah,2003,38.4,2003-11-10,365,TRUE,24h (calendar day)
+POWER,Makkah,2004,14.7,2004-01-23,366,TRUE,24h (calendar day)
+POWER,Makkah,2005,48.75,2005-04-28,365,TRUE,24h (calendar day)
+POWER,Makkah,2006,31.84,2006-10-29,365,TRUE,24h (calendar day)
+POWER,Makkah,2007,5.57,2007-01-30,365,TRUE,24h (calendar day)
+POWER,Makkah,2008,18.95,2008-01-11,366,TRUE,24h (calendar day)
+POWER,Makkah,2009,23.67,2009-11-25,365,TRUE,24h (calendar day)
+POWER,Makkah,2010,30.03,2010-12-30,365,TRUE,24h (calendar day)
+POWER,Makkah,2011,3.83,2011-03-17,365,TRUE,24h (calendar day)
+POWER,Makkah,2012,7.9,2012-12-25,366,TRUE,24h (calendar day)
+POWER,Makkah,2013,7.56,2013-04-29,365,TRUE,24h (calendar day)
+POWER,Makkah,2014,14.01,2014-01-05,365,TRUE,24h (calendar day)
+POWER,Makkah,2015,9.34,2015-05-06,365,TRUE,24h (calendar day)
+POWER,Makkah,2016,7.34,2016-04-29,366,TRUE,24h (calendar day)
+POWER,Makkah,2017,10.79,2017-04-29,365,TRUE,24h (calendar day)
+POWER,Makkah,2018,15.27,2018-06-09,365,TRUE,24h (calendar day)
+POWER,Makkah,2019,8.59,2019-01-28,365,TRUE,24h (calendar day)
+POWER,Makkah,2020,12.29,2020-05-14,366,TRUE,24h (calendar day)
+POWER,Makkah,2021,16.85,2021-04-18,365,TRUE,24h (calendar day)
+POWER,Makkah,2022,34.27,2022-12-30,365,TRUE,24h (calendar day)
+POWER,Makkah,2023,16.67,2023-12-23,365,TRUE,24h (calendar day)
+POWER,Makkah,2024,16.38,2024-09-01,366,TRUE,24h (calendar day)
+POWER,Makkah,2025,31.66,2025-12-09,365,TRUE,24h (calendar day)
+POWER,Riyadh,1981,13.65,1981-02-11,365,TRUE,24h (calendar day)
+POWER,Riyadh,1982,35.49,1982-02-13,365,TRUE,24h (calendar day)
+POWER,Riyadh,1983,10.32,1983-01-19,365,TRUE,24h (calendar day)
+POWER,Riyadh,1984,61.94,1984-02-28,366,TRUE,24h (calendar day)
+POWER,Riyadh,1985,7.7,1985-01-03,365,TRUE,24h (calendar day)
+POWER,Riyadh,1986,9.18,1986-04-09,365,TRUE,24h (calendar day)
+POWER,Riyadh,1987,7.28,1987-03-29,365,TRUE,24h (calendar day)
+POWER,Riyadh,1988,2.8,1988-02-16,366,TRUE,24h (calendar day)
+POWER,Riyadh,1989,2.39,1989-03-17,365,TRUE,24h (calendar day)
+POWER,Riyadh,1990,18.11,1990-01-14,365,TRUE,24h (calendar day)
+POWER,Riyadh,1991,7.12,1991-01-22,365,TRUE,24h (calendar day)
+POWER,Riyadh,1992,13.5,1992-02-01,366,TRUE,24h (calendar day)
+POWER,Riyadh,1993,22.87,1993-10-26,365,TRUE,24h (calendar day)
+POWER,Riyadh,1994,0.59,1994-04-16,365,TRUE,24h (calendar day)
+POWER,Riyadh,1995,35.81,1995-02-06,365,TRUE,24h (calendar day)
+POWER,Riyadh,1996,16.75,1996-03-22,366,TRUE,24h (calendar day)
+POWER,Riyadh,1997,7.81,1997-11-08,365,TRUE,24h (calendar day)
+POWER,Riyadh,1998,19.06,1998-01-09,365,TRUE,24h (calendar day)
+POWER,Riyadh,1999,2.88,1999-01-15,365,TRUE,24h (calendar day)
+POWER,Riyadh,2000,4.62,2000-11-23,366,TRUE,24h (calendar day)
+POWER,Riyadh,2001,7.97,2001-03-22,365,TRUE,24h (calendar day)
+POWER,Riyadh,2002,4.1,2002-03-09,365,TRUE,24h (calendar day)
+POWER,Riyadh,2003,43.08,2003-12-03,365,TRUE,24h (calendar day)
+POWER,Riyadh,2004,15.42,2004-01-17,366,TRUE,24h (calendar day)
+POWER,Riyadh,2005,22.23,2005-02-25,365,TRUE,24h (calendar day)
+POWER,Riyadh,2006,10.94,2006-11-20,365,TRUE,24h (calendar day)
+POWER,Riyadh,2007,9.4,2007-02-01,365,TRUE,24h (calendar day)
+POWER,Riyadh,2008,5.14,2008-11-04,366,TRUE,24h (calendar day)
+POWER,Riyadh,2009,7.19,2009-12-04,365,TRUE,24h (calendar day)
+POWER,Riyadh,2010,6.09,2010-05-06,365,TRUE,24h (calendar day)
+POWER,Riyadh,2011,21.33,2011-01-18,365,TRUE,24h (calendar day)
+POWER,Riyadh,2012,10.32,2012-12-16,366,TRUE,24h (calendar day)
+POWER,Riyadh,2013,8.69,2013-04-27,365,TRUE,24h (calendar day)
+POWER,Riyadh,2014,33.95,2014-01-06,365,TRUE,24h (calendar day)
+POWER,Riyadh,2015,5.23,2015-11-25,365,TRUE,24h (calendar day)
+POWER,Riyadh,2016,21.1,2016-11-26,366,TRUE,24h (calendar day)
+POWER,Riyadh,2017,6.17,2017-11-23,365,TRUE,24h (calendar day)
+POWER,Riyadh,2018,9.19,2018-12-15,365,TRUE,24h (calendar day)
+POWER,Riyadh,2019,6.11,2019-11-19,365,TRUE,24h (calendar day)
+POWER,Riyadh,2020,12.97,2020-04-21,366,TRUE,24h (calendar day)
+POWER,Riyadh,2021,6.75,2021-01-08,365,TRUE,24h (calendar day)
+POWER,Riyadh,2022,32.62,2022-12-10,365,TRUE,24h (calendar day)
+POWER,Riyadh,2023,19.88,2023-01-05,365,TRUE,24h (calendar day)
+POWER,Riyadh,2024,12.62,2024-05-01,366,TRUE,24h (calendar day)
+POWER,Riyadh,2025,16.13,2025-03-22,365,TRUE,24h (calendar day)
+POWER,Madinah,1981,3.78,1981-02-10,365,TRUE,24h (calendar day)
+POWER,Madinah,1982,5.34,1982-11-22,365,TRUE,24h (calendar day)
+POWER,Madinah,1983,9.12,1983-03-28,365,TRUE,24h (calendar day)
+POWER,Madinah,1984,4.99,1984-11-25,366,TRUE,24h (calendar day)
+POWER,Madinah,1985,12.04,1985-01-19,365,TRUE,24h (calendar day)
+POWER,Madinah,1986,8.54,1986-09-30,365,TRUE,24h (calendar day)
+POWER,Madinah,1987,0.09,1987-05-23,365,TRUE,24h (calendar day)
+POWER,Madinah,1988,0.18,1988-01-05,366,TRUE,24h (calendar day)
+POWER,Madinah,1989,26.32,1989-03-13,365,TRUE,24h (calendar day)
+POWER,Madinah,1990,0.02,1990-09-02,365,TRUE,24h (calendar day)
+POWER,Madinah,1991,5.66,1991-01-13,365,TRUE,24h (calendar day)
+POWER,Madinah,1992,13.08,1992-11-14,366,TRUE,24h (calendar day)
+POWER,Madinah,1993,17.88,1993-03-20,365,TRUE,24h (calendar day)
+POWER,Madinah,1994,1.69,1994-11-04,365,TRUE,24h (calendar day)
+POWER,Madinah,1995,4.17,1995-12-24,365,TRUE,24h (calendar day)
+POWER,Madinah,1996,0.39,1996-11-18,366,TRUE,24h (calendar day)
+POWER,Madinah,1997,4.01,1997-12-13,365,TRUE,24h (calendar day)
+POWER,Madinah,1998,12.57,1998-04-29,365,TRUE,24h (calendar day)
+POWER,Madinah,1999,0.37,1999-04-17,365,TRUE,24h (calendar day)
+POWER,Madinah,2000,33.09,2000-11-16,366,TRUE,24h (calendar day)
+POWER,Madinah,2001,8.49,2001-12-31,365,TRUE,24h (calendar day)
+POWER,Madinah,2002,9.09,2002-11-30,365,TRUE,24h (calendar day)
+POWER,Madinah,2003,5.57,2003-01-14,365,TRUE,24h (calendar day)
+POWER,Madinah,2004,33.43,2004-08-25,366,TRUE,24h (calendar day)
+POWER,Madinah,2005,30.89,2005-01-22,365,TRUE,24h (calendar day)
+POWER,Madinah,2006,4.76,2006-02-03,365,TRUE,24h (calendar day)
+POWER,Madinah,2007,0.12,2007-05-07,365,TRUE,24h (calendar day)
+POWER,Madinah,2008,3.25,2008-11-05,366,TRUE,24h (calendar day)
+POWER,Madinah,2009,2.73,2009-12-22,365,TRUE,24h (calendar day)
+POWER,Madinah,2010,34.76,2010-04-04,365,TRUE,24h (calendar day)
+POWER,Madinah,2011,19.2,2011-11-29,365,TRUE,24h (calendar day)
+POWER,Madinah,2012,18.42,2012-11-18,366,TRUE,24h (calendar day)
+POWER,Madinah,2013,1.68,2013-10-30,365,TRUE,24h (calendar day)
+POWER,Madinah,2014,3.95,2014-01-28,365,TRUE,24h (calendar day)
+POWER,Madinah,2015,10.46,2015-11-17,365,TRUE,24h (calendar day)
+POWER,Madinah,2016,1.5,2016-12-02,366,TRUE,24h (calendar day)
+POWER,Madinah,2017,13.69,2017-11-21,365,TRUE,24h (calendar day)
+POWER,Madinah,2018,7.27,2018-10-31,365,TRUE,24h (calendar day)
+POWER,Madinah,2019,24.96,2019-01-28,365,TRUE,24h (calendar day)
+POWER,Madinah,2020,15.34,2020-12-27,366,TRUE,24h (calendar day)
+POWER,Madinah,2021,4.91,2021-12-28,365,TRUE,24h (calendar day)
+POWER,Madinah,2022,7.83,2022-08-20,365,TRUE,24h (calendar day)
+POWER,Madinah,2023,36.47,2023-12-27,365,TRUE,24h (calendar day)
+POWER,Madinah,2024,38.93,2024-03-29,366,TRUE,24h (calendar day)
+POWER,Madinah,2025,15.38,2025-12-09,365,TRUE,24h (calendar day)
+POWER,Dammam,1981,36.39,1981-01-22,365,TRUE,24h (calendar day)
+POWER,Dammam,1982,39.22,1982-02-08,365,TRUE,24h (calendar day)
+POWER,Dammam,1983,26.38,1983-01-20,365,TRUE,24h (calendar day)
+POWER,Dammam,1984,7.35,1984-01-16,366,TRUE,24h (calendar day)
+POWER,Dammam,1985,9.35,1985-12-05,365,TRUE,24h (calendar day)
+POWER,Dammam,1986,10.73,1986-12-05,365,TRUE,24h (calendar day)
+POWER,Dammam,1987,15.12,1987-03-29,365,TRUE,24h (calendar day)
+POWER,Dammam,1988,9.2,1988-02-25,366,TRUE,24h (calendar day)
+POWER,Dammam,1989,8.11,1989-03-28,365,TRUE,24h (calendar day)
+POWER,Dammam,1990,30.95,1990-01-14,365,TRUE,24h (calendar day)
+POWER,Dammam,1991,11.46,1991-01-13,365,TRUE,24h (calendar day)
+POWER,Dammam,1992,36.26,1992-03-20,366,TRUE,24h (calendar day)
+POWER,Dammam,1993,6.03,1993-02-04,365,TRUE,24h (calendar day)
+POWER,Dammam,1994,12.9,1994-03-24,365,TRUE,24h (calendar day)
+POWER,Dammam,1995,25.43,1995-03-13,365,TRUE,24h (calendar day)
+POWER,Dammam,1996,12.71,1996-01-11,366,TRUE,24h (calendar day)
+POWER,Dammam,1997,19.13,1997-03-29,365,TRUE,24h (calendar day)
+POWER,Dammam,1998,40.09,1998-01-02,365,TRUE,24h (calendar day)
+POWER,Dammam,1999,13.98,1999-02-13,365,TRUE,24h (calendar day)
+POWER,Dammam,2000,19.19,2000-11-06,366,TRUE,24h (calendar day)
+POWER,Dammam,2001,2.77,2001-01-08,365,TRUE,24h (calendar day)
+POWER,Dammam,2002,13.16,2002-11-02,365,TRUE,24h (calendar day)
+POWER,Dammam,2003,12.13,2003-12-06,365,TRUE,24h (calendar day)
+POWER,Dammam,2004,7,2004-12-08,366,TRUE,24h (calendar day)
+POWER,Dammam,2005,4.76,2005-01-19,365,TRUE,24h (calendar day)
+POWER,Dammam,2006,31.3,2006-12-17,365,TRUE,24h (calendar day)
+POWER,Dammam,2007,44.81,2007-02-07,365,TRUE,24h (calendar day)
+POWER,Dammam,2008,4.14,2008-01-13,366,TRUE,24h (calendar day)
+POWER,Dammam,2009,8.1,2009-12-08,365,TRUE,24h (calendar day)
+POWER,Dammam,2010,1.35,2010-11-07,365,TRUE,24h (calendar day)
+POWER,Dammam,2011,19.38,2011-01-18,365,TRUE,24h (calendar day)
+POWER,Dammam,2012,12.55,2012-11-19,366,TRUE,24h (calendar day)
+POWER,Dammam,2013,20.63,2013-11-20,365,TRUE,24h (calendar day)
+POWER,Dammam,2014,21.83,2014-01-06,365,TRUE,24h (calendar day)
+POWER,Dammam,2015,39.12,2015-11-25,365,TRUE,24h (calendar day)
+POWER,Dammam,2016,13.4,2016-11-26,366,TRUE,24h (calendar day)
+POWER,Dammam,2017,13.06,2017-02-09,365,TRUE,24h (calendar day)
+POWER,Dammam,2018,11.44,2018-11-10,365,TRUE,24h (calendar day)
+POWER,Dammam,2019,22.42,2019-04-13,365,TRUE,24h (calendar day)
+POWER,Dammam,2020,8.47,2020-01-05,366,TRUE,24h (calendar day)
+POWER,Dammam,2021,10.53,2021-12-31,365,TRUE,24h (calendar day)
+POWER,Dammam,2022,15.69,2022-01-02,365,TRUE,24h (calendar day)
+POWER,Dammam,2023,47.79,2023-04-13,365,TRUE,24h (calendar day)
+POWER,Dammam,2024,46.4,2024-04-16,366,TRUE,24h (calendar day)
+POWER,Dammam,2025,10.05,2025-12-16,365,TRUE,24h (calendar day)
+POWER,Abha,1981,17.2,1981-07-05,365,TRUE,24h (calendar day)
+POWER,Abha,1982,8.5,1982-09-24,365,TRUE,24h (calendar day)
+POWER,Abha,1983,44.63,1983-02-03,365,TRUE,24h (calendar day)
+POWER,Abha,1984,8.12,1984-03-19,366,TRUE,24h (calendar day)
+POWER,Abha,1985,7.69,1985-05-19,365,TRUE,24h (calendar day)
+POWER,Abha,1986,13.41,1986-03-03,365,TRUE,24h (calendar day)
+POWER,Abha,1987,19.91,1987-01-03,365,TRUE,24h (calendar day)
+POWER,Abha,1988,9.94,1988-02-24,366,TRUE,24h (calendar day)
+POWER,Abha,1989,14.46,1989-03-28,365,TRUE,24h (calendar day)
+POWER,Abha,1990,36.03,1990-04-27,365,TRUE,24h (calendar day)
+POWER,Abha,1991,39.74,1991-05-06,365,TRUE,24h (calendar day)
+POWER,Abha,1992,24.4,1992-01-31,366,TRUE,24h (calendar day)
+POWER,Abha,1993,13.49,1993-04-14,365,TRUE,24h (calendar day)
+POWER,Abha,1994,2.92,1994-07-13,365,TRUE,24h (calendar day)
+POWER,Abha,1995,18.28,1995-01-13,365,TRUE,24h (calendar day)
+POWER,Abha,1996,12.99,1996-03-24,366,TRUE,24h (calendar day)
+POWER,Abha,1997,80.12,1997-03-29,365,TRUE,24h (calendar day)
+POWER,Abha,1998,14.19,1998-05-13,365,TRUE,24h (calendar day)
+POWER,Abha,1999,25.69,1999-03-08,365,TRUE,24h (calendar day)
+POWER,Abha,2000,13.69,2000-02-06,366,TRUE,24h (calendar day)
+POWER,Abha,2001,6.06,2001-03-26,365,TRUE,24h (calendar day)
+POWER,Abha,2002,13.4,2002-12-17,365,TRUE,24h (calendar day)
+POWER,Abha,2003,7.26,2003-04-22,365,TRUE,24h (calendar day)
+POWER,Abha,2004,11.77,2004-04-11,366,TRUE,24h (calendar day)
+POWER,Abha,2005,12.82,2005-01-19,365,TRUE,24h (calendar day)
+POWER,Abha,2006,4.64,2006-04-02,365,TRUE,24h (calendar day)
+POWER,Abha,2007,8.58,2007-04-11,365,TRUE,24h (calendar day)
+POWER,Abha,2008,7.82,2008-11-02,366,TRUE,24h (calendar day)
+POWER,Abha,2009,2.85,2009-03-01,365,TRUE,24h (calendar day)
+POWER,Abha,2010,17.71,2010-08-03,365,TRUE,24h (calendar day)
+POWER,Abha,2011,5.52,2011-09-02,365,TRUE,24h (calendar day)
+POWER,Abha,2012,7.84,2012-12-19,366,TRUE,24h (calendar day)
+POWER,Abha,2013,27.1,2013-05-01,365,TRUE,24h (calendar day)
+POWER,Abha,2014,9.65,2014-03-29,365,TRUE,24h (calendar day)
+POWER,Abha,2015,2.44,2015-08-01,365,TRUE,24h (calendar day)
+POWER,Abha,2016,63.25,2016-04-14,366,TRUE,24h (calendar day)
+POWER,Abha,2017,26.08,2017-02-14,365,TRUE,24h (calendar day)
+POWER,Abha,2018,11.49,2018-04-19,365,TRUE,24h (calendar day)
+POWER,Abha,2019,8.62,2019-11-29,365,TRUE,24h (calendar day)
+POWER,Abha,2020,16.42,2020-08-08,366,TRUE,24h (calendar day)
+POWER,Abha,2021,47.75,2021-08-06,365,TRUE,24h (calendar day)
+POWER,Abha,2022,22.55,2022-07-24,365,TRUE,24h (calendar day)
+POWER,Abha,2023,51.05,2023-06-12,365,TRUE,24h (calendar day)
+POWER,Abha,2024,37.73,2024-03-31,366,TRUE,24h (calendar day)
+POWER,Abha,2025,35.95,2025-08-23,365,TRUE,24h (calendar day)
+Station,Jeddah,1978,67,1978-02-17,360,TRUE,24h (calendar day)
+Station,Jeddah,1979,80,1979-01-16,358,TRUE,24h (calendar day)
+Station,Jeddah,1983,79,1983-01-04,4,FALSE,24h (calendar day)
+Station,Jeddah,1984,,,0,FALSE,24h (calendar day)
+Station,Jeddah,1985,38,1985-11-18,362,TRUE,24h (calendar day)
+Station,Jeddah,1986,0,1986-01-01,365,TRUE,24h (calendar day)
+Station,Jeddah,1987,4,1987-03-03,365,TRUE,24h (calendar day)
+Station,Jeddah,1988,23,1988-12-30,366,TRUE,24h (calendar day)
+Station,Jeddah,1989,25,1989-12-26,365,TRUE,24h (calendar day)
+Station,Jeddah,1990,2,1990-01-04,365,TRUE,24h (calendar day)
+Station,Jeddah,1991,7,1991-11-30,365,TRUE,24h (calendar day)
+Station,Jeddah,1992,52,1992-11-02,366,TRUE,24h (calendar day)
+Station,Jeddah,1993,28,1993-12-23,360,TRUE,24h (calendar day)
+Station,Jeddah,1994,5,1994-11-22,365,TRUE,24h (calendar day)
+Station,Jeddah,1995,45,1995-02-14,362,TRUE,24h (calendar day)
+Station,Jeddah,1996,55,1996-11-25,362,TRUE,24h (calendar day)
+Station,Jeddah,1997,22,1997-10-19,365,TRUE,24h (calendar day)
+Station,Jeddah,1998,26,1998-03-29,363,TRUE,24h (calendar day)
+Station,Jeddah,1999,,,0,FALSE,24h (calendar day)
+Station,Jeddah,2000,,,0,FALSE,24h (calendar day)
+Station,Jeddah,2001,,,0,FALSE,24h (calendar day)
+Station,Jeddah,2002,,,0,FALSE,24h (calendar day)
+Station,Jeddah,2003,,,0,FALSE,24h (calendar day)
+Station,Jeddah,2004,,,0,FALSE,24h (calendar day)
+Station,Jeddah,2005,,,0,FALSE,24h (calendar day)
+Station,Jeddah,2006,,,0,FALSE,24h (calendar day)
+Station,Jeddah,2007,,,0,FALSE,24h (calendar day)
+Station,Jeddah,2008,2,2008-01-25,1,FALSE,24h (calendar day)
+Station,Jeddah,2009,,,0,FALSE,24h (calendar day)
+Station,Jeddah,2010,4.1,2010-09-21,3,FALSE,24h (calendar day)
+Station,Jeddah,2011,39.9,2011-01-15,4,FALSE,24h (calendar day)
+Station,Jeddah,2012,4.1,2012-11-29,1,FALSE,24h (calendar day)
+Station,Jeddah,2013,1.5,2013-01-29,1,FALSE,24h (calendar day)
+Station,Jeddah,2014,,,0,FALSE,24h (calendar day)
+Station,Jeddah,2015,,,0,FALSE,24h (calendar day)
+Station,Jeddah,2016,1,2016-04-03,1,FALSE,24h (calendar day)
+Station,Jeddah,2017,0,2017-05-29,1,FALSE,24h (calendar day)
+Station,Jeddah,2018,29,2018-11-23,4,FALSE,24h (calendar day)
+Station,Jeddah,2019,,,0,FALSE,24h (calendar day)
+Station,Jeddah,2020,50,2020-04-16,3,FALSE,24h (calendar day)
+Station,Jeddah,2021,59.9,2021-06-02,3,FALSE,24h (calendar day)
+Station,Jeddah,2022,28.7,2022-12-23,218,FALSE,24h (calendar day)
+Station,Jeddah,2023,38.1,2023-12-23,365,TRUE,24h (calendar day)
+Station,Jeddah,2024,23.7,2024-04-02,354,TRUE,24h (calendar day)
+Station,Jeddah,2025,44.5,2025-01-06,349,TRUE,24h (calendar day)
+Station,Jeddah,2026,1.1,2026-01-09,61,FALSE,24h (calendar day)
+Station,Makkah,1983,0,1983-08-12,136,FALSE,24h (calendar day)
+Station,Makkah,1984,0,1984-01-01,227,FALSE,24h (calendar day)
+Station,Makkah,1985,0,1985-07-26,6,FALSE,24h (calendar day)
+Station,Makkah,1986,0,1986-01-02,4,FALSE,24h (calendar day)
+Station,Makkah,1987,,,0,FALSE,24h (calendar day)
+Station,Makkah,1988,,,0,FALSE,24h (calendar day)
+Station,Makkah,1989,,,0,FALSE,24h (calendar day)
+Station,Makkah,1990,,,0,FALSE,24h (calendar day)
+Station,Makkah,1991,,,0,FALSE,24h (calendar day)
+Station,Makkah,1992,,,0,FALSE,24h (calendar day)
+Station,Makkah,1993,,,0,FALSE,24h (calendar day)
+Station,Makkah,1994,,,0,FALSE,24h (calendar day)
+Station,Makkah,1995,,,0,FALSE,24h (calendar day)
+Station,Makkah,1996,0,1996-12-06,14,FALSE,24h (calendar day)
+Station,Makkah,1997,0,1997-01-02,305,FALSE,24h (calendar day)
+Station,Makkah,1998,0,1998-01-01,299,FALSE,24h (calendar day)
+Station,Makkah,1999,,,0,FALSE,24h (calendar day)
+Station,Makkah,2000,,,0,FALSE,24h (calendar day)
+Station,Makkah,2001,,,0,FALSE,24h (calendar day)
+Station,Makkah,2002,,,0,FALSE,24h (calendar day)
+Station,Makkah,2003,,,0,FALSE,24h (calendar day)
+Station,Makkah,2004,0,2004-01-12,1,FALSE,24h (calendar day)
+Station,Makkah,2005,,,0,FALSE,24h (calendar day)
+Station,Makkah,2006,31,2006-04-09,2,FALSE,24h (calendar day)
+Station,Makkah,2007,17,2007-01-30,4,FALSE,24h (calendar day)
+Station,Makkah,2008,105.9,2008-11-06,3,FALSE,24h (calendar day)
+Station,Makkah,2009,,,0,FALSE,24h (calendar day)
+Station,Makkah,2010,2,2010-02-12,2,FALSE,24h (calendar day)
+Station,Makkah,2011,25.1,2011-03-17,1,FALSE,24h (calendar day)
+Station,Makkah,2012,18.8,2012-12-20,1,FALSE,24h (calendar day)
+Station,Makkah,2013,3.3,2013-08-22,1,FALSE,24h (calendar day)
+Station,Makkah,2014,0.5,2014-11-22,1,FALSE,24h (calendar day)
+Station,Makkah,2015,2,2015-01-15,2,FALSE,24h (calendar day)
+Station,Makkah,2016,4.1,2016-08-02,1,FALSE,24h (calendar day)
+Station,Makkah,2017,4.1,2017-05-14,2,FALSE,24h (calendar day)
+Station,Makkah,2018,,,0,FALSE,24h (calendar day)
+Station,Makkah,2019,,,0,FALSE,24h (calendar day)
+Station,Makkah,2020,,,0,FALSE,24h (calendar day)
+Station,Makkah,2021,,,0,FALSE,24h (calendar day)
+Station,Makkah,2022,0,2022-05-28,52,FALSE,24h (calendar day)
+Station,Makkah,2023,,,0,FALSE,24h (calendar day)
+Station,Makkah,2024,,,0,FALSE,24h (calendar day)
+Station,Makkah,2025,,,0,FALSE,24h (calendar day)
+Station,Makkah,2026,,,0,FALSE,24h (calendar day)
+Station,Riyadh,1958,,,0,FALSE,24h (calendar day)
+Station,Riyadh,1959,,,0,FALSE,24h (calendar day)
+Station,Riyadh,1960,,,0,FALSE,24h (calendar day)
+Station,Riyadh,1961,,,0,FALSE,24h (calendar day)
+Station,Riyadh,1962,,,0,FALSE,24h (calendar day)
+Station,Riyadh,1963,,,0,FALSE,24h (calendar day)
+Station,Riyadh,1964,,,0,FALSE,24h (calendar day)
+Station,Riyadh,1966,,,0,FALSE,24h (calendar day)
+Station,Riyadh,1967,,,0,FALSE,24h (calendar day)
+Station,Riyadh,1968,,,0,FALSE,24h (calendar day)
+Station,Riyadh,1973,,,0,FALSE,24h (calendar day)
+Station,Riyadh,1974,,,0,FALSE,24h (calendar day)
+Station,Riyadh,1975,,,0,FALSE,24h (calendar day)
+Station,Riyadh,1976,,,0,FALSE,24h (calendar day)
+Station,Riyadh,1977,,,0,FALSE,24h (calendar day)
+Station,Riyadh,1978,3,1978-04-29,350,TRUE,24h (calendar day)
+Station,Riyadh,1979,13,1979-05-06,346,TRUE,24h (calendar day)
+Station,Riyadh,1980,,,0,FALSE,24h (calendar day)
+Station,Riyadh,1981,,,0,FALSE,24h (calendar day)
+Station,Riyadh,1982,,,0,FALSE,24h (calendar day)
+Station,Riyadh,1983,,,0,FALSE,24h (calendar day)
+Station,Riyadh,1984,,,0,FALSE,24h (calendar day)
+Station,Riyadh,1985,12,1985-05-11,350,TRUE,24h (calendar day)
+Station,Riyadh,1986,30,1986-04-25,365,TRUE,24h (calendar day)
+Station,Riyadh,1987,14,1987-03-23,365,TRUE,24h (calendar day)
+Station,Riyadh,1988,24,1988-02-24,366,TRUE,24h (calendar day)
+Station,Riyadh,1989,29,1989-03-28,365,TRUE,24h (calendar day)
+Station,Riyadh,1990,15,1990-01-14,365,TRUE,24h (calendar day)
+Station,Riyadh,1991,13,1991-01-14,365,TRUE,24h (calendar day)
+Station,Riyadh,1992,13,1992-12-16,366,TRUE,24h (calendar day)
+Station,Riyadh,1993,30,1993-05-12,356,TRUE,24h (calendar day)
+Station,Riyadh,1994,17,1994-05-10,351,TRUE,24h (calendar day)
+Station,Riyadh,1995,53,1995-03-21,357,TRUE,24h (calendar day)
+Station,Riyadh,1996,44,1996-03-23,358,TRUE,24h (calendar day)
+Station,Riyadh,1997,46,1997-11-02,353,TRUE,24h (calendar day)
+Station,Riyadh,1998,19,1998-01-09,357,TRUE,24h (calendar day)
+Station,Riyadh,1999,,,0,FALSE,24h (calendar day)
+Station,Riyadh,2000,50,2000-07-05,1,FALSE,24h (calendar day)
+Station,Riyadh,2001,,,0,FALSE,24h (calendar day)
+Station,Riyadh,2002,,,0,FALSE,24h (calendar day)
+Station,Riyadh,2003,59.9,2003-06-23,4,FALSE,24h (calendar day)
+Station,Riyadh,2004,,,0,FALSE,24h (calendar day)
+Station,Riyadh,2005,59.9,2005-04-23,4,FALSE,24h (calendar day)
+Station,Riyadh,2006,21.1,2006-11-20,5,FALSE,24h (calendar day)
+Station,Riyadh,2007,17,2007-04-12,2,FALSE,24h (calendar day)
+Station,Riyadh,2008,10.9,2008-11-04,1,FALSE,24h (calendar day)
+Station,Riyadh,2009,70.1,2009-02-01,12,FALSE,24h (calendar day)
+Station,Riyadh,2010,59.9,2010-05-24,5,FALSE,24h (calendar day)
+Station,Riyadh,2011,11.9,2011-01-26,5,FALSE,24h (calendar day)
+Station,Riyadh,2014,,,0,FALSE,24h (calendar day)
+Station,Riyadh,2015,,,0,FALSE,24h (calendar day)
+Station,Riyadh,2016,,,0,FALSE,24h (calendar day)
+Station,Riyadh,2017,,,0,FALSE,24h (calendar day)
+Station,Riyadh,2018,,,0,FALSE,24h (calendar day)
+Station,Riyadh,2019,,,0,FALSE,24h (calendar day)
+Station,Riyadh,2020,,,0,FALSE,24h (calendar day)
+Station,Riyadh,2021,,,0,FALSE,24h (calendar day)
+Station,Riyadh,2022,29.4,2022-12-10,218,FALSE,24h (calendar day)
+Station,Riyadh,2023,15.3,2023-01-03,365,TRUE,24h (calendar day)
+Station,Riyadh,2024,16.4,2024-05-01,353,TRUE,24h (calendar day)
+Station,Riyadh,2025,12.4,2025-02-13,349,TRUE,24h (calendar day)
+Station,Riyadh,2026,18.8,2026-03-03,60,FALSE,24h (calendar day)
+Station,Madinah,1958,0.5,1958-04-04,276,FALSE,24h (calendar day)
+Station,Madinah,1959,15,1959-12-28,360,TRUE,24h (calendar day)
+Station,Madinah,1960,24.9,1960-03-21,361,TRUE,24h (calendar day)
+Station,Madinah,1961,11.9,1961-05-03,358,TRUE,24h (calendar day)
+Station,Madinah,1962,0,1962-01-01,89,FALSE,24h (calendar day)
+Station,Madinah,1963,,,0,FALSE,24h (calendar day)
+Station,Madinah,1964,,,0,FALSE,24h (calendar day)
+Station,Madinah,1966,,,0,FALSE,24h (calendar day)
+Station,Madinah,1967,,,0,FALSE,24h (calendar day)
+Station,Madinah,1968,,,0,FALSE,24h (calendar day)
+Station,Madinah,1973,,,0,FALSE,24h (calendar day)
+Station,Madinah,1974,,,0,FALSE,24h (calendar day)
+Station,Madinah,1975,,,0,FALSE,24h (calendar day)
+Station,Madinah,1976,,,0,FALSE,24h (calendar day)
+Station,Madinah,1977,,,0,FALSE,24h (calendar day)
+Station,Madinah,1978,10,1978-12-11,363,TRUE,24h (calendar day)
+Station,Madinah,1979,20,1979-01-19,361,TRUE,24h (calendar day)
+Station,Madinah,1980,5.1,1980-01-25,4,FALSE,24h (calendar day)
+Station,Madinah,1981,,,0,FALSE,24h (calendar day)
+Station,Madinah,1982,2,1982-03-12,2,FALSE,24h (calendar day)
+Station,Madinah,1983,1,1983-05-14,6,FALSE,24h (calendar day)
+Station,Madinah,1984,,,0,FALSE,24h (calendar day)
+Station,Madinah,1985,22,1985-04-14,365,TRUE,24h (calendar day)
+Station,Madinah,1986,8,1986-02-24,365,TRUE,24h (calendar day)
+Station,Madinah,1987,28,1987-03-03,364,TRUE,24h (calendar day)
+Station,Madinah,1988,6,1988-11-04,366,TRUE,24h (calendar day)
+Station,Madinah,1989,33,1989-03-13,365,TRUE,24h (calendar day)
+Station,Madinah,1990,22,1990-03-10,365,TRUE,24h (calendar day)
+Station,Madinah,1991,22,1991-02-17,365,TRUE,24h (calendar day)
+Station,Madinah,1992,19,1992-11-14,366,TRUE,24h (calendar day)
+Station,Madinah,1993,42,1993-03-20,363,TRUE,24h (calendar day)
+Station,Madinah,1994,26,1994-05-16,357,TRUE,24h (calendar day)
+Station,Madinah,1995,39,1995-03-20,361,TRUE,24h (calendar day)
+Station,Madinah,1996,8,1996-11-25,358,TRUE,24h (calendar day)
+Station,Madinah,1997,26,1997-11-15,362,TRUE,24h (calendar day)
+Station,Madinah,1998,39,1998-08-28,360,TRUE,24h (calendar day)
+Station,Madinah,1999,,,0,FALSE,24h (calendar day)
+Station,Madinah,2000,,,0,FALSE,24h (calendar day)
+Station,Madinah,2001,,,0,FALSE,24h (calendar day)
+Station,Madinah,2002,,,0,FALSE,24h (calendar day)
+Station,Madinah,2003,,,0,FALSE,24h (calendar day)
+Station,Madinah,2004,70.1,2004-08-26,2,FALSE,24h (calendar day)
+Station,Madinah,2005,,,0,FALSE,24h (calendar day)
+Station,Madinah,2006,1,2006-01-08,2,FALSE,24h (calendar day)
+Station,Madinah,2007,,,0,FALSE,24h (calendar day)
+Station,Madinah,2008,0.8,2008-01-21,1,FALSE,24h (calendar day)
+Station,Madinah,2009,2,2009-08-24,3,FALSE,24h (calendar day)
+Station,Madinah,2010,51.6,2010-04-04,4,FALSE,24h (calendar day)
+Station,Madinah,2011,39.1,2011-11-29,2,FALSE,24h (calendar day)
+Station,Madinah,2012,28.2,2012-11-10,1,FALSE,24h (calendar day)
+Station,Madinah,2013,,,0,FALSE,24h (calendar day)
+Station,Madinah,2014,,,0,FALSE,24h (calendar day)
+Station,Madinah,2015,0,2015-10-27,1,FALSE,24h (calendar day)
+Station,Madinah,2016,59.9,2016-05-19,4,FALSE,24h (calendar day)
+Station,Madinah,2017,23.9,2017-11-21,1,FALSE,24h (calendar day)
+Station,Madinah,2018,10.9,2018-10-31,1,FALSE,24h (calendar day)
+Station,Madinah,2019,,,0,FALSE,24h (calendar day)
+Station,Madinah,2020,15,2020-12-27,1,FALSE,24h (calendar day)
+Station,Madinah,2021,,,0,FALSE,24h (calendar day)
+Station,Madinah,2022,10.2,2022-11-11,218,FALSE,24h (calendar day)
+Station,Madinah,2023,23.1,2023-01-02,365,TRUE,24h (calendar day)
+Station,Madinah,2024,18.4,2024-03-29,353,TRUE,24h (calendar day)
+Station,Madinah,2025,25.2,2025-12-09,349,TRUE,24h (calendar day)
+Station,Madinah,2026,0.2,2026-02-06,60,FALSE,24h (calendar day)
+Station,Dammam,1946,,,0,FALSE,24h (calendar day)
+Station,Dammam,1947,,,0,FALSE,24h (calendar day)
+Station,Dammam,1948,,,0,FALSE,24h (calendar day)
+Station,Dammam,1949,36.3,1949-12-10,364,TRUE,24h (calendar day)
+Station,Dammam,1950,9.9,1950-03-09,365,TRUE,24h (calendar day)
+Station,Dammam,1951,17.3,1951-12-23,365,TRUE,24h (calendar day)
+Station,Dammam,1952,7.1,1952-04-30,366,TRUE,24h (calendar day)
+Station,Dammam,1953,37.8,1953-12-20,365,TRUE,24h (calendar day)
+Station,Dammam,1954,40.1,1954-02-15,365,TRUE,24h (calendar day)
+Station,Dammam,1955,43.2,1955-12-11,365,TRUE,24h (calendar day)
+Station,Dammam,1956,10.2,1956-01-15,366,TRUE,24h (calendar day)
+Station,Dammam,1957,29,1957-02-04,365,TRUE,24h (calendar day)
+Station,Dammam,1958,34,1958-01-08,365,TRUE,24h (calendar day)
+Station,Dammam,1959,45.5,1959-01-22,365,TRUE,24h (calendar day)
+Station,Dammam,1960,3.6,1960-03-11,366,TRUE,24h (calendar day)
+Station,Dammam,1961,18.8,1961-04-07,365,TRUE,24h (calendar day)
+Station,Dammam,1962,0.5,1962-02-27,90,FALSE,24h (calendar day)
+Station,Dammam,1963,,,0,FALSE,24h (calendar day)
+Station,Dammam,1964,,,0,FALSE,24h (calendar day)
+Station,Dammam,1965,,,0,FALSE,24h (calendar day)
+Station,Dammam,1966,,,0,FALSE,24h (calendar day)
+Station,Dammam,1967,,,0,FALSE,24h (calendar day)
+Station,Dammam,1968,,,0,FALSE,24h (calendar day)
+Station,Dammam,1973,,,0,FALSE,24h (calendar day)
+Station,Dammam,1974,,,0,FALSE,24h (calendar day)
+Station,Dammam,1975,,,0,FALSE,24h (calendar day)
+Station,Dammam,1976,,,0,FALSE,24h (calendar day)
+Station,Dammam,1977,,,0,FALSE,24h (calendar day)
+Station,Dammam,1978,,,0,FALSE,24h (calendar day)
+Station,Dammam,1979,,,0,FALSE,24h (calendar day)
+Station,Dammam,1980,,,0,FALSE,24h (calendar day)
+Station,Dammam,1981,,,0,FALSE,24h (calendar day)
+Station,Dammam,1982,,,0,FALSE,24h (calendar day)
+Station,Dammam,1983,,,0,FALSE,24h (calendar day)
+Station,Dammam,1984,,,0,FALSE,24h (calendar day)
+Station,Dammam,1985,,,0,FALSE,24h (calendar day)
+Station,Dammam,1986,,,0,FALSE,24h (calendar day)
+Station,Dammam,1987,,,0,FALSE,24h (calendar day)
+Station,Dammam,1988,,,0,FALSE,24h (calendar day)
+Station,Dammam,1989,,,0,FALSE,24h (calendar day)
+Station,Dammam,1990,,,0,FALSE,24h (calendar day)
+Station,Dammam,1991,,,0,FALSE,24h (calendar day)
+Station,Dammam,1992,,,0,FALSE,24h (calendar day)
+Station,Dammam,1993,,,0,FALSE,24h (calendar day)
+Station,Dammam,1994,71.1,1994-03-15,5,FALSE,24h (calendar day)
+Station,Dammam,1995,50,1995-04-12,4,FALSE,24h (calendar day)
+Station,Dammam,1996,0,1996-12-18,14,FALSE,24h (calendar day)
+Station,Dammam,1997,75.9,1997-06-03,311,FALSE,24h (calendar day)
+Station,Dammam,1998,0.3,1998-07-16,306,FALSE,24h (calendar day)
+Station,Dammam,1999,,,0,FALSE,24h (calendar day)
+Station,Dammam,2000,,,0,FALSE,24h (calendar day)
+Station,Dammam,2001,,,0,FALSE,24h (calendar day)
+Station,Dammam,2002,0,2002-12-14,1,FALSE,24h (calendar day)
+Station,Dammam,2003,,,0,FALSE,24h (calendar day)
+Station,Dammam,2004,70.1,2004-09-11,2,FALSE,24h (calendar day)
+Station,Dammam,2005,14,2005-11-20,3,FALSE,24h (calendar day)
+Station,Dammam,2006,50,2006-08-25,4,FALSE,24h (calendar day)
+Station,Dammam,2007,7.9,2007-02-04,4,FALSE,24h (calendar day)
+Station,Dammam,2008,4.1,2008-04-10,2,FALSE,24h (calendar day)
+Station,Dammam,2009,11.9,2009-12-08,1,FALSE,24h (calendar day)
+Station,Dammam,2010,59.9,2010-06-28,4,FALSE,24h (calendar day)
+Station,Dammam,2011,9.9,2011-01-26,3,FALSE,24h (calendar day)
+Station,Dammam,2012,31,2012-11-20,4,FALSE,24h (calendar day)
+Station,Dammam,2013,203.5,2013-04-05,9,FALSE,24h (calendar day)
+Station,Dammam,2014,91.9,2014-01-06,4,FALSE,24h (calendar day)
+Station,Dammam,2015,52.1,2015-11-25,3,FALSE,24h (calendar day)
+Station,Dammam,2016,20.1,2016-03-09,1,FALSE,24h (calendar day)
+Station,Dammam,2017,101.6,2017-02-24,2,FALSE,24h (calendar day)
+Station,Dammam,2018,,,0,FALSE,24h (calendar day)
+Station,Dammam,2019,,,0,FALSE,24h (calendar day)
+Station,Dammam,2020,,,0,FALSE,24h (calendar day)
+Station,Dammam,2021,,,0,FALSE,24h (calendar day)
+Station,Dammam,2022,2.4,2022-12-27,218,FALSE,24h (calendar day)
+Station,Dammam,2023,24,2023-01-05,365,TRUE,24h (calendar day)
+Station,Dammam,2024,32.9,2024-05-01,353,TRUE,24h (calendar day)
+Station,Dammam,2025,17.9,2025-02-16,349,TRUE,24h (calendar day)
+Station,Dammam,2026,28.5,2026-03-10,60,FALSE,24h (calendar day)
+Station,Abha,1983,1,1983-12-17,3,FALSE,24h (calendar day)
+Station,Abha,1984,5.1,1984-03-05,4,FALSE,24h (calendar day)
+Station,Abha,1985,2,1985-05-09,8,FALSE,24h (calendar day)
+Station,Abha,1986,,,0,FALSE,24h (calendar day)
+Station,Abha,1987,,,0,FALSE,24h (calendar day)
+Station,Abha,1988,,,0,FALSE,24h (calendar day)
+Station,Abha,1989,71.1,1989-11-24,2,FALSE,24h (calendar day)
+Station,Abha,1990,,,0,FALSE,24h (calendar day)
+Station,Abha,1991,58.9,1991-02-11,2,FALSE,24h (calendar day)
+Station,Abha,1992,,,0,FALSE,24h (calendar day)
+Station,Abha,1993,3,1993-11-26,2,FALSE,24h (calendar day)
+Station,Abha,1994,,,0,FALSE,24h (calendar day)
+Station,Abha,1995,,,0,FALSE,24h (calendar day)
+Station,Abha,1996,0,1996-06-16,12,FALSE,24h (calendar day)
+Station,Abha,1997,27.9,1997-03-25,274,FALSE,24h (calendar day)
+Station,Abha,1998,0,1998-01-07,275,FALSE,24h (calendar day)
+Station,Abha,1999,,,0,FALSE,24h (calendar day)
+Station,Abha,2000,,,0,FALSE,24h (calendar day)
+Station,Abha,2001,,,0,FALSE,24h (calendar day)
+Station,Abha,2002,,,0,FALSE,24h (calendar day)
+Station,Abha,2003,,,0,FALSE,24h (calendar day)
+Station,Abha,2004,,,0,FALSE,24h (calendar day)
+Station,Abha,2005,,,0,FALSE,24h (calendar day)
+Station,Abha,2006,15,2006-04-09,5,FALSE,24h (calendar day)
+Station,Abha,2007,10.4,2007-04-12,3,FALSE,24h (calendar day)
+Station,Abha,2008,9.9,2008-05-01,4,FALSE,24h (calendar day)
+Station,Abha,2009,3,2009-07-25,1,FALSE,24h (calendar day)
+Station,Abha,2010,20.8,2010-10-04,7,FALSE,24h (calendar day)
+Station,Abha,2011,9.1,2011-01-18,2,FALSE,24h (calendar day)
+Station,Abha,2012,4.1,2012-07-07,4,FALSE,24h (calendar day)
+Station,Abha,2013,47,2013-03-24,8,FALSE,24h (calendar day)
+Station,Abha,2014,55.9,2014-03-30,5,FALSE,24h (calendar day)
+Station,Abha,2015,3,2015-07-02,2,FALSE,24h (calendar day)
+Station,Abha,2016,175,2016-04-14,13,FALSE,24h (calendar day)
+Station,Abha,2017,68.1,2017-02-18,10,FALSE,24h (calendar day)
+Station,Abha,2018,29,2018-04-06,8,FALSE,24h (calendar day)
+Station,Abha,2019,22.1,2019-05-18,5,FALSE,24h (calendar day)
+Station,Abha,2020,30,2020-07-27,10,FALSE,24h (calendar day)
+Station,Abha,2021,21.1,2021-04-27,364,TRUE,24h (calendar day)
+Station,Abha,2022,16.1,2022-08-02,363,TRUE,24h (calendar day)
+Station,Abha,2023,16.8,2023-05-31,365,TRUE,24h (calendar day)
+Station,Abha,2024,23.1,2024-08-22,354,TRUE,24h (calendar day)
+Station,Abha,2025,20.1,2025-03-25,349,TRUE,24h (calendar day)
+Station,Abha,2026,5.6,2026-03-06,61,FALSE,24h (calendar day)
+POWER-hourly,Abha,2001,4.13,2001-03-26,8760,TRUE,6h rolling
+POWER-hourly,Abha,2002,12.14,2002-12-17,8760,TRUE,6h rolling
+POWER-hourly,Abha,2003,4.88,2003-04-22,8760,TRUE,6h rolling
+POWER-hourly,Abha,2004,7.44,2004-04-13,8784,TRUE,6h rolling
+POWER-hourly,Abha,2005,8.46,2005-01-19,8760,TRUE,6h rolling
+POWER-hourly,Abha,2006,3.21,2006-04-06,8760,TRUE,6h rolling
+POWER-hourly,Abha,2007,5.91,2007-07-04,8760,TRUE,6h rolling
+POWER-hourly,Abha,2008,4.29,2008-11-02,8784,TRUE,6h rolling
+POWER-hourly,Abha,2009,1.81,2009-03-01,8760,TRUE,6h rolling
+POWER-hourly,Abha,2010,16.42,2010-08-03,8760,TRUE,6h rolling
+POWER-hourly,Abha,2011,4.63,2011-09-02,8760,TRUE,6h rolling
+POWER-hourly,Abha,2012,6.3,2012-12-19,8784,TRUE,6h rolling
+POWER-hourly,Abha,2013,18,2013-05-01,8760,TRUE,6h rolling
+POWER-hourly,Abha,2014,6.59,2014-03-30,8760,TRUE,6h rolling
+POWER-hourly,Abha,2015,1.52,2015-08-01,8760,TRUE,6h rolling
+POWER-hourly,Abha,2016,43.86,2016-04-14,8784,TRUE,6h rolling
+POWER-hourly,Abha,2017,18.26,2017-02-17,8760,TRUE,6h rolling
+POWER-hourly,Abha,2018,9.65,2018-04-19,8760,TRUE,6h rolling
+POWER-hourly,Abha,2019,5.65,2019-11-29,8760,TRUE,6h rolling
+POWER-hourly,Abha,2020,9.18,2020-08-04,8784,TRUE,6h rolling
+POWER-hourly,Abha,2021,24.54,2021-08-06,8760,TRUE,6h rolling
+POWER-hourly,Abha,2022,16.11,2022-07-24,8760,TRUE,6h rolling
+POWER-hourly,Abha,2023,28.04,2023-06-12,8760,TRUE,6h rolling
+POWER-hourly,Abha,2024,24.68,2024-08-24,8784,TRUE,6h rolling
+POWER-hourly,Abha,2025,30.85,2025-08-23,8760,TRUE,6h rolling
+POWER-hourly,Dammam,2001,1.77,2001-01-08,8760,TRUE,6h rolling
+POWER-hourly,Dammam,2002,11.75,2002-11-02,8760,TRUE,6h rolling
+POWER-hourly,Dammam,2003,11.82,2003-12-06,8760,TRUE,6h rolling
+POWER-hourly,Dammam,2004,6.54,2004-08-13,8784,TRUE,6h rolling
+POWER-hourly,Dammam,2005,3.35,2005-01-19,8760,TRUE,6h rolling
+POWER-hourly,Dammam,2006,17.19,2006-12-17,8760,TRUE,6h rolling
+POWER-hourly,Dammam,2007,37.87,2007-02-07,8760,TRUE,6h rolling
+POWER-hourly,Dammam,2008,1.6,2008-01-13,8784,TRUE,6h rolling
+POWER-hourly,Dammam,2009,4.94,2009-12-08,8760,TRUE,6h rolling
+POWER-hourly,Dammam,2010,1.26,2010-11-07,8760,TRUE,6h rolling
+POWER-hourly,Dammam,2011,12.43,2011-01-18,8760,TRUE,6h rolling
+POWER-hourly,Dammam,2012,14.19,2012-11-20,8784,TRUE,6h rolling
+POWER-hourly,Dammam,2013,7.9,2013-11-20,8760,TRUE,6h rolling
+POWER-hourly,Dammam,2014,13.93,2014-01-06,8760,TRUE,6h rolling
+POWER-hourly,Dammam,2015,23.53,2015-11-25,8760,TRUE,6h rolling
+POWER-hourly,Dammam,2016,6.22,2016-11-26,8784,TRUE,6h rolling
+POWER-hourly,Dammam,2017,10.25,2017-02-09,8760,TRUE,6h rolling
+POWER-hourly,Dammam,2018,8.83,2018-11-11,8760,TRUE,6h rolling
+POWER-hourly,Dammam,2019,18.62,2019-04-13,8760,TRUE,6h rolling
+POWER-hourly,Dammam,2020,5.91,2020-01-05,8784,TRUE,6h rolling
+POWER-hourly,Dammam,2021,10.3,2021-12-31,8760,TRUE,6h rolling
+POWER-hourly,Dammam,2022,16.38,2022-01-02,8760,TRUE,6h rolling
+POWER-hourly,Dammam,2023,41.08,2023-04-13,8760,TRUE,6h rolling
+POWER-hourly,Dammam,2024,30.84,2024-04-16,8784,TRUE,6h rolling
+POWER-hourly,Dammam,2025,8.25,2025-12-16,8760,TRUE,6h rolling
+POWER-hourly,Jeddah,2001,1.01,2001-12-31,8760,TRUE,6h rolling
+POWER-hourly,Jeddah,2002,23.34,2002-11-30,8760,TRUE,6h rolling
+POWER-hourly,Jeddah,2003,33.98,2003-11-10,8760,TRUE,6h rolling
+POWER-hourly,Jeddah,2004,18.77,2004-01-23,8784,TRUE,6h rolling
+POWER-hourly,Jeddah,2005,36.7,2005-04-28,8760,TRUE,6h rolling
+POWER-hourly,Jeddah,2006,11.68,2006-10-29,8760,TRUE,6h rolling
+POWER-hourly,Jeddah,2007,3.9,2007-01-30,8760,TRUE,6h rolling
+POWER-hourly,Jeddah,2008,11.66,2008-01-11,8784,TRUE,6h rolling
+POWER-hourly,Jeddah,2009,17.65,2009-11-25,8760,TRUE,6h rolling
+POWER-hourly,Jeddah,2010,27.53,2010-12-30,8760,TRUE,6h rolling
+POWER-hourly,Jeddah,2011,4.47,2011-01-15,8760,TRUE,6h rolling
+POWER-hourly,Jeddah,2012,8.3,2012-12-25,8784,TRUE,6h rolling
+POWER-hourly,Jeddah,2013,2.23,2013-04-29,8760,TRUE,6h rolling
+POWER-hourly,Jeddah,2014,6.72,2014-11-16,8760,TRUE,6h rolling
+POWER-hourly,Jeddah,2015,6.96,2015-11-17,8760,TRUE,6h rolling
+POWER-hourly,Jeddah,2016,4.69,2016-04-02,8784,TRUE,6h rolling
+POWER-hourly,Jeddah,2017,4.01,2017-04-29,8760,TRUE,6h rolling
+POWER-hourly,Jeddah,2018,6.49,2018-11-01,8760,TRUE,6h rolling
+POWER-hourly,Jeddah,2019,10.89,2019-01-28,8760,TRUE,6h rolling
+POWER-hourly,Jeddah,2020,4.99,2020-11-21,8784,TRUE,6h rolling
+POWER-hourly,Jeddah,2021,14.41,2021-02-06,8760,TRUE,6h rolling
+POWER-hourly,Jeddah,2022,21.62,2022-11-24,8760,TRUE,6h rolling
+POWER-hourly,Jeddah,2023,19.54,2023-12-23,8760,TRUE,6h rolling
+POWER-hourly,Jeddah,2024,9.06,2024-08-30,8784,TRUE,6h rolling
+POWER-hourly,Jeddah,2025,18.56,2025-12-09,8760,TRUE,6h rolling
+POWER-hourly,Madinah,2001,4.89,2001-12-31,8760,TRUE,6h rolling
+POWER-hourly,Madinah,2002,4.97,2002-11-30,8760,TRUE,6h rolling
+POWER-hourly,Madinah,2003,5.55,2003-01-14,8760,TRUE,6h rolling
+POWER-hourly,Madinah,2004,36.24,2004-08-26,8784,TRUE,6h rolling
+POWER-hourly,Madinah,2005,26.83,2005-01-22,8760,TRUE,6h rolling
+POWER-hourly,Madinah,2006,4.23,2006-02-03,8760,TRUE,6h rolling
+POWER-hourly,Madinah,2007,0.12,2007-05-07,8760,TRUE,6h rolling
+POWER-hourly,Madinah,2008,2.24,2008-11-05,8784,TRUE,6h rolling
+POWER-hourly,Madinah,2009,1.97,2009-12-22,8760,TRUE,6h rolling
+POWER-hourly,Madinah,2010,24.11,2010-04-04,8760,TRUE,6h rolling
+POWER-hourly,Madinah,2011,14.85,2011-11-29,8760,TRUE,6h rolling
+POWER-hourly,Madinah,2012,14.96,2012-11-10,8784,TRUE,6h rolling
+POWER-hourly,Madinah,2013,1.38,2013-10-30,8760,TRUE,6h rolling
+POWER-hourly,Madinah,2014,2.64,2014-05-08,8760,TRUE,6h rolling
+POWER-hourly,Madinah,2015,7.44,2015-11-17,8760,TRUE,6h rolling
+POWER-hourly,Madinah,2016,2.17,2016-12-02,8784,TRUE,6h rolling
+POWER-hourly,Madinah,2017,8.19,2017-11-21,8760,TRUE,6h rolling
+POWER-hourly,Madinah,2018,4.59,2018-10-31,8760,TRUE,6h rolling
+POWER-hourly,Madinah,2019,12.46,2019-01-28,8760,TRUE,6h rolling
+POWER-hourly,Madinah,2020,8.94,2020-12-27,8784,TRUE,6h rolling
+POWER-hourly,Madinah,2021,4.42,2021-12-29,8760,TRUE,6h rolling
+POWER-hourly,Madinah,2022,7.24,2022-08-20,8760,TRUE,6h rolling
+POWER-hourly,Madinah,2023,28.12,2023-01-03,8760,TRUE,6h rolling
+POWER-hourly,Madinah,2024,28.77,2024-08-31,8784,TRUE,6h rolling
+POWER-hourly,Madinah,2025,8.85,2025-12-09,8760,TRUE,6h rolling
+POWER-hourly,Makkah,2001,1.33,2001-12-17,8760,TRUE,6h rolling
+POWER-hourly,Makkah,2002,22.44,2002-11-30,8760,TRUE,6h rolling
+POWER-hourly,Makkah,2003,29.95,2003-11-10,8760,TRUE,6h rolling
+POWER-hourly,Makkah,2004,11.72,2004-01-23,8784,TRUE,6h rolling
+POWER-hourly,Makkah,2005,33.63,2005-04-28,8760,TRUE,6h rolling
+POWER-hourly,Makkah,2006,18.17,2006-10-29,8760,TRUE,6h rolling
+POWER-hourly,Makkah,2007,4.34,2007-02-04,8760,TRUE,6h rolling
+POWER-hourly,Makkah,2008,10.68,2008-01-11,8784,TRUE,6h rolling
+POWER-hourly,Makkah,2009,13.09,2009-11-25,8760,TRUE,6h rolling
+POWER-hourly,Makkah,2010,24.37,2010-12-30,8760,TRUE,6h rolling
+POWER-hourly,Makkah,2011,3.51,2011-03-17,8760,TRUE,6h rolling
+POWER-hourly,Makkah,2012,6.88,2012-12-25,8784,TRUE,6h rolling
+POWER-hourly,Makkah,2013,4.64,2013-04-29,8760,TRUE,6h rolling
+POWER-hourly,Makkah,2014,5.61,2014-11-16,8760,TRUE,6h rolling
+POWER-hourly,Makkah,2015,6.32,2015-11-17,8760,TRUE,6h rolling
+POWER-hourly,Makkah,2016,4.1,2016-04-02,8784,TRUE,6h rolling
+POWER-hourly,Makkah,2017,8.19,2017-04-29,8760,TRUE,6h rolling
+POWER-hourly,Makkah,2018,8.02,2018-11-01,8760,TRUE,6h rolling
+POWER-hourly,Makkah,2019,6.53,2019-01-28,8760,TRUE,6h rolling
+POWER-hourly,Makkah,2020,9.37,2020-05-14,8784,TRUE,6h rolling
+POWER-hourly,Makkah,2021,12.34,2021-02-06,8760,TRUE,6h rolling
+POWER-hourly,Makkah,2022,19.6,2022-11-24,8760,TRUE,6h rolling
+POWER-hourly,Makkah,2023,12.65,2023-12-23,8760,TRUE,6h rolling
+POWER-hourly,Makkah,2024,15.73,2024-08-30,8784,TRUE,6h rolling
+POWER-hourly,Makkah,2025,14.77,2025-12-09,8760,TRUE,6h rolling
+POWER-hourly,Riyadh,2001,6.86,2001-03-22,8760,TRUE,6h rolling
+POWER-hourly,Riyadh,2002,3.6,2002-03-06,8760,TRUE,6h rolling
+POWER-hourly,Riyadh,2003,40.52,2003-12-03,8760,TRUE,6h rolling
+POWER-hourly,Riyadh,2004,12.78,2004-01-17,8784,TRUE,6h rolling
+POWER-hourly,Riyadh,2005,19.68,2005-02-25,8760,TRUE,6h rolling
+POWER-hourly,Riyadh,2006,6.74,2006-12-16,8760,TRUE,6h rolling
+POWER-hourly,Riyadh,2007,6.89,2007-02-01,8760,TRUE,6h rolling
+POWER-hourly,Riyadh,2008,4.8,2008-11-04,8784,TRUE,6h rolling
+POWER-hourly,Riyadh,2009,6.29,2009-12-04,8760,TRUE,6h rolling
+POWER-hourly,Riyadh,2010,4.89,2010-05-06,8760,TRUE,6h rolling
+POWER-hourly,Riyadh,2011,12.21,2011-01-18,8760,TRUE,6h rolling
+POWER-hourly,Riyadh,2012,5.86,2012-12-16,8784,TRUE,6h rolling
+POWER-hourly,Riyadh,2013,5.14,2013-11-19,8760,TRUE,6h rolling
+POWER-hourly,Riyadh,2014,21.61,2014-01-06,8760,TRUE,6h rolling
+POWER-hourly,Riyadh,2015,4.6,2015-11-25,8760,TRUE,6h rolling
+POWER-hourly,Riyadh,2016,10.71,2016-11-26,8784,TRUE,6h rolling
+POWER-hourly,Riyadh,2017,4.27,2017-02-13,8760,TRUE,6h rolling
+POWER-hourly,Riyadh,2018,8.06,2018-12-15,8760,TRUE,6h rolling
+POWER-hourly,Riyadh,2019,5.61,2019-11-19,8760,TRUE,6h rolling
+POWER-hourly,Riyadh,2020,9.83,2020-04-21,8784,TRUE,6h rolling
+POWER-hourly,Riyadh,2021,4.04,2021-01-08,8760,TRUE,6h rolling
+POWER-hourly,Riyadh,2022,28.04,2022-12-10,8760,TRUE,6h rolling
+POWER-hourly,Riyadh,2023,11.07,2023-01-06,8760,TRUE,6h rolling
+POWER-hourly,Riyadh,2024,8.46,2024-04-08,8784,TRUE,6h rolling
+POWER-hourly,Riyadh,2025,12.32,2025-03-23,8760,TRUE,6h rolling
+POWER-hourly,Abha,2001,7.02,2001-03-27,8760,TRUE,24h rolling
+POWER-hourly,Abha,2002,13.4,2002-12-17,8760,TRUE,24h rolling
+POWER-hourly,Abha,2003,7.32,2003-04-22,8760,TRUE,24h rolling
+POWER-hourly,Abha,2004,13.39,2004-04-12,8784,TRUE,24h rolling
+POWER-hourly,Abha,2005,12.84,2005-01-19,8760,TRUE,24h rolling
+POWER-hourly,Abha,2006,4.82,2006-04-02,8760,TRUE,24h rolling
+POWER-hourly,Abha,2007,9.51,2007-04-12,8760,TRUE,24h rolling
+POWER-hourly,Abha,2008,8.27,2008-11-02,8784,TRUE,24h rolling
+POWER-hourly,Abha,2009,2.86,2009-03-01,8760,TRUE,24h rolling
+POWER-hourly,Abha,2010,17.69,2010-08-03,8760,TRUE,24h rolling
+POWER-hourly,Abha,2011,6.14,2011-11-30,8760,TRUE,24h rolling
+POWER-hourly,Abha,2012,7.83,2012-12-19,8784,TRUE,24h rolling
+POWER-hourly,Abha,2013,27.35,2013-05-01,8760,TRUE,24h rolling
+POWER-hourly,Abha,2014,10.32,2014-03-30,8760,TRUE,24h rolling
+POWER-hourly,Abha,2015,2.85,2015-12-09,8760,TRUE,24h rolling
+POWER-hourly,Abha,2016,75.74,2016-04-14,8784,TRUE,24h rolling
+POWER-hourly,Abha,2017,29.99,2017-02-17,8760,TRUE,24h rolling
+POWER-hourly,Abha,2018,11.49,2018-04-19,8760,TRUE,24h rolling
+POWER-hourly,Abha,2019,8.84,2019-11-29,8760,TRUE,24h rolling
+POWER-hourly,Abha,2020,18.25,2020-08-04,8784,TRUE,24h rolling
+POWER-hourly,Abha,2021,55.97,2021-08-06,8760,TRUE,24h rolling
+POWER-hourly,Abha,2022,23.38,2022-07-24,8760,TRUE,24h rolling
+POWER-hourly,Abha,2023,56.34,2023-06-12,8760,TRUE,24h rolling
+POWER-hourly,Abha,2024,41.53,2024-03-31,8784,TRUE,24h rolling
+POWER-hourly,Abha,2025,47.02,2025-08-23,8760,TRUE,24h rolling
+POWER-hourly,Dammam,2001,2.82,2001-01-08,8760,TRUE,24h rolling
+POWER-hourly,Dammam,2002,14.65,2002-11-02,8760,TRUE,24h rolling
+POWER-hourly,Dammam,2003,13.03,2003-12-06,8760,TRUE,24h rolling
+POWER-hourly,Dammam,2004,12.98,2004-12-09,8784,TRUE,24h rolling
+POWER-hourly,Dammam,2005,4.91,2005-01-20,8760,TRUE,24h rolling
+POWER-hourly,Dammam,2006,33.94,2006-12-17,8760,TRUE,24h rolling
+POWER-hourly,Dammam,2007,45.21,2007-02-07,8760,TRUE,24h rolling
+POWER-hourly,Dammam,2008,4.13,2008-01-13,8784,TRUE,24h rolling
+POWER-hourly,Dammam,2009,8.08,2009-12-08,8760,TRUE,24h rolling
+POWER-hourly,Dammam,2010,1.35,2010-11-07,8760,TRUE,24h rolling
+POWER-hourly,Dammam,2011,26.6,2011-01-19,8760,TRUE,24h rolling
+POWER-hourly,Dammam,2012,14.71,2012-11-20,8784,TRUE,24h rolling
+POWER-hourly,Dammam,2013,21.89,2013-11-20,8760,TRUE,24h rolling
+POWER-hourly,Dammam,2014,31.99,2014-01-06,8760,TRUE,24h rolling
+POWER-hourly,Dammam,2015,40.13,2015-11-26,8760,TRUE,24h rolling
+POWER-hourly,Dammam,2016,13.42,2016-11-26,8784,TRUE,24h rolling
+POWER-hourly,Dammam,2017,13.07,2017-02-10,8760,TRUE,24h rolling
+POWER-hourly,Dammam,2018,14.8,2018-11-11,8760,TRUE,24h rolling
+POWER-hourly,Dammam,2019,22.4,2019-04-13,8760,TRUE,24h rolling
+POWER-hourly,Dammam,2020,8.46,2020-01-05,8784,TRUE,24h rolling
+POWER-hourly,Dammam,2021,10.52,2021-12-31,8760,TRUE,24h rolling
+POWER-hourly,Dammam,2022,25.43,2022-01-02,8760,TRUE,24h rolling
+POWER-hourly,Dammam,2023,48.52,2023-04-14,8760,TRUE,24h rolling
+POWER-hourly,Dammam,2024,46.37,2024-04-16,8784,TRUE,24h rolling
+POWER-hourly,Dammam,2025,10.89,2025-12-16,8760,TRUE,24h rolling
+POWER-hourly,Jeddah,2001,1.78,2001-12-31,8760,TRUE,24h rolling
+POWER-hourly,Jeddah,2002,32.51,2002-11-30,8760,TRUE,24h rolling
+POWER-hourly,Jeddah,2003,47.3,2003-11-10,8760,TRUE,24h rolling
+POWER-hourly,Jeddah,2004,23.54,2004-01-23,8784,TRUE,24h rolling
+POWER-hourly,Jeddah,2005,41.08,2005-04-28,8760,TRUE,24h rolling
+POWER-hourly,Jeddah,2006,27.13,2006-10-29,8760,TRUE,24h rolling
+POWER-hourly,Jeddah,2007,5.12,2007-01-30,8760,TRUE,24h rolling
+POWER-hourly,Jeddah,2008,22.02,2008-01-11,8784,TRUE,24h rolling
+POWER-hourly,Jeddah,2009,37.23,2009-11-25,8760,TRUE,24h rolling
+POWER-hourly,Jeddah,2010,39.15,2010-12-30,8760,TRUE,24h rolling
+POWER-hourly,Jeddah,2011,7.72,2011-01-15,8760,TRUE,24h rolling
+POWER-hourly,Jeddah,2012,9.08,2012-12-25,8784,TRUE,24h rolling
+POWER-hourly,Jeddah,2013,3.84,2013-04-29,8760,TRUE,24h rolling
+POWER-hourly,Jeddah,2014,13.61,2014-01-05,8760,TRUE,24h rolling
+POWER-hourly,Jeddah,2015,11.03,2015-11-17,8760,TRUE,24h rolling
+POWER-hourly,Jeddah,2016,6.5,2016-04-29,8784,TRUE,24h rolling
+POWER-hourly,Jeddah,2017,6.49,2017-04-29,8760,TRUE,24h rolling
+POWER-hourly,Jeddah,2018,11.64,2018-11-23,8760,TRUE,24h rolling
+POWER-hourly,Jeddah,2019,13.74,2019-01-28,8760,TRUE,24h rolling
+POWER-hourly,Jeddah,2020,9.25,2020-09-05,8784,TRUE,24h rolling
+POWER-hourly,Jeddah,2021,16.63,2021-02-06,8760,TRUE,24h rolling
+POWER-hourly,Jeddah,2022,62.23,2022-11-24,8760,TRUE,24h rolling
+POWER-hourly,Jeddah,2023,25.56,2023-12-23,8760,TRUE,24h rolling
+POWER-hourly,Jeddah,2024,10.7,2024-08-30,8784,TRUE,24h rolling
+POWER-hourly,Jeddah,2025,48.77,2025-12-09,8760,TRUE,24h rolling
+POWER-hourly,Madinah,2001,8.5,2001-12-31,8760,TRUE,24h rolling
+POWER-hourly,Madinah,2002,10.41,2002-01-01,8760,TRUE,24h rolling
+POWER-hourly,Madinah,2003,5.55,2003-01-14,8760,TRUE,24h rolling
+POWER-hourly,Madinah,2004,55.99,2004-08-26,8784,TRUE,24h rolling
+POWER-hourly,Madinah,2005,32.96,2005-01-22,8760,TRUE,24h rolling
+POWER-hourly,Madinah,2006,5.31,2006-02-04,8760,TRUE,24h rolling
+POWER-hourly,Madinah,2007,0.14,2007-05-07,8760,TRUE,24h rolling
+POWER-hourly,Madinah,2008,3.31,2008-11-05,8784,TRUE,24h rolling
+POWER-hourly,Madinah,2009,2.93,2009-12-22,8760,TRUE,24h rolling
+POWER-hourly,Madinah,2010,37.76,2010-04-04,8760,TRUE,24h rolling
+POWER-hourly,Madinah,2011,19.32,2011-11-29,8760,TRUE,24h rolling
+POWER-hourly,Madinah,2012,18.57,2012-11-18,8784,TRUE,24h rolling
+POWER-hourly,Madinah,2013,1.69,2013-10-30,8760,TRUE,24h rolling
+POWER-hourly,Madinah,2014,4.35,2014-01-28,8760,TRUE,24h rolling
+POWER-hourly,Madinah,2015,10.73,2015-11-17,8760,TRUE,24h rolling
+POWER-hourly,Madinah,2016,2.6,2016-12-02,8784,TRUE,24h rolling
+POWER-hourly,Madinah,2017,14.05,2017-11-21,8760,TRUE,24h rolling
+POWER-hourly,Madinah,2018,7.35,2018-10-31,8760,TRUE,24h rolling
+POWER-hourly,Madinah,2019,25.03,2019-01-28,8760,TRUE,24h rolling
+POWER-hourly,Madinah,2020,17.16,2020-12-27,8784,TRUE,24h rolling
+POWER-hourly,Madinah,2021,6.07,2021-12-29,8760,TRUE,24h rolling
+POWER-hourly,Madinah,2022,7.84,2022-08-20,8760,TRUE,24h rolling
+POWER-hourly,Madinah,2023,41.97,2023-12-28,8760,TRUE,24h rolling
+POWER-hourly,Madinah,2024,38.93,2024-03-29,8784,TRUE,24h rolling
+POWER-hourly,Madinah,2025,16.22,2025-12-09,8760,TRUE,24h rolling
+POWER-hourly,Makkah,2001,1.57,2001-12-17,8760,TRUE,24h rolling
+POWER-hourly,Makkah,2002,31.29,2002-11-30,8760,TRUE,24h rolling
+POWER-hourly,Makkah,2003,38.57,2003-11-10,8760,TRUE,24h rolling
+POWER-hourly,Makkah,2004,14.8,2004-01-23,8784,TRUE,24h rolling
+POWER-hourly,Makkah,2005,50.12,2005-04-28,8760,TRUE,24h rolling
+POWER-hourly,Makkah,2006,32.81,2006-10-29,8760,TRUE,24h rolling
+POWER-hourly,Makkah,2007,6.1,2007-01-30,8760,TRUE,24h rolling
+POWER-hourly,Makkah,2008,24.57,2008-01-11,8784,TRUE,24h rolling
+POWER-hourly,Makkah,2009,24.34,2009-11-25,8760,TRUE,24h rolling
+POWER-hourly,Makkah,2010,30.15,2010-12-30,8760,TRUE,24h rolling
+POWER-hourly,Makkah,2011,5.34,2011-03-16,8760,TRUE,24h rolling
+POWER-hourly,Makkah,2012,7.89,2012-12-25,8784,TRUE,24h rolling
+POWER-hourly,Makkah,2013,7.85,2013-04-29,8760,TRUE,24h rolling
+POWER-hourly,Makkah,2014,15.18,2014-01-05,8760,TRUE,24h rolling
+POWER-hourly,Makkah,2015,9.35,2015-05-06,8760,TRUE,24h rolling
+POWER-hourly,Makkah,2016,7.38,2016-04-29,8784,TRUE,24h rolling
+POWER-hourly,Makkah,2017,13.07,2017-04-29,8760,TRUE,24h rolling
+POWER-hourly,Makkah,2018,18.5,2018-06-09,8760,TRUE,24h rolling
+POWER-hourly,Makkah,2019,8.61,2019-01-28,8760,TRUE,24h rolling
+POWER-hourly,Makkah,2020,12.3,2020-05-14,8784,TRUE,24h rolling
+POWER-hourly,Makkah,2021,17.27,2021-04-18,8760,TRUE,24h rolling
+POWER-hourly,Makkah,2022,41,2022-11-24,8760,TRUE,24h rolling
+POWER-hourly,Makkah,2023,18.04,2023-12-23,8760,TRUE,24h rolling
+POWER-hourly,Makkah,2024,17.85,2024-08-30,8784,TRUE,24h rolling
+POWER-hourly,Makkah,2025,34.22,2025-12-09,8760,TRUE,24h rolling
+POWER-hourly,Riyadh,2001,7.96,2001-03-22,8760,TRUE,24h rolling
+POWER-hourly,Riyadh,2002,4.11,2002-03-09,8760,TRUE,24h rolling
+POWER-hourly,Riyadh,2003,52.49,2003-12-04,8760,TRUE,24h rolling
+POWER-hourly,Riyadh,2004,16.65,2004-01-18,8784,TRUE,24h rolling
+POWER-hourly,Riyadh,2005,22.24,2005-02-25,8760,TRUE,24h rolling
+POWER-hourly,Riyadh,2006,11.63,2006-11-20,8760,TRUE,24h rolling
+POWER-hourly,Riyadh,2007,9.41,2007-02-01,8760,TRUE,24h rolling
+POWER-hourly,Riyadh,2008,5.39,2008-11-05,8784,TRUE,24h rolling
+POWER-hourly,Riyadh,2009,7.27,2009-12-04,8760,TRUE,24h rolling
+POWER-hourly,Riyadh,2010,6.17,2010-05-06,8760,TRUE,24h rolling
+POWER-hourly,Riyadh,2011,21.33,2011-01-18,8760,TRUE,24h rolling
+POWER-hourly,Riyadh,2012,10.31,2012-12-16,8784,TRUE,24h rolling
+POWER-hourly,Riyadh,2013,9.17,2013-04-27,8760,TRUE,24h rolling
+POWER-hourly,Riyadh,2014,34.46,2014-01-06,8760,TRUE,24h rolling
+POWER-hourly,Riyadh,2015,7.9,2015-11-25,8760,TRUE,24h rolling
+POWER-hourly,Riyadh,2016,21.3,2016-11-26,8784,TRUE,24h rolling
+POWER-hourly,Riyadh,2017,7.48,2017-11-23,8760,TRUE,24h rolling
+POWER-hourly,Riyadh,2018,15.17,2018-12-15,8760,TRUE,24h rolling
+POWER-hourly,Riyadh,2019,6.34,2019-11-19,8760,TRUE,24h rolling
+POWER-hourly,Riyadh,2020,13.61,2020-04-21,8784,TRUE,24h rolling
+POWER-hourly,Riyadh,2021,6.92,2021-01-08,8760,TRUE,24h rolling
+POWER-hourly,Riyadh,2022,32.95,2022-12-10,8760,TRUE,24h rolling
+POWER-hourly,Riyadh,2023,19.87,2023-01-05,8760,TRUE,24h rolling
+POWER-hourly,Riyadh,2024,13.53,2024-05-01,8784,TRUE,24h rolling
+POWER-hourly,Riyadh,2025,19.92,2025-03-23,8760,TRUE,24h rolling

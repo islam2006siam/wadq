@@ -1,0 +1,51 @@
+Copula correlation (normal scores):
+        Jeddah Makkah Riyadh Madinah Dammam Abha
+Jeddah    1.00   0.90   0.20    0.25  -0.14 0.03
+Makkah    0.90   1.00   0.17    0.15  -0.16 0.10
+Riyadh    0.20   0.17   1.00    0.05   0.28 0.11
+Madinah   0.25   0.15   0.05    1.00   0.00 0.15
+Dammam   -0.14  -0.16   0.28    0.00   1.00 0.04
+Abha      0.03   0.10   0.11    0.15   0.04 1.00
+             source  p_both p_independent
+             <char>   <num>         <num>
+1: historical years 0.24000          0.04
+2:  Gaussian copula 0.15226          0.04
+3:  t copula (4 df) 0.15360          0.04
+
+Technical price: design basis 57.66 | historical basis 70.70 | recommended 75
+List of 11
+ $ expected_claims     : num 30.6
+ $ expected_recovery   : num 8.91
+ $ reinsurance_premium : num 13.4
+ $ reinsurance_net_cost: num 4.45
+ $ capital             : num 38.3
+ $ capital_cost        : num 3.83
+ $ risk_cost           : num 38.9
+ $ technical_price     : num 70.7
+ $ expected_loss_ratio : num 0.408
+ $ platform_fee_sar    : num 11.2
+ $ insurer_remainder   : num 24.9
+   portfolio policies el_pp    lr var200 var200_lr p_cap_binds var200_net_sl
+      <char>    <num> <num> <num>  <num>     <num>       <num>         <num>
+1: prototype     5000  23.9 0.319   1.12      2.99       0.003           0.3
+2:   sandbox    10000  24.2 0.323   2.64      3.52       0.001           0.6
+3:     y2029   250000  23.9 0.319  55.24      2.95       0.002          15.0
+4:     y2030   500000  24.1 0.321 108.93      2.90       0.002          30.0
+5:  maturity   825000  23.9 0.319 180.06      2.91       0.002          49.5
+   sl_cost price_capital_net
+     <num>             <num>
+1:    0.05              57.2
+2:    0.14              60.4
+3:    2.42              57.1
+4:    4.91              57.5
+5:    7.96              57.1
+      cv      el        lr p_lr_gt_100   var200 var200_lr var200_net_sl sl_cost
+   <num>   <num>     <num>       <num>    <num>     <num>         <num>   <num>
+1:   0.5 6015893 0.3208476     0.08769 37194010  1.983681       1.5e+07 1543060
+2:   1.0 6038547 0.3220559     0.09901 55814503  2.976773       1.5e+07 2483675
+3:   1.5 6022141 0.3211808     0.09803 78127615  4.166806       1.5e+07 3298133
+   technical_price
+             <num>
+1:        55.04446
+2:        57.45956
+3:        60.81728

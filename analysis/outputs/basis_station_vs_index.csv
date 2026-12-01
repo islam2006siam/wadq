@@ -1,0 +1,6 @@
+city,dense_years,first,last,index_events,station_wet,station_dry,station_heavy_events,index_also
+Jeddah,4,2022,2025,3,2,0,4,1
+Riyadh,4,2022,2025,1,1,0,1,1
+Madinah,4,2022,2025,4,3,1,1,0
+Dammam,4,2022,2025,2,1,1,1,0
+Abha,5,2021,2025,7,3,3,0,0

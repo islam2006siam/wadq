@@ -1,0 +1,4 @@
+source,p_both,p_independent
+historical years,0.24,0.04
+Gaussian copula,0.15226,0.04
+t copula (4 df),0.1536,0.04

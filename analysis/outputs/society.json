@@ -1,0 +1,16 @@
+{
+  "policies": 250000,
+  "years": 25,
+  "price": 75,
+  "payouts_total": 191324806.421176,
+  "payouts_per_year": 7652992.25684704,
+  "vehicles_paid_total": 47831.201605294,
+  "vehicles_paid_per_year": 1913.24806421176,
+  "premiums_total": 468750000,
+  "payout_per_premium_riyal": 0.408159587031842,
+  "tier_payouts": [1500, 5000, 10000],
+  "tier_multiple_of_price": [20, 66.6666666666667, 133.333333333333],
+  "vehicles_counted_2009": 8888,
+  "payout_if_all_covered_2009": 35552000,
+  "payout_at_10pct_takeup_2009": 3555200
+}

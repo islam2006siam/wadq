@@ -1,0 +1,24 @@
+{
+  "rule": "replace only if more reference events caught, no more false alarms, and sign test p < 0.10",
+  "current": "P24",
+  "winner": "P24",
+  "current_total_hits": 29,
+  "reference_events": 78,
+  "best_total_hits": 31,
+  "best_by_hits": "P6+24",
+  "station_years_dense": {
+    "Jeddah": 24,
+    "Makkah": 17,
+    "Riyadh": 24,
+    "Madinah": 24,
+    "Dammam": 24,
+    "Abha": 23
+  },
+  "station_events": 60,
+  "doc_events": 18,
+  "qc_removed": {
+    "10 mm or more without a rain report": 72,
+    "above 250 mm": 1,
+    "rain reported, amount not reported": 1276
+  }
+}

@@ -1,0 +1,7 @@
+point,North (Obhur),Airport (KAIA),Centre (Al-Balad),East (Wadi corridor),South-east (Quwaizah),South (Al-Khumra)
+North (Obhur),1,0.92,0.67,0.66,0.41,0.66
+Airport (KAIA),0.92,1,0.73,0.78,0.49,0.72
+Centre (Al-Balad),0.67,0.73,1,0.92,0.72,0.97
+East (Wadi corridor),0.66,0.78,0.92,1,0.79,0.91
+South-east (Quwaizah),0.41,0.49,0.72,0.79,1,0.8
+South (Al-Khumra),0.66,0.72,0.97,0.91,0.8,1

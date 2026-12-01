@@ -1,0 +1,36 @@
+check,pass,detail
+Raw files match the download manifest (SHA-256),TRUE,399 of 399 files
+GEV 5-year level: extRemes vs ismev vs evd (tolerance 1%),TRUE,largest difference 0.032%
+GEV 25-year level: extRemes vs ismev vs evd (tolerance 2%),TRUE,largest difference 0.080%
+Burn: trigger years recounted from the hourly data,TRUE,"Jeddah 7, Makkah 7, Riyadh 6, Madinah 6, Dammam 6, Abha 6"
+Burn: population-weighted frequency,TRUE,0.2551
+"Simulation: expected loss per policy vs 0.20 x share x 4,000 (tolerance 3%)",TRUE,largest gap 0.98% over 15 runs
+"Simulation (historical-year resample): expected loss vs burn frequency x share x 4,000 (tolerance 3%)",TRUE,largest gap 0.59% over 12 runs
+Stop-loss: net 1-in-200 equals the layer formula applied to the gross 1-in-200,TRUE,largest gap 0.0000%
+"Stop-loss: cost = loading x expected recovery, and net mean = gross mean - recovery",TRUE,""
+Cap and stop-loss never increase the 1-in-200 loss,TRUE,""
+Capital-loaded price recomputed from its parts,TRUE,SAR 57.11
+Engine backtest: hours above threshold match an independent rolling sum,TRUE,"1,314,864 hours checked"
+Engine backtest: event count matches an independent 72 h clustering,TRUE,"Jeddah 8, Makkah 8, Riyadh 6, Madinah 9, Dammam 6, Abha 9"
+"Engine backtest and burn analysis agree on thresholds, events and trigger years",TRUE,"46 events, 38 trigger years"
+Saved ledgers verify when read back from disk (SHA-256 chain),TRUE,"4 ledgers, 24 records"
+A ledger with one altered digit fails verification,TRUE,""
+Reality check: share of the cited figure recomputed,TRUE,""
+Index choice: documented events at or above 5 years on the chosen index,TRUE,3 of 4 events
+Return levels increase with the return period and lie inside their 95% intervals,TRUE,28 fits
+"Homogeneity: long-record thresholds, weighted trigger frequency before and since 2001",TRUE,"0.159 before, 0.291 since"
+Price: recommended price is the technical price rounded up to the next SAR 5,TRUE,option B_index: technical 70.70 -> SAR 75; design basis 57.66
+Price: risk cost = expected claims + net reinsurance cost + cost of capital; technical price = risk cost / 55%,TRUE,risk cost SAR 38.87 per policy
+Price: every table uses the recommended price,TRUE,""
+"Pricing table: pure premium = p x share x 4,000 and loss ratio = pure premium / price",TRUE,""
+Society: payouts over the record and the 2009 scenario recomputed,TRUE,SAR 191.3M over 25 years; SAR 35.6M for the 2009 count
+"Coverage: cities of 100,000 or more and the study cities recounted from the census table",TRUE,"29 cities, 73.7% of the population; study cities 50.2%"
+Index comparison: hits per candidate recounted from the event table; the current index is kept,TRUE,"current index: 22 of 60 station days, 7 of 18 documented floods"
+"Miss rule: frequencies recomputed from the city-year table; pure premium = effective frequency x 3% x 4,000",TRUE,effective frequency 0.255 -> 0.371
+Price options: option B reproduces the historical-basis technical price; option A has a 20% frequency,TRUE,"A 57.92, B 70.70"
+Platform: revenue = 15% x policies x price; result = revenue - variable - fixed,TRUE,""
+Districts: relativities average 1; cell factors average 1 over land cells,TRUE,"25 districts, 49 land cells"
+"Tier mix reproduces the design mean payout of SAR 4,000",TRUE,""
+"Design pure premium: 0.20 x 0.03 x 4,000 = 24",TRUE,""
+City weights sum to 1,TRUE,""
+Engine unit tests passed in this run,TRUE,"Engine tests: 24 expectations, 0 failed"
