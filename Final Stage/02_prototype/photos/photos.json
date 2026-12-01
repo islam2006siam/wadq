@@ -1,0 +1,85 @@
+{
+ "note": "Test photos for the photo check of the prototype. 'expected_tier' is the team's own reading of each photo by eye (1 = above the door sill, 2 = above the air intake, 3 = full submersion or swept away, null = no tier). It is not an adjuster's assessment and not a measured accuracy.",
+ "retrieved": "2026-12-01",
+ "photos": [
+  {
+   "id": "sill",
+   "file": "tier1_door_sill.jpg",
+   "shows": "A car standing in flood water at about door-sill level; a person, seen from behind, at the open door",
+   "shows_ar": "ماء عند عتبة الباب",
+   "expected_tier": 1,
+   "author": "Andrew Smith",
+   "licence": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Car_in_flood_water,_Lower_Earley_-_geograph.org.uk_-_504343.jpg",
+   "place": "Lower Earley, England, 22 July 2007",
+   "changes": "none",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  {
+   "id": "bonnet",
+   "file": "tier2_bonnet.jpg",
+   "shows": "An abandoned car with water over the bonnet and up to the bottom of the windows",
+   "shows_ar": "ماء فوق غطاء المحرك",
+   "expected_tier": 2,
+   "author": "Nigel Mykura",
+   "licence": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Abandoned_Car_in_Floodwater_-_geograph.org.uk_-_1158977.jpg",
+   "place": "England, 9 February 2009",
+   "changes": "none",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  {
+   "id": "roof",
+   "file": "tier3_submerged.jpg",
+   "shows": "A car under water, only the roof showing",
+   "shows_ar": "غمر كامل: لا يظهر إلا السقف",
+   "expected_tier": 3,
+   "author": "Djielle",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Crue_2016-Interdiction_de_stationner.jpg",
+   "place": "Paris, banks of the Seine, 4 June 2016",
+   "changes": "1280 px copy made by Wikimedia Commons; top of the picture cropped off (onlookers on the quay wall)",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+   "id": "jeddah_underpass",
+   "file": "jeddah_2011_underpass.jpg",
+   "shows": "A car submerged to the windows in a flooded underpass",
+   "shows_ar": "جدة 2011: مركبة مغمورة في نفق",
+   "expected_tier": 3,
+   "author": "Naif Abdullah",
+   "licence": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:2011_Jeddah_floods_-_3.jpg",
+   "place": "Jeddah, 27 January 2011",
+   "changes": "none",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "id": "jeddah_swept",
+   "file": "jeddah_2011_swept.jpg",
+   "shows": "A vehicle thrown nose-down into a collapsed road after the flood",
+   "shows_ar": "جدة 2011: مركبة جرفها السيل",
+   "expected_tier": 3,
+   "author": "Naif Abdullah",
+   "licence": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:2011_Jeddah_floods_-_2.jpg",
+   "place": "Jeddah, 27 January 2011",
+   "changes": "none",
+   "note": "Swept away: in the product this case is settled on a towing or incident record, not on a water line.",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "id": "below_sill",
+   "file": "below_sill_street.jpg",
+   "shows": "Cars driving through a flooded street, water below the door sills",
+   "shows_ar": "ماء دون عتبة الباب: لا شريحة",
+   "expected_tier": null,
+   "author": "MarkBuckawicki",
+   "licence": "CC0 1.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Flooded_street_and_vehicles.JPG",
+   "place": "Guadalajara, Mexico, 12 August 2013",
+   "changes": "1280 px copy made by Wikimedia Commons; number plates and the people behind the windscreens blurred",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  }
+ ]
+}

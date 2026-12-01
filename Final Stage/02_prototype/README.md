@@ -23,6 +23,7 @@ It works on a laptop and on a phone.
 | `tools/build_app.mjs` | Packs the app into `dist/wadq.html`. |
 | `tools/shots.py` | Opens the packed app with the network off, visits every view and saves screenshots. Fails on any console error or network request. |
 | `app/` | The page: styles, fonts, screens, chart, replay. |
+| `photos/` | Six openly licensed test photos for the photo check, with `photos.json` (what each shows, and the tier read by eye) and `CREDITS.md`. |
 
 ## Commands
 
@@ -75,3 +76,4 @@ Do not type a number into a screen by hand.
 
 - Rainfall: NASA Langley Research Center, POWER Project (MERRA-2).
 - Font: IBM Plex Sans Arabic, SIL Open Font License 1.1 (`app/fonts/LICENSE-IBM-Plex-Sans-Arabic.txt`).
+- Test photos: Wikimedia Commons, each under its own open licence; see `photos/CREDITS.md`.
