@@ -3,7 +3,7 @@
 It checks the five deliverables against the rules of the participant guide, runs the tests and the number audit,
 and fills  Final Stage/SUBMIT  with exactly the five things to upload, numbered as in the upload form:
 
-    1_Prototype_Video.mp4   2_Pitch_Deck.pdf   3_Code_Link.txt   4_Business_Model_Canvas.pdf   5_One_Page_Summary.pdf
+    1_Prototype.html   2_Pitch_Deck.pdf   3_Code_Link.txt   4_Business_Model_Canvas.pdf   5_One_Page_Summary.pdf
 
 A file that is not ready carries DRAFT in its name, so it cannot be uploaded by mistake. NOTE.txt in the same folder
 says what is ready, what is missing and why; its lower part comes from note_text.txt beside this script.
@@ -22,6 +22,7 @@ STAGE = HERE.parent
 SUBMIT = STAGE / "SUBMIT"
 LINK = SUBMIT / "3_Code_Link.txt"                                 # the one file in SUBMIT that is typed by hand
 LIMIT_MB = 20
+PROTOTYPE_AS = "html"                                             # what goes into the prototype field: "html" (the working file) or "video"
 PLACEHOLDER = re.compile(r'class="[^"]*\btodo\b')                 # a mark left for the team to fill in
 
 
@@ -69,10 +70,10 @@ def item(n, what, source, problems, stem, remark=""):
     ready[n] = ok
 
 
-# 1. prototype: a short video of it (the working file must pass its tests too)
+# 1. prototype: the working file itself, or a short video of it (the working file must pass its tests either way)
 proto = STAGE / "02_prototype" / "dist" / "wadq.html"; video = STAGE / "07_video" / "videos" / "Wadq_Prototype_Demo.mp4"
 p = []
-common(video, p)
+if PROTOTYPE_AS == "video": common(video, p)
 if common(proto, p):
     report = json.loads((STAGE / "02_prototype" / "tests" / "parity_report.json").read_text(encoding="utf-8"))
     if report["failed"]: p.append("browser engine no longer matches the R engine")
@@ -80,7 +81,10 @@ if common(proto, p):
     if code: p.append("engine unit tests fail")
     code, out = run([sys.executable, "-X", "utf8", "-I", "tools/flow_check.py"], cwd=STAGE / "02_prototype")
     if code: p.append("the flow check fails: run  npm run flow  in 02_prototype")
-item(1, "Prototype (short video)", video if video.exists() else None, p, "Prototype_Video")
+if PROTOTYPE_AS == "html":
+    item(1, "Prototype (working file)", proto if proto.exists() else None, p, "Prototype")
+else:
+    item(1, "Prototype (short video)", video if video.exists() else None, p, "Prototype_Video")
 
 # 2. pitch deck: PDF, 8 to 10 slides
 deck = STAGE / "03_pitch" / "Wadq_Pitch_Deck_AR.pdf"; p = []

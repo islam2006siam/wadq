@@ -1,10 +1,12 @@
 WHAT IS FINISHED
 ----------------
-1. The prototype. One file that works with no internet. It shows the driver's journey on the real rain of
+1. The prototype. One file that works with no internet. This is file 1 in this folder: double-click it and it
+   opens in the browser. It shows the driver's journey on the real rain of
    Jeddah, 24 November 2022 (add the cover, alert at 11:00, two photos, check, SAR 5,000 paid, public ledger),
    and the views of the insurer, the regulator and the partner.
    Tested: 11 engine tests, 73 comparisons with the R engine, 37 checks of the journey with the network off.
-2. The demo video. 129 seconds, Arabic narration, 6.2 MB (the limit is 20 MB). This is file 1 in this folder.
+2. The demo video. 129 seconds, Arabic narration, 6.2 MB (the limit is 20 MB). It is kept as a spare, in
+   OFFLINE_KIT/video/Wadq_Prototype_Demo.mp4.
 3. The pitch deck. 9 slides, PDF with its fonts inside, reads right to left. Complete except for names.
 4. The business model canvas and the one-page summary. One page each. Complete except for the marked gaps.
 5. For your preparation: the 5-minute script, 31 answers to likely questions, a rehearsal timer, a question
@@ -31,8 +33,9 @@ Only you can supply these. Send them to Claude and it fills every file at once a
 
 Things to do yourself before Saturday:
 
- E. Listen to the video once. The voice is a Microsoft Arabic voice. Claude could check that the sound is
-    there, but could not hear how it sounds. The video opens with your name and closes with your QR codes.
+ E. Listen to the spare video once, in case you need it. The voice is a Microsoft Arabic voice. Claude could
+    check that the sound is there, but could not hear how it sounds. It opens with your name and closes with
+    your QR codes.
  F. Rehearse aloud with the timer. Aim for 4 minutes 45 seconds. Nobody has timed the script with a voice yet.
  G. Open the prototype on your own phone and go through the journey once.
  H. Confirm the venue. The guide says the Innovation Lab of the Insurance Authority; the webinar said the
@@ -65,8 +68,10 @@ NOTES
   - break-even sits almost exactly at the 2029 target of 250,000 policies.
 * In the prototype, plate matching, the place of the photo and the bank transfer are simulated, and the screen
   says so. The water line of the six test photos is a reading prepared by hand. Say this before a judge asks.
-* The prototype file itself is not in this folder, because the form takes one file for the prototype and the
-  video is that file. The working prototype for the stage is in OFFLINE_KIT/prototype/wadq.html.
+* File 1 is the working prototype itself, as you chose. The guide allows "a file or short video". It does not say
+  which file types the upload form accepts. If the form refuses an .html file, upload the video instead:
+  OFFLINE_KIT/video/Wadq_Prototype_Demo.mp4. Try the upload early on Saturday, not at 12:15.
+* A judge who opens file 1 can try the prototype with no internet. A judge on a phone may find a video easier.
 * Two private pages from earlier work still exist on claude.ai (the slides and a copy of the prototype).
   Nothing depends on them and only you can open them.
 
