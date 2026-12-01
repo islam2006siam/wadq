@@ -417,6 +417,10 @@
       status, out,
       el('p.note', null, 'المفتاح لا يُكتب في الصفحة ولا في المستودع ولا في تخزين المتصفح. عند القراءة تُرسل الصورة المقرّبة إلى خدمة النموذج. الخطوة لا تعمل دون اتصال، ولذلك يعتمد العرض على القراءات المعدّة.')));
   }
+  function hostedVisionNote() {
+    return card('قراءة خط الماء بنموذج رؤية', 'غير متاحة في هذه النسخة المستضافة', el('p', { style: 'color:var(--ink-2)' },
+      'هذه الصفحة المستضافة لا تتصل بخدمات خارجية، فخط الماء فيها من القراءات المعدّة لصور الاختبار، وأي صورة أخرى تُحال إلى مراجعة بشرية. قراءة نموذج الرؤية تعمل في النسخة التي تُفتح من الملف، بمفتاح يُكتب عند التشغيل.'));
+  }
   function creditsCard() {
     var CHANGE = { roof: 'قُص أعلى الصورة', below_sill: 'طُمست اللوحات ومن خلف الزجاج' };
     return card('صور الاختبار', 'من ويكيميديا كومنز، بتراخيص مفتوحة', el('div', null, el('div.scroll', null, el('table.t', null, th(['', 'ما تُظهره', 'المصوّر والمكان', 'الترخيص', 'التعديل']),
@@ -453,7 +457,7 @@
           card('مصادر البيانات', null, el('table.t', null, el('tbody', null, sources.map(function (s) { return el('tr', null, el('td', { style: 'font-weight:600;white-space:nowrap' }, s[0]), el('td', null, s[1])); }))))),
         card('ما الحقيقي وما المحاكى', null, el('table.t', null, th(['المكوّن', 'يعمل في النموذج الأولي', 'يُحاكى أو لم يُبنَ']),
           el('tbody', null, scope.map(function (s) { return el('tr', null, el('td', { style: 'font-weight:600' }, s[0]), el('td', null, s[1]), el('td', { class: 'muted' }, s[2])); })))),
-        visionCard(), creditsCard(),
+        window.WADQ_HOSTED ? hostedVisionNote() : visionCard(), creditsCard(),
         el('p.note', null, 'الوثائق والمطالبات المعروضة مُعدّة للاختبار، دون بيانات شخصية. الأسعار والمبالغ تقديرات بافتراضات معلنة في ملف المشروع.')));
   }
 
