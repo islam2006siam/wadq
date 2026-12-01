@@ -1,0 +1,18 @@
+﻿Wadq: the prototype on a real storm — English subtitles
+
+===== The driver's journey =====
+On 24 November 2022, rain flooded Jeddah; in this prototype, a driver with third-party cover receives 5,000 riyals once two photos confirm the damage.
+Let's go back to the start, and follow this driver.
+At checkout, one switch adds Rain Protection to the third-party policy, for 75 riyals a year.
+The prototype replays Jeddah's real rain; the index, the total over twenty four hours, climbs toward the threshold of 31 millimetres.
+At 11 o'clock the index reads 32 millimetres: the trigger fires, and the alert reaches the phone.
+The driver has 72 hours for two photos: the vehicle with its plate, and the water line.
+The check measures each photo's sharpness and fingerprints it; for these test photos the water line is a prepared reading: the second tier.
+Payment is approved at once: 5,000 riyals, with a reference in the public ledger.
+Every record carries the fingerprint of the one before; change one amount, and the check exposes it.
+
+===== Insurer, regulator and partner =====
+The insurer follows the same storm on an event desk: alerts, confirmations and payouts, for a portfolio of 250,000 policies.
+The regulator sees every reading and decision, with proposed thresholds for Jeddah's districts; a partner adds the cover with one tick box.
+What we do not hide: the free index caught 7 of 18 documented floods, and missed January 2011; that is why we ask for the radar of the National Center for Meteorology.
+The rain, the thresholds and the ledger are real; plate matching and the bank transfer are simulated. Wadq: the rain falls, and the payout reaches you.

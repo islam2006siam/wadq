@@ -16,12 +16,29 @@ Insurance Hackathon 2026 (Insurance Authority), track 3: embedded and on-demand 
 
 ## What is in this repository
 
+This repository is private.
+
 | Folder | What it holds |
 |---|---|
 | `analysis/` | The R analysis: data download and processing, extreme-value thresholds, pricing, portfolio simulation, basis risk, index comparison, and the trigger engine (`R/wadq_engine.R`) with its tests. See `analysis/README.md`. |
-| `Final Stage/02_prototype/` | The browser prototype and the browser version of the engine, checked against the R engine. See its README. |
 | `Final Stage/00_facts/` | The fact sheet: every figure used in the pitch material, with its kind and source, built from the analysis outputs. |
-| `docx_build/wadq_numbers.py` | The module that reads the analysis outputs for the documents and the fact sheet. |
+| `Final Stage/02_prototype/` | The browser prototype and the browser version of the engine, checked against the R engine. See its README. |
+| `Final Stage/03_pitch/` | The pitch: the builder of the script and the answers, the slides and their PDF, the rehearsal timer and the question drill. |
+| `Final Stage/04_documents/` | The business model canvas and the one-page summary, with their templates and builder. |
+| `Final Stage/05_event/` | The three-day plan, checkpoint sheets and upload checklist. |
+| `Final Stage/06_review/` | The number audit, the submission checker, and the builder of the offline kit. |
+| `Final Stage/07_video/` | The demo video and what makes it. See its README. |
+| `docx_build/` | Three modules the document builders use: the analysis numbers, right-to-left Word helpers, and the Word export check. |
+
+`Final Stage/README.md` says which file is which deliverable.
+
+## Works with no internet
+
+Nothing shown at the event needs a connection. `python -X utf8 "Final Stage/06_review/build_offline_kit.py"` copies the
+prototype, the video, the slides, the documents and the rehearsal pages into `Final Stage/OFFLINE_KIT`, opens every page
+with the network switched off, and fails if any of them asks for anything from the internet. The one part that cannot
+work offline is the optional reading of the water line by a vision model; without it the prototype uses the prepared
+readings of its test photos and says so on screen.
 
 ## Try it
 

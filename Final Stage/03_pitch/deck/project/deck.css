@@ -1,0 +1,98 @@
+/* Wadq pitch deck: shared look. Arabic, read right to left, on a 1920 x 1080 slide.
+   The Slides page lays rows out left to right, so every row is reversed here and every text is wrapped
+   in right-to-left marks (U+202B ... U+202C) in the slide files.
+   Colours: ink #0B1F3A, paper #F6F8FC, blue #1C5DB0, green #11835A, pink #A61E4D. */
+body { font-family: 'IBM Plex Sans Arabic', Tahoma, sans-serif; color: #0B1F3A; }
+
+section { text-align: right; background: #F6F8FC; color: #0B1F3A; font-family: 'IBM Plex Sans Arabic', Tahoma, sans-serif; padding: 128px 128px 160px; display: flex; flex-direction: column; gap: 34px; }
+.dark { background: #0B1F3A; color: #F3F6FA; }
+
+/* type scale: 200 / 88 / 64 / 40 / 30 / 24 */
+.eyebrow { font-size: 30px; font-weight: 600; line-height: 1.4; color: #1C5DB0; }
+.dark .eyebrow { color: #8EC0FF; }
+.title { font-size: 64px; font-weight: 700; line-height: 1.3; color: #0B1F3A; }
+.dark .title { color: #FFFFFF; }
+.lead { font-size: 34px; font-weight: 500; line-height: 1.6; color: #33455D; }
+.h3 { font-size: 40px; font-weight: 700; line-height: 1.4; color: #0B1F3A; }
+.label { font-size: 30px; font-weight: 600; line-height: 1.4; color: #1C5DB0; }
+.cap { font-size: 28px; font-weight: 400; line-height: 1.55; color: #44546A; }
+.big { font-size: 88px; font-weight: 700; line-height: 1.15; color: #1C5DB0; }
+.big-xl { font-size: 128px; font-weight: 700; line-height: 1.15; color: #1C5DB0; }
+.spacer { flex: 1; }
+.ask-head { font-size: 34px; font-weight: 700; line-height: 1.5; color: #8EC0FF; }
+.unit { font-size: 34px; font-weight: 600; line-height: 1.4; color: #0B1F3A; }
+.source { position: absolute; right: 128px; bottom: 64px; width: 1480px; font-size: 24px; line-height: 1.4; color: #5B6B7F; }
+.dark .source { color: #A9B8CC; }
+.no { position: absolute; left: 128px; bottom: 64px; width: 120px; font-size: 24px; line-height: 1.4; color: #5B6B7F; text-align: left; }
+.dark .no { color: #A9B8CC; }
+
+/* rows of cards */
+.row { display: flex; flex-direction: row-reverse; gap: 32px; }
+.tile { flex: 1; background: #FFFFFF; border: 2px solid #DDE5EF; border-radius: 24px; padding: 32px 40px; display: flex; flex-direction: column; gap: 8px; }
+.tile-wide { flex: 1.7; }
+.tile-mid { flex: 1.35; }
+.tile-green { background: #E7F7F1; border: 2px solid #9AD9C0; }
+.tile-pink { background: #FCEEF3; border: 2px solid #F0B3C8; }
+.tile-blue { background: #EEF5FD; border: 2px solid #B9D4F5; }
+.green { color: #11835A; }
+.pink { color: #A61E4D; }
+.sign { font-size: 88px; font-weight: 700; line-height: 1; color: #5B6B7F; align-self: center; }
+.pay { display: flex; flex-direction: row-reverse; justify-content: space-between; gap: 16px; }
+.pay-amount { font-size: 34px; font-weight: 700; line-height: 1.5; color: #11835A; }
+.pay-what { font-size: 28px; line-height: 1.6; color: #33455D; }
+.strip { background: #0B1F3A; border-radius: 20px; padding: 24px 40px; }
+.strip-text { font-size: 30px; font-weight: 500; line-height: 1.5; color: #F3F6FA; }
+
+/* a driver's own words */
+.voice { background: #0B1F3A; border-radius: 20px; padding: 24px 40px; display: flex; flex-direction: column; gap: 6px; }
+.voice-q { font-size: 38px; font-weight: 600; line-height: 1.5; color: #FFFFFF; }
+.voice-by { font-size: 24px; font-weight: 400; line-height: 1.4; color: #A9B8CC; }
+.quote { font-size: 27px; font-weight: 600; line-height: 1.5; color: #0B1F3A; }
+.by { color: #5B6B7F; }
+
+/* cover */
+.cover { justify-content: center; gap: 24px; padding: 128px; }
+.rain { position: absolute; left: 0; top: 0; }
+.mark { width: 132px; height: 132px; align-self: flex-end; }
+.name { font-size: 200px; font-weight: 700; line-height: 1.15; color: #FFFFFF; }
+.tagline { font-size: 64px; font-weight: 600; line-height: 1.4; color: #8EC0FF; }
+.sub { font-size: 34px; font-weight: 400; line-height: 1.6; color: #C9D6E6; width: 1100px; align-self: flex-end; }
+.foot { position: absolute; right: 128px; bottom: 96px; width: 1400px; font-size: 28px; line-height: 1.5; color: #A9B8CC; }
+
+/* demo: the rain chart */
+.chartbox { position: relative; width: 1664px; height: 440px; }
+.mark-thr { position: absolute; left: 14px; top: 172px; width: 400px; font-size: 28px; font-weight: 600; color: #FF9BBB; text-align: left; }
+.mark-trig { position: absolute; left: 1192px; top: 120px; width: 430px; font-size: 30px; font-weight: 700; color: #FFFFFF; text-align: left; }
+.mark-peak { position: absolute; left: 615px; top: 0px; width: 410px; font-size: 26px; font-weight: 600; color: #8EC0FF; text-align: right; }
+.day { position: absolute; top: 404px; width: 120px; font-size: 24px; color: #A9B8CC; text-align: right; }
+.steps { display: flex; flex-direction: row-reverse; gap: 24px; }
+.step { flex: 1; border: 2px solid #33496B; border-radius: 18px; padding: 16px 28px; }
+.step-text { font-size: 30px; font-weight: 600; line-height: 1.5; color: #F3F6FA; }
+
+/* a note across the slide, and compact cards */
+.note { background: #FCEEF3; border: 2px solid #F0B3C8; border-radius: 24px; padding: 26px 40px; display: flex; flex-direction: column; gap: 6px; }
+.note-blue { background: #EEF5FD; border: 2px solid #B9D4F5; }
+.note-text { font-size: 30px; font-weight: 400; line-height: 1.6; color: #33455D; }
+.tight { gap: 28px; }
+.tile-s { padding: 22px 32px; gap: 6px; }
+.person { font-size: 34px; font-weight: 700; line-height: 1.4; color: #0B1F3A; }
+.role { font-size: 26px; font-weight: 400; line-height: 1.5; color: #44546A; }
+.asks { background: #0B1F3A; border-radius: 20px; padding: 22px 36px; display: flex; flex-direction: row-reverse; gap: 36px; }
+.ask-col { flex: 1; display: flex; flex-direction: row-reverse; gap: 16px; align-items: baseline; }
+.block { display: flex; flex-direction: column; gap: 12px; }
+
+/* tables and bars */
+.alts { font-size: 28px; color: #0B1F3A; }
+.alts th { text-align: right; }
+.alts td { text-align: right; }
+.split { display: flex; flex-direction: row-reverse; height: 40px; border-radius: 12px; overflow: hidden; }
+.legend { display: flex; flex-direction: row-reverse; gap: 28px; }
+.key { display: flex; flex-direction: row-reverse; gap: 10px; align-items: center; }
+.dot { width: 22px; height: 22px; border-radius: 6px; }
+.key-text { font-size: 24px; line-height: 1.4; color: #33455D; }
+.ask { display: flex; gap: 20px; align-items: baseline; }
+.ask-n { font-size: 34px; font-weight: 700; color: #8EC0FF; }
+.ask-text { font-size: 30px; font-weight: 500; line-height: 1.5; color: #F3F6FA; }
+.when { font-size: 30px; font-weight: 700; line-height: 1.4; color: #1C5DB0; }
+.todo { color: #A61E4D; }
+.dark .todo { color: #FF9BBB; }

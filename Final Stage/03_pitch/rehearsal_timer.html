@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ودق · مؤقت التدريب على العرض</title>
+<style>
+  :root { --ink: #0b1f3a; --paper: #f6f8fc; --blue: #1c5db0; --green: #11835a; --amber: #a86a12; --pink: #a61e4d; --line: #dde5ef; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; }
+  body { font-family: 'Segoe UI', Tahoma, system-ui, sans-serif; background: var(--paper); color: var(--ink); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px; padding: 16px; transition: background .3s; }
+  body.warn { background: #fff6e3; }
+  body.over { background: #fceef3; }
+  h1 { margin: 0; font-size: 18px; font-weight: 600; color: var(--blue); }
+  .clock { font-size: clamp(96px, 26vw, 260px); font-weight: 700; line-height: 1; font-variant-numeric: tabular-nums; direction: ltr; }
+  body.warn .clock { color: var(--amber); }
+  body.over .clock { color: var(--pink); }
+  .part { font-size: clamp(22px, 4.2vw, 40px); font-weight: 700; text-align: center; min-height: 1.4em; }
+  .cue { font-size: clamp(16px, 2.6vw, 24px); color: #44546a; text-align: center; min-height: 1.5em; max-width: 900px; }
+  .bar { width: min(900px, 94vw); height: 14px; border-radius: 999px; background: var(--line); display: flex; overflow: hidden; direction: rtl; }
+  .seg { height: 100%; border-inline-start: 2px solid var(--paper); background: #c5cfdb; }
+  .seg:first-child { border: 0; }
+  .seg.done { background: var(--blue); }
+  .seg.now { background: var(--green); }
+  .btns { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; }
+  button { font: inherit; font-size: 18px; font-weight: 600; padding: 10px 26px; border-radius: 12px; border: 1px solid var(--line); background: #fff; color: var(--ink); cursor: pointer; }
+  button.main { background: var(--blue); border-color: var(--blue); color: #fff; }
+  .hint { font-size: 14px; color: #5b6b7f; text-align: center; }
+  table { border-collapse: collapse; font-size: 15px; margin-top: 4px; }
+  td { padding: 3px 12px; border-bottom: 1px solid var(--line); }
+  td.t { direction: ltr; font-variant-numeric: tabular-nums; color: #5b6b7f; }
+</style>
+</head>
+<body>
+<h1>«ودق» · مؤقت التدريب على العرض</h1>
+<div class="clock" id="clock">0:00</div>
+<div class="part" id="part">اضغط «ابدأ» مع أول كلمة</div>
+<div class="cue" id="cue">الهدف: آخر جملة عند 4:45. الحد الأقصى 5:00.</div>
+<div class="bar" id="bar"></div>
+<div class="btns">
+  <button class="main" id="go" type="button">ابدأ</button>
+  <button id="reset" type="button">من البداية</button>
+</div>
+<div class="hint">مفتاح المسافة: ابدأ أو أوقف · R: من البداية</div>
+<table id="laps" aria-label="زمن كل جزء في آخر تدريب"></table>
+
+<script>
+// The five parts of the script, with the second each one should start at (from Wadq_Pitch_Script_AR.docx).
+var PARTS = [
+  { at: 0,   name: 'المشكلة',                  cue: 'سؤال السائق · 8.25 مليون مركبة · 179 ملم في ست ساعات · من يدفع اليوم؟' },
+  { at: 50,  name: 'الحل',                     cue: 'خانة واحدة · شرطان معاً · مبلغ ثابت خلال دقائق · نحن المحرك خلف علامة الشركة' },
+  { at: 110, name: 'العرض الحي',               cue: 'تشغيل ← 11:00 بلغ العتبة ← صوّر مركبتك ← تم الصرف ← عدّل قيداً وتحقق من السجل' },
+  { at: 185, name: 'الدليل والسوق ونموذج العمل', cue: '191 مليون ريال · السوق والرسوم · بصراحة: 7 من 18' },
+  { at: 230, name: 'الفريق والطلب',             cue: 'الفريق · مارس 2027 · ثلاثة طلبات · الجملة الأخيرة' }
+];
+var TARGET = 285, LIMIT = 300;                       // 4:45 and 5:00
+var t = 0, timer = null, started = 0, laps = [];
+var $ = function (id) { return document.getElementById(id); };
+function fmt(s) { s = Math.max(0, Math.floor(s)); return Math.floor(s / 60) + ':' + ('0' + (s % 60)).slice(-2); }
+function current(sec) { var k = 0; PARTS.forEach(function (p, i) { if (sec >= p.at) k = i; }); return k; }
+function draw() {
+  var k = current(t);
+  $('clock').textContent = fmt(t);
+  document.body.className = t >= LIMIT ? 'over' : t >= TARGET - 15 ? 'warn' : '';
+  if (timer || t > 0) {
+    $('part').textContent = t >= LIMIT ? 'انتهى الوقت' : t >= TARGET ? 'الجملة الأخيرة الآن' : (k + 1) + ' · ' + PARTS[k].name;
+    $('cue').textContent = t >= TARGET ? '«ودق»: يهطل المطر… فيصلك التعويض.' : PARTS[k].cue;
+  }
+  Array.prototype.forEach.call($('bar').children, function (seg, i) { seg.className = 'seg' + (i < k ? ' done' : i === k && (timer || t > 0) ? ' now' : ''); });
+}
+function tick() {
+  var before = current(t); t = (Date.now() - started) / 1000;
+  var after = current(t); if (after !== before) laps.push([PARTS[before].name, PARTS[after].at]);
+  draw();
+}
+function toggle() {
+  if (timer) { clearInterval(timer); timer = null; $('go').textContent = 'تابع'; showLaps(); }
+  else { started = Date.now() - t * 1000; timer = setInterval(tick, 200); $('go').textContent = 'أوقف'; }
+  draw();
+}
+function reset() {
+  clearInterval(timer); timer = null; t = 0; laps = [];
+  $('go').textContent = 'ابدأ'; $('part').textContent = 'اضغط «ابدأ» مع أول كلمة'; $('cue').textContent = 'الهدف: آخر جملة عند 4:45. الحد الأقصى 5:00.';
+  $('laps').innerHTML = ''; draw();
+}
+function showLaps() {
+  $('laps').innerHTML = '<tr><td>توقفت عند</td><td class="t">' + fmt(t) + '</td><td>' + (t <= TARGET ? 'ضمن الهدف' : t <= LIMIT ? 'بعد 4:45: احذف الجمل الرمادية' : 'تجاوزت 5:00') + '</td></tr>';
+}
+PARTS.forEach(function (p, i) {
+  var end = i + 1 < PARTS.length ? PARTS[i + 1].at : LIMIT, seg = document.createElement('div');
+  seg.className = 'seg'; seg.style.flex = String(end - p.at); seg.title = p.name; $('bar').appendChild(seg);
+});
+$('go').addEventListener('click', toggle); $('reset').addEventListener('click', reset);
+document.addEventListener('keydown', function (e) {
+  if (e.code === 'Space') { e.preventDefault(); toggle(); }
+  if (e.key === 'r' || e.key === 'R') reset();
+});
+draw();
+</script>
+</body>
+</html>

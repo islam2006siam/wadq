@@ -1,0 +1,35 @@
+{
+  "id": "wadq-prototype-demo",
+  "title": "Wadq: the prototype on a real storm",
+  "subtitle": "The Wadq prototype at work on the rain of Jeddah, 24 November 2022: the driver adds the cover, the trigger fires, two photos are checked, the engine pays and writes the decision to a public ledger. Then the insurer, the regulator and the partner, and what the free index misses. Every picture is taken from the prototype itself.",
+  "description": "Short demonstration of the Wadq prototype for the Insurance Hackathon 2026: the driver's journey on a real storm, the other three views, and the limits stated openly.",
+  "passScore": 85,
+  "out": "wadq_demo.html",
+  "topic": "topic.js",
+  "css": "topic.css",
+  "data": "lesson_data.json",
+  "r": "wadq_demo.R",
+  "titleAr": "ودق: النموذج الأولي على سيل حقيقي",
+  "arabicDefault": "msa",
+  "slidesDefault": "auto",
+  "audience": "experts",
+  "brand": {
+    "name": "Eslam Seyam",
+    "honorific": "Dr.",
+    "affiliation": [
+      "Associate Professor of Insurance and Risk Management",
+      "Researcher in Actuarial Science & Insurance Analytics",
+      "Imam Mohammad Ibn Saud Islamic University (KSA) | Zagazig University (Egypt)"
+    ],
+    "linkedin": "linkedin.com/in/dr-eslam-seyam",
+    "scopus": "https://www.scopus.com/authid/detail.uri?authorId=60732128200",
+    "youtube": "https://www.youtube.com/@Eslam-Seyam",
+    "closing": "Follow for more insights.",
+    "closeSecs": 4
+  },
+  "accent": "plum",
+  "subsNames": {
+    "Wadq": "ودق"
+  },
+  "sfx": true
+}

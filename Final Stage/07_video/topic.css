@@ -1,0 +1,15 @@
+/* the stage of the prototype demonstration: pictures of the working app in two or three panes */
+.shotv .pane{opacity:0;transition:opacity .4s}
+.shotv .pane.on{opacity:1}
+.shotv .shot{opacity:0;transition:opacity .45s}
+.shotv .shot.on{opacity:1}
+.shotv .cam{transform-origin:0 0;transition:transform .9s cubic-bezier(.4,0,.2,1)}
+.shotv .pframe{fill:none;stroke:var(--line);stroke-width:1.2}
+.shotv .gP .pframe{stroke:var(--ink);stroke-width:2.5}
+
+/* the part the narration points at */
+.shotv .ring{fill:none;stroke:var(--amber);stroke-width:3.5;opacity:0;transition:opacity .35s;vector-effect:non-scaling-stroke}
+.shotv .ring.on{opacity:1}
+.shotv .ring.good{stroke:var(--good)}
+.shotv .ring.bad{stroke:var(--bad)}
+.shotv .ring.trig{stroke:var(--bad)}

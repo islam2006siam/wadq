@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>ودق · نموذج العمل</title>
+<style>
+{{fonts}}
+@page { size: 297mm 210mm; margin: 0; }
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body { font-family: 'IBM Plex Sans Arabic', Tahoma, sans-serif; color: #0b1f3a; font-size: 8.6pt; line-height: 1.5; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.page { width: 297mm; height: 210mm; padding: 8mm 9mm 7mm; display: flex; flex-direction: column; gap: 3mm; background: #f6f8fc; }
+.head { display: flex; align-items: center; gap: 4mm; }
+.head svg { width: 12mm; height: 12mm; flex: none; }
+.head h1 { margin: 0; font-size: 20pt; line-height: 1.1; }
+.head .tag { color: #1c5db0; font-weight: 600; font-size: 10.5pt; }
+.head .meta { margin-inline-start: auto; text-align: left; color: #5b6b7f; font-size: 8.4pt; line-height: 1.5; }
+.canvas { flex: 1; display: grid; grid-template-columns: repeat(10, 1fr); grid-template-rows: 1fr 1fr auto; gap: 2.2mm; min-height: 0; }
+.b { background: #fff; border: 0.3mm solid #dde5ef; border-radius: 2.4mm; padding: 2.6mm 3mm; overflow: hidden; }
+.b h2 { margin: 0 0 1.2mm; font-size: 10.2pt; font-weight: 700; color: #1c5db0; display: flex; align-items: baseline; gap: 1.6mm; }
+.b h2 small { font-size: 7.6pt; font-weight: 500; color: #5b6b7f; }
+.b ul { margin: 0; padding: 0; list-style: none; }
+.b li { padding-inline-start: 3mm; position: relative; margin-bottom: 1mm; }
+.b li::before { content: ''; position: absolute; inset-inline-start: 0; top: 0.62em; width: 1.2mm; height: 1.2mm; border-radius: 50%; background: #9fb3cc; }
+.b p { margin: 0 0 1.2mm; }
+.b b { font-weight: 600; }
+.who { display: inline-block; font-size: 7.8pt; font-weight: 600; color: #11835a; background: #e7f7f1; border-radius: 1.2mm; padding: 0 1.6mm; margin-bottom: 0.6mm; }
+.partners { grid-column: 1 / span 2; grid-row: 1 / span 2; }
+.activities { grid-column: 3 / span 2; grid-row: 1; }
+.resources { grid-column: 3 / span 2; grid-row: 2; }
+.value { grid-column: 5 / span 2; grid-row: 1 / span 2; background: #eef5fd; border-color: #b9d4f5; }
+.relations { grid-column: 7 / span 2; grid-row: 1; }
+.channels { grid-column: 7 / span 2; grid-row: 2; }
+.segments { grid-column: 9 / span 2; grid-row: 1 / span 2; }
+.costs { grid-column: 1 / span 5; grid-row: 3; }
+.revenue { grid-column: 6 / span 5; grid-row: 3; background: #e7f7f1; border-color: #9ad9c0; }
+.revenue h2 { color: #11835a; }
+.note { font-size: 7.8pt; color: #5b6b7f; }
+.band { display: grid; grid-template-columns: 1fr 1fr; gap: 2.2mm; }
+.band .d { background: #0b1f3a; color: #f3f6fa; border-radius: 2.4mm; padding: 2.4mm 3.2mm; }
+.band h2 { margin: 0 0 0.8mm; font-size: 9.6pt; font-weight: 700; color: #8ec0ff; }
+.band p { margin: 0; font-size: 8.4pt; line-height: 1.55; }
+.todo { background: #fff2a8; color: #0b1f3a; border-radius: 0.8mm; padding: 0 1mm; }
+.foot { display: flex; justify-content: space-between; color: #5b6b7f; font-size: 7.4pt; }
+.num { direction: ltr; unicode-bidi: isolate; }
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="head">
+    {{logo}}
+    <div><h1>ودق · نموذج العمل</h1><div class="tag">حماية من أضرار المطر تُضاف إلى وثيقة التأمين ضد الغير</div></div>
+    <div class="meta">برمجان التأمين 2026 · المسار الثالث: التأمين المدمج والتأمين حسب الطلب<br>الفريق: <span class="todo">[اسم الفريق كما في نموذج التسجيل]</span> · {{date}}</div>
+  </div>
+
+  <div class="canvas">
+    <div class="b partners"><h2>الشراكات الرئيسة</h2>
+      <ul>
+        <li><b>شركة تأمين مرخّصة</b> تكتتب الخطر</li>
+        <li><b>معيد تأمين</b> يحمل السنة السيئة (وقف الخسارة)</li>
+        <li><b>منصة تأمين رقمية</b> تعرض الإضافة عند الدفع</li>
+        <li><b>المركز الوطني للأرصاد:</b> بيانات الرادار والمحطات</li>
+        <li><b>هيئة التأمين:</b> البيئة التنظيمية التجريبية</li>
+      </ul>
+      <p class="note">لم يُوقَّع مع أي شريك بعد. هذه هي الشراكات التي نطلبها.</p>
+    </div>
+
+    <div class="b activities"><h2>الأنشطة الرئيسة</h2>
+      <ul>
+        <li>قياس المطر وحساب عتبة كل مدينة ثم كل حي</li>
+        <li>التسعير وإعادة المعايرة كل سنة</li>
+        <li>التحقق من الصورتين ومكافحة الاحتيال</li>
+        <li>إصدار أمر الصرف وقيده في السجل العلني</li>
+      </ul>
+    </div>
+
+    <div class="b resources"><h2>الموارد الرئيسة</h2>
+      <ul>
+        <li>محرك المحفّز، مختبَر على {{hours}} ساعة مطر</li>
+        <li>منهجية العتبات والتسعير على {{years}} سنة من البيانات لست مدن</li>
+        <li>واجهة برمجية يربطها الشريك بنفسه</li>
+        <li>الفريق: <span class="todo">[التخصصات]</span></li>
+      </ul>
+    </div>
+
+    <div class="b value"><h2>القيمة المقترحة</h2>
+      <span class="who">للسائق</span>
+      <p>مبلغ ثابت معروف سلفاً: {{tier1}} أو {{tier2}} أو {{tier3}} ريال بحسب خط الماء، خلال دقائق، وبحد أقصى ساعة من تأكيد الضرر. بنحو {{price}} ريالاً في السنة، دون زيارة معاين ولا معاملات ورقية.</p>
+      <span class="who">لشركة التأمين</span>
+      <p>منتج جاهز بعلامتها لشريحة غير مخدومة، وتسوية آلية، ومؤشر محايد وسجل علني يثق بهما العميل ومعيد التأمين.</p>
+      <span class="who">للجهة التنظيمية</span>
+      <p>خطر كان خارج السوق يصبح مؤمَّناً ومقيساً.</p>
+    </div>
+
+    <div class="b relations"><h2>العلاقة مع العملاء</h2>
+      <ul>
+        <li>تنبيه قبل العاصفة: «انقل مركبتك»</li>
+        <li>تنبيه عند تحقق المحفّز، ومهلة {{confirm_hours}} ساعة</li>
+        <li>سجل علني يفسّر قرار الصرف أو عدمه</li>
+        <li>مراجعة بشرية للحالات الملتبسة</li>
+      </ul>
+    </div>
+
+    <div class="b channels"><h2>القنوات</h2>
+      <ul>
+        <li>صفحة الدفع في منصات التأمين الرقمية وتطبيقات شركات التأمين، عند شراء وثيقة ضد الغير أو تجديدها</li>
+        <li>خانة واحدة، دون تكلفة إضافية للوصول إلى العميل</li>
+      </ul>
+    </div>
+
+    <div class="b segments"><h2>شرائح العملاء</h2>
+      <span class="who">من يدفع لنا</span>
+      <p>شركات التأمين التي تبيع وثائق المركبات ضد الغير.</p>
+      <span class="who">المستفيد النهائي</span>
+      <p>أصحاب نحو {{tpl_m}} مليون مركبة مؤمَّنة ضد الغير فقط (تقدير).</p>
+      <span class="who">البداية</span>
+      <p>أحياء مختارة في جدة ومكة المكرمة والرياض، ضمن البيئة التجريبية.</p>
+    </div>
+
+    <div class="b costs"><h2>هيكل التكاليف <small>افتراضات</small></h2>
+      <ul>
+        <li><b>ثابتة</b> (فريق، سحابة، بيانات، امتثال): {{fixed_sandbox}} مليون ريال في سنة البيئة التجريبية، و{{fixed_2029}} مليون في 2029</li>
+        <li><b>متغيرة:</b> نحو {{variable}} ريال للوثيقة (تحقق، ورسائل، ومعالجة مطالبات)</li>
+      </ul>
+    </div>
+
+    <div class="b revenue"><h2>مصادر الإيرادات <small>افتراضات</small></h2>
+      <ul>
+        <li><b>رسوم منصة {{fee_share}}% من القسط:</b> {{fee}} ريالاً للوثيقة</li>
+        <li>{{target_2029}} وثيقة في 2029: نحو {{revenue_2029}} مليون ريال</li>
+        <li>لاحقاً: اشتراك سنوي للمحرك وخدماته بعد التخرّج من البيئة التجريبية</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="band">
+    <div class="d"><h2>الجدوى (تقديرات)</h2>
+      <p>تغطي المنصة تكاليفها عند نحو {{be_policies}} وثيقة، أي نحو {{be_share}}% من مركبات ضد الغير، وهو مستهدف {{be_year}}. معدل الخسارة المتوقع لشركة التأمين {{loss_ratio}}%. خسارة «1 في 200» لمحفظة 250 ألف وثيقة: {{var200}} مليون ريال، تنخفض إلى {{var200_net}} بعد وقف الخسارة.</p></div>
+    <div class="d"><h2>خطة ما بعد البرمجان</h2>
+      <p>مارس 2027: التقديم للبيئة التنظيمية التجريبية. سبتمبر 2027 – أغسطس 2028: اختبار حي بسقف {{sandbox_policies}} وثيقة. 2029: إطلاق وطني. نطلب: مقعداً في البيئة التجريبية، وبيانات الرادار والمحطات، ومنصة وشركة تأمين للتجربة.</p></div>
+  </div>
+  <div class="foot"><span>الأرقام من ورقة حقائق المشروع؛ كل تقدير وافتراض مذكور بصفته.</span><span>«يهطل المطر… فيصلك التعويض»</span></div>
+</div>
+</body>
+</html>

@@ -1,0 +1,80 @@
+[
+ {
+  "id": "h1",
+  "sc": 0,
+  "en": "On twenty four November two thousand twenty two, rain flooded Jeddah; in this prototype, a driver with third-party cover receives five thousand riyals once two photos confirm the damage.",
+  "ar": "في أربعة وعشرين نوفمبر ألفين واتنين وعشرين أغرق المطر جدة؛ وفي هذا النموذج الأولي يستلم سائق مؤمَّن ضد الغير خمس تلاف ريال، فور تأكيد الضرر بصورتين."
+ },
+ {
+  "id": "a0",
+  "sc": 0,
+  "en": "Let's go back to the start, and follow this driver.",
+  "ar": "لنعد إلى البداية، ونتابع هذا السائق."
+ },
+ {
+  "id": "a1",
+  "sc": 0,
+  "en": "At checkout, one switch adds Rain Protection to the third-party policy, for seventy five riyals a year.",
+  "ar": "عند الدفع، خانة واحدة تضيف «حماية المطر» إلى وثيقة ضد الغير، مقابل خمسة وسبعين ريالاً في السنة."
+ },
+ {
+  "id": "a2",
+  "sc": 0,
+  "en": "The prototype replays Jeddah's real rain; the index, the total over twenty four hours, climbs toward the threshold of thirty one millimetres.",
+  "ar": "يعيد النموذج تشغيل مطر جدة الحقيقي؛ والمؤشر، أي مجموع أربعة وعشرين ساعة، يصعد نحو العتبة: واحد وتلاتين ملم."
+ },
+ {
+  "id": "a3",
+  "sc": 0,
+  "en": "At eleven o'clock the index reads thirty two millimetres: the trigger fires, and the alert reaches the phone.",
+  "ar": "عند الساعة حداشر يبلغ المؤشر اتنين وتلاتين ملم: يتحقق المحفّز، ويصل التنبيه إلى الجوال."
+ },
+ {
+  "id": "a4",
+  "sc": 0,
+  "en": "The driver has seventy two hours for two photos: the vehicle with its plate, and the water line.",
+  "ar": "أمام السائق اتنين وسبعين ساعة لصورتين: المركبة ولوحتها، وخط الماء."
+ },
+ {
+  "id": "a5",
+  "sc": 0,
+  "en": "The check measures each photo's sharpness and fingerprints it; for these test photos the water line is a prepared reading: the second tier.",
+  "ar": "يقيس الفحص وضوح الصورة ويحسب بصمتها؛ وخط الماء في صور الاختبار قراءة معدّة سلفاً: الشريحة الثانية."
+ },
+ {
+  "id": "a6",
+  "sc": 0,
+  "en": "Payment is approved at once: five thousand riyals, with a reference in the public ledger.",
+  "ar": "يُعتمد الصرف في الحال: خمس تلاف ريال، بمرجع في السجل العلني."
+ },
+ {
+  "id": "a7",
+  "sc": 0,
+  "en": "Every record carries the fingerprint of the one before; change one amount, and the check exposes it.",
+  "ar": "كل قيد يحمل بصمة ما قبله؛ فإذا عُدّل مبلغ واحد كشفه التحقق."
+ },
+ {
+  "id": "b1",
+  "sc": 1,
+  "en": "The insurer follows the same storm on an event desk: alerts, confirmations and payouts, for a portfolio of two hundred fifty thousand policies.",
+  "ar": "وتتابع شركة التأمين العاصفة نفسها من مكتب الحدث: تنبيهات وتأكيدات وتعويضات، لمحفظة من ميتين وخمسين ألف وثيقة."
+ },
+ {
+  "id": "b2",
+  "sc": 1,
+  "en": "The regulator sees every reading and decision, with proposed thresholds for Jeddah's districts; a partner adds the cover with one tick box.",
+  "ar": "وترى الجهة التنظيمية كل قراءة وقرار، وعتبات مقترحة لأحياء جدة؛ ويضيف الشريك الحماية بخانة واحدة."
+ },
+ {
+  "id": "b3",
+  "sc": 1,
+  "en": "What we do not hide: the free index caught seven of eighteen documented floods, and missed January two thousand eleven; that is why we ask for the radar of the National Center for Meteorology.",
+  "ar": "وما لا نخفيه: المؤشر المجاني التقط سبعة من تمنتاشر سيلاً موثقاً، وفاته سيل يناير ألفين وحداشر؛ ولذلك نطلب رادار المركز الوطني للأرصاد."
+ },
+ {
+  "id": "b5",
+  "sc": 1,
+  "en": "The rain, the thresholds and the ledger are real; plate matching and the bank transfer are simulated. Wadq: the rain falls, and the payout reaches you.",
+  "ar": "المطر والعتبات والسجل حقيقية؛ ومطابقة اللوحة والتحويل البنكي محاكاة. «ودق»: يهطل المطر… فيصلك التعويض."
+ }
+]

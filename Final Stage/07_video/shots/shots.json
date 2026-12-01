@@ -1,0 +1,258 @@
+{
+ "page": "02_prototype/dist/wadq.html",
+ "seen_in_page": {
+  "trigger_time": "2022-11-24 11:00",
+  "index_mm": 31.97,
+  "threshold_mm": 31.0197392369197,
+  "peak_2011": 6.37
+ },
+ "shots": {
+  "phone_add": {
+   "file": "shots/phone_add.jpg",
+   "w": 372,
+   "h": 748,
+   "boxes": {
+    "price": [
+     0.1129,
+     0.6489,
+     0.7742,
+     0.0428
+    ],
+    "switch": [
+     0.1129,
+     0.705,
+     0.7742,
+     0.0361
+    ]
+   }
+  },
+  "desk_start": {
+   "file": "shots/desk_start.jpg",
+   "w": 1058,
+   "h": 834,
+   "boxes": {
+    "tiles": [
+     0.0,
+     0.1055,
+     1.0,
+     0.1171
+    ],
+    "chart": [
+     0.018,
+     0.3006,
+     0.9641,
+     0.3941
+    ]
+   }
+  },
+  "phone_home": {
+   "file": "shots/phone_home.jpg",
+   "w": 372,
+   "h": 748,
+   "boxes": {
+    "meter": [
+     0.0726,
+     0.1286,
+     0.8548,
+     0.1765
+    ]
+   }
+  },
+  "desk_rise": {
+   "file": "shots/desk_rise.jpg",
+   "w": 1058,
+   "h": 853,
+   "boxes": {
+    "tiles": [
+     0.0,
+     0.1032,
+     1.0,
+     0.1145
+    ],
+    "chart": [
+     0.018,
+     0.2939,
+     0.9641,
+     0.3853
+    ]
+   }
+  },
+  "phone_alert": {
+   "file": "shots/phone_alert.jpg",
+   "w": 372,
+   "h": 748,
+   "boxes": {
+    "hero": [
+     0.0726,
+     0.1286,
+     0.8548,
+     0.1257
+    ]
+   }
+  },
+  "desk_trig": {
+   "file": "shots/desk_trig.jpg",
+   "w": 1058,
+   "h": 999,
+   "boxes": {
+    "state": [
+     0.2533,
+     0.0881,
+     0.2401,
+     0.0978
+    ],
+    "chart": [
+     0.018,
+     0.2509,
+     0.9641,
+     0.3289
+    ],
+    "tiles": [
+     0.0,
+     0.0881,
+     1.0,
+     0.0978
+    ]
+   }
+  },
+  "phone_photos": {
+   "file": "shots/phone_photos.jpg",
+   "w": 372,
+   "h": 748,
+   "boxes": {
+    "shots": [
+     0.0726,
+     0.1286,
+     0.8548,
+     0.1544
+    ]
+   }
+  },
+  "phone_check": {
+   "file": "shots/phone_check.jpg",
+   "w": 372,
+   "h": 748,
+   "boxes": {
+    "checks": [
+     0.1129,
+     0.3201,
+     0.7742,
+     0.2866
+    ],
+    "tier": [
+     0.1129,
+     0.7645,
+     0.7742,
+     0.0508
+    ]
+   }
+  },
+  "phone_paid": {
+   "file": "shots/phone_paid.jpg",
+   "w": 372,
+   "h": 748,
+   "boxes": {
+    "amount": [
+     0.0726,
+     0.1286,
+     0.8548,
+     0.1882
+    ]
+   }
+  },
+  "desk_paid": {
+   "file": "shots/desk_paid.jpg",
+   "w": 1058,
+   "h": 1036,
+   "boxes": {
+    "feed": [
+     0.5246,
+     0.6635,
+     0.4575,
+     0.0571
+    ],
+    "ledger": [
+     0.018,
+     0.7118,
+     0.4575,
+     0.2428
+    ],
+    "paid": [
+     0.0,
+     0.0849,
+     0.2401,
+     0.0943
+    ]
+   }
+  },
+  "desk_tamper": {
+   "file": "shots/desk_tamper.jpg",
+   "w": 1058,
+   "h": 1036,
+   "boxes": {
+    "verdict": [
+     0.018,
+     0.9624,
+     0.4575,
+     0.0212
+    ],
+    "ledger": [
+     0.018,
+     0.7118,
+     0.4575,
+     0.2428
+    ]
+   }
+  },
+  "wide_insurer": {
+   "file": "shots/wide_insurer.jpg",
+   "w": 1600,
+   "h": 986,
+   "boxes": {}
+  },
+  "wide_districts": {
+   "file": "shots/wide_districts.jpg",
+   "w": 1600,
+   "h": 986,
+   "boxes": {}
+  },
+  "wide_partner": {
+   "file": "shots/wide_partner.jpg",
+   "w": 1600,
+   "h": 986,
+   "boxes": {}
+  },
+  "phone_miss": {
+   "file": "shots/phone_miss.jpg",
+   "w": 372,
+   "h": 748,
+   "boxes": {
+    "note": [
+     0.0726,
+     0.3211,
+     0.8548,
+     0.0978
+    ]
+   }
+  },
+  "desk_miss": {
+   "file": "shots/desk_miss.jpg",
+   "w": 1058,
+   "h": 853,
+   "boxes": {
+    "chart": [
+     0.018,
+     0.2939,
+     0.9641,
+     0.3853
+    ],
+    "tiles": [
+     0.0,
+     0.1032,
+     1.0,
+     0.1145
+    ]
+   }
+  }
+ }
+}

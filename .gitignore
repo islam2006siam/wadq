@@ -1,17 +1,39 @@
-# Only the code, data and results of the project are tracked.
-# Everything else in this folder (documents, videos, forms, notes) stays on this computer.
+# This repository is private. It tracks the code, data and results of the project, and the material
+# of the final stage. Everything else in this folder (stage-one documents, forms, the long video,
+# messages with other people's contact details) stays on this computer.
 /*
 !/.gitignore
 !/.gitattributes
 !/README.md
 !/analysis/
+
+# the three modules the document builders need
 !/docx_build/
 /docx_build/*
 !/docx_build/wadq_numbers.py
+!/docx_build/rtl_lib.py
+!/docx_build/word_export.py
+
 !/Final Stage/
 /Final Stage/*
+!/Final Stage/README.md
 !/Final Stage/00_facts/
 !/Final Stage/02_prototype/
+!/Final Stage/03_pitch/
+!/Final Stage/04_documents/
+!/Final Stage/05_event/
+!/Final Stage/06_review/
+!/Final Stage/07_video/
+
+# kept out on purpose
+/Final Stage/03_pitch/images_not_cleared/
+/Final Stage/04_documents/*_preview.png
+/Final Stage/07_video/takes/
+/Final Stage/07_video/material/
+/Final Stage/07_video/for_elevenlabs_website/
+/Final Stage/07_video/wadq_demo.html
+/Final Stage/07_video/record.cmd
+/Final Stage/07_video/videos/.*
 
 # never tracked, wherever they are
 node_modules/
