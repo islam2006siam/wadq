@@ -158,6 +158,25 @@ add(G, "sandbox_steps", "Sandbox timetable in the Authority's framework", "revie
 add(G, "design_basis_old", "The same portfolio on the design probability of 20% (figures in the application form)", f"loss ratio {round(100 * float(yg['lr']))}%; worst year in 200 SAR {mil(yg['var200'])} million", "simulated", "analysis/outputs/portfolio_results.csv")
 add(G, "data_fields", "Personal data kept", "four fields: national ID number, plate number, district, bank account; location once, at confirmation, with consent; stored inside the Kingdom", "design", "submitted file, section 11")
 
+# ------------------------------------------------------------------ I. drivers' own words
+# Public posts collected by the owner (folder "Drivers Voice"); each one below was opened at its address on
+# 1 Dec 2026 and matched word for word. They are examples of a question drivers ask, not a sample and not a survey.
+# The words between « » are the writers' own, with their spelling; " … " marks words left out.
+G = "I. Drivers' own words (public posts, each checked at its source on 1 Dec 2026)"
+VOICES = [
+    {"id": "voice_tpl", "quote": "سيارتي غرقت في المطر … عليها تأمين ضد الغير … اطالب مين بالضرر", "where": "", "account": "اسأل محامي", "date_ar": "9 ديسمبر 2025",
+     "views_k": 84.2, "url": "https://x.com/Askmuhami/status/1998407689894772974", "en": "flooded car with third-party cover only; asks whom to claim from"},
+    {"id": "voice_committee", "quote": "قدمت على اللجنة وإلى الآن ماحد تواصل معي", "where": "جدة", "account": "اسأل جدة", "date_ar": "12 ديسمبر 2022",
+     "views_k": None, "url": "https://x.com/ask__jeddah1/status/1602270433830641666", "en": "applied to the compensation committee two weeks after the flood; no one has been in touch"},
+    {"id": "voice_instalments", "quote": "اصبحت تالف … مع العلم اني محتاج وعلي اقساط", "where": "مكة المكرمة", "account": "المستشار القانوني", "date_ar": "9 يناير 2025",
+     "views_k": None, "url": "https://x.com/TNKHLAW/status/1877305978405654691", "en": "car written off in the Makkah floods while instalments continue"},
+]
+for v in VOICES:
+    assert len(v["quote"].split()) <= 14, v["id"]                       # short quotations only
+    add(G, v["id"], "A driver's question posted by the account «" + v["account"] + "» on X, " + v["date_ar"] + (f" ({v['views_k']} thousand views)" if v["views_k"] else ""),
+        "«" + v["quote"] + "» — " + v["en"], "published", v["url"])
+add(G, "voice_limits", "What these posts are", "examples found by a desk search of public posts; not a sample, not a survey; no willingness-to-pay evidence yet", "design", "owner's search, folder Drivers Voice")
+
 # ------------------------------------------------------------------ the same figures as plain numbers, for the app and the deck
 NUM = {
     "price": PRICE, "per_month": round(N.PER_MONTH), "tiers": [1500, 5000, 10000], "multiple": [20, 133],
@@ -180,6 +199,8 @@ NUM = {
     "revenue_m": {"y2029": mil(POL["y2029"] * platj["fee_per_policy"], 2), "y2030": mil(POL["y2030"] * platj["fee_per_policy"]), "maturity": mil(POL["maturity"] * platj["fee_per_policy"])},
     "break_even": {"policies": int(round(be["y2029"], -3)), "share_of_tpl": round(100 * be["y2029"] / N.TPL_VEHICLES), "year": 2029, "max_deficit_m": abs(mil(res["sandbox"]))},
     "sandbox_policies": 10000, "parity_checks": parity["checks"],
+    "voices": {v["id"]: {k: v[k] for k in ("quote", "where", "account", "date_ar", "views_k", "url")} for v in VOICES},
+    "voice_views_thousand_floor": int(VOICES[0]["views_k"]),            # "more than 84 thousand", for speech
     "variable_cost_per_policy": r1(var_cost), "contribution_per_policy": r2(contrib),
     "fixed_cost_m": {k: mil(v) for k, v in FIXED.items()},
     "paid_total_m": round(soc["payouts_total"] / 1e6), "vehicles_paid": int(round(soc["vehicles_paid_total"], -2)), "vehicles_paid_per_year": int(round(soc["vehicles_paid_per_year"], -2)),

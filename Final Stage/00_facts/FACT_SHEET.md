@@ -100,6 +100,15 @@ It is written by `build_facts.py` from the analysis outputs; do not edit it by h
 | The same portfolio on the design probability of 20% (figures in the application form) | loss ratio 32%; worst year in 200 SAR 55.2 million | simulation | analysis/outputs/portfolio_results.csv |
 | Personal data kept | four fields: national ID number, plate number, district, bank account; location once, at confirmation, with consent; stored inside the Kingdom | product rule | submitted file, section 11 |
 
+## I. Drivers' own words (public posts, each checked at its source on 1 Dec 2026)
+
+| Fact | Value | Kind | Source |
+|---|---|---|---|
+| A driver's question posted by the account «اسأل محامي» on X, 9 ديسمبر 2025 (84.2 thousand views) | «سيارتي غرقت في المطر … عليها تأمين ضد الغير … اطالب مين بالضرر» — flooded car with third-party cover only; asks whom to claim from | published | https://x.com/Askmuhami/status/1998407689894772974 |
+| A driver's question posted by the account «اسأل جدة» on X, 12 ديسمبر 2022 | «قدمت على اللجنة وإلى الآن ماحد تواصل معي» — applied to the compensation committee two weeks after the flood; no one has been in touch | published | https://x.com/ask__jeddah1/status/1602270433830641666 |
+| A driver's question posted by the account «المستشار القانوني» on X, 9 يناير 2025 | «اصبحت تالف … مع العلم اني محتاج وعلي اقساط» — car written off in the Makkah floods while instalments continue | published | https://x.com/TNKHLAW/status/1877305978405654691 |
+| What these posts are | examples found by a desk search of public posts; not a sample, not a survey; no willingness-to-pay evidence yet | product rule | owner's search, folder Drivers Voice |
+
 ## One way to say each sensitive point
 
 Use these Arabic sentences as they are, in every file and in the answers to questions.
