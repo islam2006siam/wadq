@@ -26,10 +26,12 @@ Only you can supply these. Send them to Claude and it fills every file at once a
  A. Confirm the team name. The cover, the canvas and the summary now say «ودق», taken from your heading
     "Team Roles - Wadq". In the upload form write it exactly as in the registration form; if that wording
     is different, say so and the files follow it.
- B. The team. Slide 9 gives each member's name in Arabic, position and role. Check the spelling of your own
-    name («إسلام عبدالحكيم صيام»): you sent it in Latin letters only. Dr Faris's doctorate field was not
-    given, so the slide shows the title and his position only. Still open: a name beside each of the four
-    months of the plan at the end of the answers file.
+ B. The team. Slide 9 gives each member's name in Arabic, position and roles, and nothing else, as you chose:
+    no line about doctorates or research for either member. Your position reads «أستاذ مشارك». Check the
+    spelling of your own name («إسلام عبدالحكيم صيام»): you sent it in Latin letters only. Under the two
+    names the slide says a software developer joins before the sandbox application in March 2027; be ready
+    to say who, if a judge asks. Still open: a name beside each of the four months of the plan at the end of
+    the answers file.
  C. What was done during the three days (3 to 5 December).
     It goes in the green box of the summary, in the last part of the script, and in answers 24 and 26.
     02_prototype/BUILT_AT_EVENT.md holds the split of all tasks: before the event, and the three days.
