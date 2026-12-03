@@ -26,9 +26,10 @@ Only you can supply these. Send them to Claude and it fills every file at once a
  A. Confirm the team name. The cover, the canvas and the summary now say «ودق», taken from your heading
     "Team Roles - Wadq". In the upload form write it exactly as in the registration form; if that wording
     is different, say so and the files follow it.
- B. The team. The two names are in Latin letters, as you sent them and as in your project file; send the
-    Arabic spelling if you want Arabic. Still open: each member's commitment after the event (answer 27),
-    and a name beside each of the four months of the plan at the end of the answers file.
+ B. The team. Slide 9 gives each member's name in Arabic, position and role. Check the spelling of your own
+    name («إسلام عبدالحكيم صيام»): you sent it in Latin letters only. Dr Faris's doctorate field was not
+    given, so the slide shows the title and his position only. Still open: a name beside each of the four
+    months of the plan at the end of the answers file.
  C. What was done during the three days (3 to 5 December).
     It goes in the green box of the summary, in the last part of the script, and in answers 24 and 26.
     02_prototype/BUILT_AT_EVENT.md holds the split of all tasks: before the event, and the three days.
@@ -69,8 +70,9 @@ NOTES
   days, so that box must hold only what is really done there: what the organisers and mentors ask for, and
   from BUILD_PLAN.md in 02_prototype: run the vision model for real, test on a real phone, five outside
   testers, a larger photo set, one new feature agreed with a mentor.
-* The team is 20% of the score. It is now two people covering the guide's five roles; the guide suggests three
-  to five. A line of background for each member on slide 9 (employer, field, years) would help this criterion.
+* The team is 20% of the score. It is two academics of one department (Insurance and Risk Management, Imam
+  University), one of them its head, covering the guide's five roles; the guide suggests three to five people.
+  Dr Faris should answer the insurance and business questions on stage himself.
 * Questions a judge may press, each with an honest answer in the answers file:
   - there is evidence that drivers need this, but none yet that they will pay SAR 75;
   - no partner or insurer has agreed yet (a letter of interest from a mentor would help);
