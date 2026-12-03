@@ -10,8 +10,7 @@ WHAT IS FINISHED
    (129 seconds, Arabic narration, 6.2 MB) stays in Final Stage/07_video/videos and in the offline kit.
 3. The pitch deck. 9 slides, PDF with its fonts inside, reads right to left. Complete: the two team members
    and their roles are on slide 9.
-4. The business model canvas: one page, complete. The one-page summary: one page, complete except for two
-   lines of the three-day box (see C).
+4. The business model canvas: one page, complete. The one-page summary: one page, complete.
 5. For your preparation: the 5-minute script, 31 answers to likely questions, a rehearsal timer, a question
    drill, and the sheets for the three days. For Dr Faris: the folder FOR_FARIS (also Wadq_For_Faris.zip)
    holds his role, the expected questions in his field with their answers, and the files he needs.
@@ -35,17 +34,15 @@ Only you can supply these. Once they are supplied, every file is filled at once 
     to say who, if a judge asks. Still open: a name beside each of the four months of the plan at the end of
     the answers file.
  C. What was done during the three days (3 to 5 December).
-    The green box of the summary now holds three lines. The first, added on 4 December at your word, is the
+    Settled on 4 December; nothing is waiting here. The green box of the summary holds one line, the
     prototype: completed at the event (one play button that carries the driver's journey in every view, the
     map of Jeddah's districts, the regulator's ledger that follows the storm). That work was done on
     3 December and is recorded. The "before" box says a first version of the prototype existed before the
     event, because the repository's dates show it and a judge with the link can read them. Slide 9's last
     line, the last part of the script and answer 24 say the same.
-    The other two lines are the review of the assumptions with the mentors (with the canvas updated on
-    their advice) and the timed rehearsal with a mentor. They are written as done, so both must really be
-    done before upload. When one is done, record it (what the mentor said and what changed; the time on the
-    clock) and mark it done in 02_prototype/BUILT_AT_EVENT.md. If one is dropped, its line comes out of the
-    summary, the script and the answers. The summary keeps DRAFT in its name until both are marked done.
+    The two lines about the mentors (the review of the assumptions and the timed rehearsal) were taken out
+    of the summary, the script and the answers at your word. If either happens before upload and you want
+    it stated, say so: it is recorded in 02_prototype/BUILT_AT_EVENT.md and written back in.
  D. Access for the judges to the code. The link in file 3 is a private repository: nobody can open it
     until you invite them. Ask the organisers on Thursday which GitHub account to invite.
 

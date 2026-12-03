@@ -4,14 +4,13 @@ The organisers accept work built before the event (the team lead's report, 3 Dec
 work to be shown in two parts: what was done before, and what is done in the three days. This file is that
 split. The one-page summary, the script and the answers quote from it.
 
-The summary, the script and the answers carry three three-day tasks. The first is the prototype work of
-3 December, which is done (the team lead's word, 4 December: the prototype's work at the event is to be
-stated). The other two are in the wording they are meant to have at submission: the mentors' review and
-the timed rehearsal (the team lead's choice, 3 December). They are written as done, so each must be
-finished before the files are uploaded. When one is finished, change its state to `done` with the date
-and write how it was checked. If one is dropped, remove its line from the summary, the script and the
-answers. `check_submission.py` keeps the summary marked DRAFT while a task that the summary states is
-still `to do` here.
+The summary, the script and the answers carry one three-day task: the prototype work of 3 December,
+which is done (the team lead's word, 4 December: the prototype's work at the event is to be stated).
+The mentors' review and the timed rehearsal were stated there ahead of time; on 4 December the team
+lead had both lines taken out of the summary, the script and the answers. They stay in the list below
+as `to do` and are stated nowhere. A task may be written into the summary only when its state here is
+`done`, with the date and how it was checked: `check_submission.py` keeps the summary marked DRAFT
+while a task that the summary states is still `to do` here.
 
 A task built before 3 December stays in the first list; the commit history carries its date. So the
 summary, slide 9, the script and the answers say that a first version of the prototype existed before
@@ -44,8 +43,8 @@ backup for the stage, and the summary no longer names it.
 | The team lead's review of the deck and the documents: the novelty written as one claim (slide 3), the six cities named (slide 5), the second driver's post replaced by one about a car that broke down (slide 6), the arithmetic of the SAR 191 million shown and the strategy note rewritten (slide 8), the last timeline box (slide 9), the footer line taken off the canvas | no | done 4 Dec | number audit: every number is in the fact sheet; each changed page of the PDFs read by eye |
 | The driver's journey on a real phone, with two photos from its camera | no | to do | phone model, browser, and anything that failed |
 | Testers from outside the team go through the journey without help; their remarks taken into the prototype | no | to do | how many testers, where each one stopped, what was changed |
-| Insurance and business assumptions put to the mentors (the 15% platform fee, the Sharia review); the canvas updated with their advice | yes | to do | the mentor's answer, and the lines of the canvas that changed |
-| The whole pitch rehearsed with a mentor against the clock | yes | to do | the time on the clock; the target is 4:45 |
+| Insurance and business assumptions put to the mentors (the 15% platform fee, the Sharia review); the canvas updated with their advice | no | to do | the mentor's answer, and the lines of the canvas that changed |
+| The whole pitch rehearsed with a mentor against the clock | no | to do | the time on the clock; the target is 4:45 |
 | What else the organisers or mentors ask for | no | to do | written here when it is asked |
 | Scope frozen at the second checkpoint, Friday 17:25 | no | to do | nothing new after it |
 | Final check, then upload of the five deliverables before 12:00 on Saturday (deadline 12:20) | no | to do | `check_submission.py` says 5 of 5 |
