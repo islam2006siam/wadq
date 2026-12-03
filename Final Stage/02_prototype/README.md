@@ -56,6 +56,31 @@ npm run flow        # 41 checks of the flow, offline
 python -I tools/shots.py <folder>   # offline check and screenshots
 ```
 
+## V2: the districts as squares
+
+`dist/wadq_V2.html` is a second version of the prototype, built on 4 December 2026 beside the first, whose files it
+does not change. From that day it is the file submitted (file 1 in `SUBMIT`), and the first version is kept there beside
+it. It differs in one place, the regulator's district card: Jeddah is drawn as the squares of the
+rainfall grid of the analysis (CHIRPS cells of 0.05 degree, the grid of the figure of cell thresholds), each square
+with its own threshold. A square turns red while the city's reading is at or above its threshold, the list beside the
+map gives each district the threshold of its square, and a line above the map says when the city's reading reached
+the city threshold and what its peak was. Nothing is computed for it: the squares are copied from
+`analysis/outputs/district_threshold_grid.csv` and `district_thresholds.csv`.
+
+| Path | What it is |
+|---|---|
+| `tools/build_data_V2.mjs` | Writes `app/js/data_V2.js`: the squares and the square of each district. Stops if a district's threshold differs from its square's. |
+| `app/js/districts_V2.js`, `app/css/districts_V2.css` | The district card of V2. It answers to the same call as `app/js/districts.js`, so every other file of the app is shared. |
+| `app/index_V2.html`, `tools/build_app_V2.mjs` | The V2 page and its packing into `dist/wadq_V2.html`. |
+| `tools/flow_check_V2.py` | The checks of `flow_check.py` on V2, with the check of the district rings replaced by the checks of the squares: 53 in all. |
+| `tools/shots_V2.py` | Three pictures of the district card on 24 November 2022: before the storm, at 11:00, and at the peak at 20:00. |
+
+```
+node tools/build_data_V2.mjs && node tools/build_app_V2.mjs     # rebuild dist/wadq_V2.html
+python -X utf8 -I tools/flow_check_V2.py                        # 53 checks, offline
+python -X utf8 -I tools/shots_V2.py <folder>                    # the three pictures
+```
+
 ## Does the browser engine equal the R engine?
 
 Yes, on everything compared. `npm run check` reads what the R analysis wrote and compares:

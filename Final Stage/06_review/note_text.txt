@@ -5,7 +5,12 @@ WHAT IS FINISHED
    Jeddah, 24 November 2022 (add the cover, alert at 11:00, two photos, check, SAR 5,000 paid, public ledger),
    and the views of the insurer, the regulator and the partner. Press play in any tab and the journey runs by
    itself; it stops once, on the alert, and a second press sends the photos.
-   Tested: 11 engine tests, 73 comparisons with the R engine, 41 checks of the journey with the network off.
+   File 1 is V2 (your decision, 4 December). In the regulator's tab it draws Jeddah as the squares of the
+   rainfall grid: a square turns red while the city's reading is at or above its threshold, and a line gives
+   the hour of the trigger (11:00) and the peak (62.2 mm at 20:00).
+   Tested: 11 engine tests, 73 comparisons with the R engine, 53 checks with the network off.
+   Version 1 is in this folder too, as 1_Prototype_version_1.html (41 checks, unchanged). It is not a sixth
+   file to upload: upload file 1. The two differ only in the district card of the regulator's tab.
 2. No video is submitted (your decision, 4 December), so none is in this folder. The demo video made earlier
    (129 seconds, Arabic narration, 6.2 MB) stays in Final Stage/07_video/videos and in the offline kit.
 3. The pitch deck. 9 slides, PDF with its fonts inside, reads right to left. Complete: the two team members
@@ -16,7 +21,7 @@ WHAT IS FINISHED
    holds his role, the expected questions in his field with their answers, and the files he needs.
 6. The fact sheet. Every number in every file comes from it, and an automatic audit confirms that.
 7. Everything offline: the folder OFFLINE_KIT (and Wadq_Offline_Kit.zip) holds all of the above, tested with
-   the network switched off.
+   the network switched off. Its prototype for the stage is V2 (prototype/wadq_V2.html); version 1 is beside it.
 8. All code is on GitHub in a private repository.
 
 
@@ -37,10 +42,11 @@ Only you can supply these. Once they are supplied, every file is filled at once 
     Settled on 4 December; nothing is waiting here. At your word, every line about the prototype now stands
     in the green box of the summary: its parts (driver's journey, photo check, event desk, partner page, the
     engine that matches R) and the work of 3 December (one play button in every view, the map of Jeddah's
-    districts, the regulator's ledger that follows the storm). Its first line gives the dates: begun on
-    1 December, completed in the days of the event. That date is there because the repository's history
-    shows it and a judge with the link can read it. Slide 9's last line, the last part of the script and
-    answer 24 say that a first version existed before the event and was completed during it.
+    districts, the regulator's ledger that follows the storm). The wording of both boxes is now your own
+    (4 December): the first line reads «النموذج الأولي كله», with no date. Know this before you stand up:
+    the repository's history shows the prototype begun on 1 December, and slide 9's last line, the last
+    part of the script and answer 24 say that a first version existed before the event and was completed
+    during it. If a judge asks, answer as the script does.
     The box's last line says you took the mentors' guidance at the event and revised the deck, the canvas
     and the summary accordingly (your report, 4 December); the script and answer 24 say it too. Be ready to
     name two of those changes if a judge asks: for example, the six cities named on slide 5 and the

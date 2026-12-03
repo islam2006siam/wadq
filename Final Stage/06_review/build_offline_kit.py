@@ -18,7 +18,8 @@ ZIP = STAGE / "Wadq_Offline_Kit.zip"
 
 # (group, where it comes from, name in the kit, what the start page says about it)
 ITEMS = [
-    ("للعرض أمام اللجنة", "02_prototype/dist/wadq.html", "prototype/wadq.html", "النموذج الأولي", "ملف واحد يعمل دون إنترنت: رحلة السائق، شركة التأمين، الهيئة، الشريك"),
+    ("للعرض أمام اللجنة", "02_prototype/dist/wadq_V2.html", "prototype/wadq_V2.html", "النموذج الأولي", "الملف المرفوع، يعمل دون إنترنت: رحلة السائق، شركة التأمين، الهيئة، الشريك"),
+    ("للعرض أمام اللجنة", "02_prototype/dist/wadq.html", "prototype/wadq.html", "النموذج الأولي، النسخة الأولى", "محفوظة للرجوع إليها؛ تختلف في بطاقة أحياء جدة فقط"),
     ("للعرض أمام اللجنة", "07_video/videos/Wadq_Prototype_Demo.mp4", "video/Wadq_Prototype_Demo.mp4", "فيديو النموذج الأولي", "دقيقتان تقريباً، بالعربية"),
     ("للعرض أمام اللجنة", "03_pitch/Wadq_Pitch_Deck_AR.pdf", "pitch/Wadq_Pitch_Deck_AR.pdf", "العرض التقديمي", "تسع شرائح، ملف PDF بخطوطه"),
     ("الوثائق المطلوبة", "04_documents/Wadq_Business_Model_Canvas_AR.pdf", "documents/Wadq_Business_Model_Canvas_AR.pdf", "نموذج العمل", "صفحة واحدة"),
@@ -102,7 +103,7 @@ def check():
                 for href in page.eval_on_selector_all("a.item", "els => els.map(e => e.getAttribute('href'))"):
                     if not (KIT / href).exists():
                         problems.append(f"index.html links to a missing file: {href}")
-            if f.name == "wadq.html":
+            if f.name in ("wadq.html", "wadq_V2.html"):
                 page.wait_for_function("window.WadqApp && document.fonts.status === 'loaded'")
                 page.click("#view-stage .screen .toggle"); page.click("#view-stage .screen .cta")
                 if page.evaluate("document.querySelector('#view-stage .screen').dataset.screen") != "home":

@@ -244,7 +244,7 @@ FILES = [   # (source inside Final Stage, name in the pack, one line in Arabic)
     ("04_documents/Wadq_One_Page_Summary_AR.pdf", "4_One_Page_Summary.pdf", "ملخص المشروع في صفحة."),
     ("03_pitch/Wadq_Questions_AR.docx", "5_All_Team_Questions_AR.docx", "كل أجوبة الفريق، ومنها الأسئلة التقنية التي يجيب عنها د. إسلام."),
     ("07_video/videos/Wadq_Prototype_Demo.mp4", "6_Prototype_Demo_Video.mp4", "فيديو النموذج الأولي، نحو دقيقتين."),
-    ("02_prototype/dist/wadq.html", "7_Prototype.html", "النموذج الأولي نفسه. يُفتح بالمتصفح على الحاسوب، ويعمل دون إنترنت."),
+    ("02_prototype/dist/wadq_V2.html", "7_Prototype.html", "النموذج الأولي نفسه. يُفتح بالمتصفح على الحاسوب، ويعمل دون إنترنت."),
 ]
 READ_FIRST = """«ودق» · ملف الدكتور فارس الزغيبي
 برمجان التأمين 2026 · المرحلة النهائية، 3 إلى 5 ديسمبر 2026

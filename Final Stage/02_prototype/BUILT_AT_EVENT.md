@@ -16,8 +16,10 @@ while a task that the summary states is still `to do` here.
 A task built before 3 December stays in the first list; the commit history carries its date. So
 slide 9, the script and the answers say that a first version of the prototype existed before the event
 and that it was completed during it. In the summary, at the team lead's word (4 December), every line
-about the prototype stands in the three-day box, and its first line gives the dates: begun on
-1 December, completed in the days of the event.
+about the prototype stands in the three-day box. The wording of both boxes is the team lead's own, given
+on 4 December: the first line of the three-day box reads «النموذج الأولي كله» and carries no date (it
+read "begun on 1 December, completed here" before), the line on the journey no longer counts the
+comparisons with the R engine, and the "before" box no longer names the fact sheet.
 
 No video is submitted (the team lead's decision, 4 December). The demo video stays in `07_video` as a
 backup for the stage, and the summary no longer names it.
@@ -44,6 +46,7 @@ backup for the stage, and the summary no longer names it.
 | Every deliverable checked against the guide: its instructions and its seven judging criteria; the analysis README corrected to the SAR 75 price | no | done 3 Dec | flow check 38 of 38 on that day; number audit: every number is in the fact sheet |
 | Prototype: the play button carries the driver's journey in every view (it adds the cover, stops on the alert, sends two test photos); the regulator's ledger and city table follow the replay; Jeddah's districts redrawn as a map to scale with a meter for each district; the partner view explains the three roles and follows the policy it sold; the online water-line reading taken out | yes | done 3 Dec | flow check 41 of 41 with the network off; screenshots of every view read by eye |
 | Edits made on the mentors' guidance at the event, as the team lead reported it on 4 December: the novelty written as one claim (slide 3), the six cities named (slide 5), the second driver's post replaced by one about a car that broke down (slide 6), the arithmetic of the SAR 191 million shown and the strategy note rewritten (slide 8), the last timeline box (slide 9), the footer line taken off the canvas, the summary's two boxes | yes | done 4 Dec | number audit: every number is in the fact sheet; each changed page of the PDFs read by eye |
+| Prototype V2, a second file beside the first (`dist/wadq_V2.html`): the regulator's districts drawn as the squares of the analysis's rainfall grid, each with its threshold; a square turns red while the city's reading is at or above it; a line gives the hour of the trigger and the peak. From 4 December it is file 1 of the submission (the team lead's decision); the first version stays beside it in `SUBMIT`, unchanged | no | done 4 Dec | `flow_check_V2.py`: 53 of 53 with the network off; `dist/wadq.html` byte for byte as before |
 | The driver's journey on a real phone, with two photos from its camera | no | to do | phone model, browser, and anything that failed |
 | Testers from outside the team go through the journey without help; their remarks taken into the prototype | no | to do | how many testers, where each one stopped, what was changed |
 | Insurance and business assumptions put to the mentors (the 15% platform fee, the Sharia review); the canvas updated with their advice | no | to do | the mentor's answer, and the lines of the canvas that changed |

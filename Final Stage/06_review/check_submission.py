@@ -5,6 +5,9 @@ and fills  Final Stage/SUBMIT  with exactly the five things to upload, numbered 
 
     1_Prototype.html   2_Pitch_Deck.pdf   3_Code_Link.txt   4_Business_Model_Canvas.pdf   5_One_Page_Summary.pdf
 
+File 1 is V2 of the prototype (02_prototype/dist/wadq_V2.html). Version 1 (dist/wadq.html) is kept in the folder
+beside it as 1_Prototype_version_1.html: it is not a sixth deliverable.
+
 A file that is not ready carries DRAFT in its name, so it cannot be uploaded by mistake. NOTE.txt in the same folder
 says what is ready, what is missing and why; its lower part comes from note_text.txt beside this script.
 
@@ -24,6 +27,7 @@ LINK = SUBMIT / "3_Code_Link.txt"                                 # the one file
 LIMIT_MB = 20
 PROTOTYPE_AS = "html"                                             # what goes into the prototype field: "html" (the working file) or "video"
 VIDEO_ALSO = False                                                # with "html": copy the video into the folder as well (the team decided on 4 December not to submit a video)
+KEEP_VERSION_1 = True                                             # the team lead's word, 4 December: V2 is file 1, and version 1 stays in the folder beside it
 PLACEHOLDER = re.compile(r'class="[^"]*\btodo\b')                 # a mark left for the team to fill in
 
 
@@ -85,7 +89,8 @@ def item(n, what, source, problems, stem, remark=""):
 
 
 # 1. prototype: the working file itself, or a short video of it (the working file must pass its tests either way)
-proto = STAGE / "02_prototype" / "dist" / "wadq.html"; video = STAGE / "07_video" / "videos" / "Wadq_Prototype_Demo.mp4"
+#    From 4 December the working file is V2, which draws the regulator's districts as squares; each version has its own flow check.
+proto = STAGE / "02_prototype" / "dist" / "wadq_V2.html"; first = STAGE / "02_prototype" / "dist" / "wadq.html"; video = STAGE / "07_video" / "videos" / "Wadq_Prototype_Demo.mp4"
 p = []
 if PROTOTYPE_AS == "video": common(video, p)
 if common(proto, p):
@@ -93,10 +98,17 @@ if common(proto, p):
     if report["failed"]: p.append("browser engine no longer matches the R engine")
     code, out = run("node --test tests/engine.test.mjs", cwd=STAGE / "02_prototype")
     if code: p.append("engine unit tests fail")
-    code, out = run([sys.executable, "-X", "utf8", "-I", "tools/flow_check.py"], cwd=STAGE / "02_prototype")
-    if code: p.append("the flow check fails: run  npm run flow  in 02_prototype")
+    code, out = run([sys.executable, "-X", "utf8", "-I", "tools/flow_check_V2.py"], cwd=STAGE / "02_prototype")
+    if code: p.append("the flow check of V2 fails: run  python -X utf8 -I tools/flow_check_V2.py  in 02_prototype")
 if PROTOTYPE_AS == "html":
-    item(1, "Prototype (working file)", proto if proto.exists() else None, p, "Prototype")
+    item(1, "Prototype (working file, V2)", proto if proto.exists() else None, p, "Prototype")
+    if KEEP_VERSION_1 and first.exists():                         # version 1 stays in the folder, under a name that cannot be taken for file 1
+        v = []; common(first, v)
+        code, out = run([sys.executable, "-X", "utf8", "-I", "tools/flow_check.py"], cwd=STAGE / "02_prototype")
+        if code: v.append("its flow check fails: run  npm run flow  in 02_prototype")
+        name = "1_Prototype_version_1" + ("" if not v else "_DRAFT") + ".html"; shutil.copy2(first, SUBMIT / name)
+        rows.append(("1b", "Prototype, version 1 (kept)", name, f"{first.stat().st_size / 1048576:.2f} MB",
+                     "READY. Kept beside file 1, not a sixth deliverable: file 1 is the one to upload" if not v else "NOT READY: " + "; ".join(v)))
     if VIDEO_ALSO and video.exists():                             # the video goes in too: the same field takes it if the form refuses .html
         v = []; common(video, v)
         name = "1_Prototype_Video" + ("" if not v else "_DRAFT") + ".mp4"; shutil.copy2(video, SUBMIT / name)
@@ -162,7 +174,7 @@ print("Submission check, deadline Saturday 5 December 12:20 (upload by 12:00)\n"
 for n, what, name, size, status in rows:
     print(f" {str(n) + ".":4s}{what:36s} {name:36s} {size:>8s}  {status}")
 print(f"\n Numbers: {'OK - ' + audit if audit_ok else 'PROBLEM - run audit_numbers.py and read its list'}")
-print(f" Ready: {sum(ready.values())} of 5. The folder Final Stage/SUBMIT holds the five files and NOTE.txt; a file named DRAFT is not ready.")
+print(f" Ready: {sum(ready.values())} of 5. The folder Final Stage/SUBMIT holds the five files, version 1 of the prototype and NOTE.txt; a file named DRAFT is not ready.")
 if not (STAGE / "02_prototype" / "BUILT_AT_EVENT.md").exists():
     print(" Note: 02_prototype/BUILT_AT_EVENT.md does not exist yet. The summary's three-day box must quote only what that file records.")
 sys.exit(0 if all(ready.values()) and audit_ok else 1)
