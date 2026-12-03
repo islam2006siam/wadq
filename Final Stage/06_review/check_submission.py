@@ -5,8 +5,9 @@ and fills  Final Stage/SUBMIT  with exactly the five things to upload, numbered 
 
     1_Prototype.html   2_Pitch_Deck.pdf   3_Code_Link.txt   4_Business_Model_Canvas.pdf   5_One_Page_Summary.pdf
 
-File 1 is V2 of the prototype (02_prototype/dist/wadq_V2.html). Version 1 (dist/wadq.html) is kept in the folder
-beside it as 1_Prototype_version_1.html: it is not a sixth deliverable.
+File 1 is V2 of the prototype (02_prototype/dist/wadq_V2.html). Version 1 stays in 02_prototype/dist/wadq.html and is
+not copied here. One more file is left in the folder untouched: V2_Map_Notes_AR_EN.docx, a note for the team written by
+build_v2_map_notes.py. It is not a deliverable.
 
 A file that is not ready carries DRAFT in its name, so it cannot be uploaded by mistake. NOTE.txt in the same folder
 says what is ready, what is missing and why; its lower part comes from note_text.txt beside this script.
@@ -27,7 +28,8 @@ LINK = SUBMIT / "3_Code_Link.txt"                                 # the one file
 LIMIT_MB = 20
 PROTOTYPE_AS = "html"                                             # what goes into the prototype field: "html" (the working file) or "video"
 VIDEO_ALSO = False                                                # with "html": copy the video into the folder as well (the team decided on 4 December not to submit a video)
-KEEP_VERSION_1 = True                                             # the team lead's word, 4 December: V2 is file 1, and version 1 stays in the folder beside it
+KEEP_VERSION_1 = False                                            # copy version 1 into the folder beside V2: asked for on 4 December and taken out again the same day, at the team lead's word
+NOTES = "V2_Map_Notes_AR_EN.docx"                                 # a note for the team (build_v2_map_notes.py); this script leaves it where it is
 PLACEHOLDER = re.compile(r'class="[^"]*\btodo\b')                 # a mark left for the team to fill in
 
 
@@ -71,7 +73,7 @@ SUBMIT.mkdir(exist_ok=True)
 if (SUBMIT / "link.txt").exists() and not LINK.exists():
     (SUBMIT / "link.txt").rename(LINK)                            # the name used by earlier versions of this script
 for f in SUBMIT.iterdir():
-    if f.is_file() and f != LINK:
+    if f.is_file() and f != LINK and f.name != NOTES:
         f.unlink()
 
 rows, ready = [], {}
@@ -165,7 +167,11 @@ for n, what, name, size, status in rows:
     lines += [f" {n}. {what}", f"      file:   {name}" + (f"   ({size})" if size != "-" else ""), f"      state:  {status}"]
 lines += ["", f" Ready to upload: {sum(ready.values())} of 5.",
           f" Numbers: {'every number in every file is in the fact sheet.' if audit_ok else 'PROBLEM - run audit_numbers.py and read its list.'}",
-          " In the upload form, write the team name exactly as in the registration form. Each file is far below the 20 MB limit.", "", ""]
+          " In the upload form, write the team name exactly as in the registration form. Each file is far below the 20 MB limit."]
+if (SUBMIT / NOTES).exists():
+    lines += [f" Also in this folder: {NOTES}. Three questions about the squares map of V2 and their answers, in Arabic and",
+              "   English. It is a note for the team, not a file to upload."]
+lines += ["", ""]
 static = HERE / "note_text.txt"
 note = "\n".join(lines) + (static.read_text(encoding="utf-8") if static.exists() else "")
 (SUBMIT / "NOTE.txt").write_text(note, encoding="utf-8-sig")
@@ -174,7 +180,7 @@ print("Submission check, deadline Saturday 5 December 12:20 (upload by 12:00)\n"
 for n, what, name, size, status in rows:
     print(f" {str(n) + ".":4s}{what:36s} {name:36s} {size:>8s}  {status}")
 print(f"\n Numbers: {'OK - ' + audit if audit_ok else 'PROBLEM - run audit_numbers.py and read its list'}")
-print(f" Ready: {sum(ready.values())} of 5. The folder Final Stage/SUBMIT holds the five files, version 1 of the prototype and NOTE.txt; a file named DRAFT is not ready.")
+print(f" Ready: {sum(ready.values())} of 5. The folder Final Stage/SUBMIT holds the five files and NOTE.txt{', and a note for the team (' + NOTES + ')' if (SUBMIT / NOTES).exists() else ''}; a file named DRAFT is not ready.")
 if not (STAGE / "02_prototype" / "BUILT_AT_EVENT.md").exists():
     print(" Note: 02_prototype/BUILT_AT_EVENT.md does not exist yet. The summary's three-day box must quote only what that file records.")
 sys.exit(0 if all(ready.values()) and audit_ok else 1)

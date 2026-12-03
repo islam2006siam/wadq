@@ -8,8 +8,9 @@ This folder holds the browser prototype and the browser version of the trigger e
 
 ## Open it
 
-Double-click `dist/wadq.html`. It is one file, about 1.3 MB, and needs no internet.
-It works on a laptop and on a phone.
+Double-click `dist/wadq_V2.html`, the version submitted. It is one file, about 1.3 MB, and needs no internet.
+It works on a laptop and on a phone. `dist/wadq.html` is the first version; the two differ only in the district
+card of the regulator's view (see "V2: the districts as squares" below).
 
 ## Try the driver's journey
 
@@ -53,14 +54,16 @@ npm run data        # rebuild app/js/data.js
 npm run photos      # rebuild app/js/photos.js
 npm run build       # rebuild dist/wadq.html
 npm run flow        # 41 checks of the flow, offline
+npm run build:v2    # rebuild app/js/data_V2.js and dist/wadq_V2.html
+npm run flow:v2     # 53 checks of V2, offline
 python -I tools/shots.py <folder>   # offline check and screenshots
 ```
 
 ## V2: the districts as squares
 
 `dist/wadq_V2.html` is a second version of the prototype, built on 4 December 2026 beside the first, whose files it
-does not change. From that day it is the file submitted (file 1 in `SUBMIT`), and the first version is kept there beside
-it. It differs in one place, the regulator's district card: Jeddah is drawn as the squares of the
+does not change. From that day it is the file submitted (file 1 in `SUBMIT`); the first version stays here as
+`dist/wadq.html` and is not submitted. It differs in one place, the regulator's district card: Jeddah is drawn as the squares of the
 rainfall grid of the analysis (CHIRPS cells of 0.05 degree, the grid of the figure of cell thresholds), each square
 with its own threshold. A square turns red while the city's reading is at or above its threshold, the list beside the
 map gives each district the threshold of its square, and a line above the map says when the city's reading reached

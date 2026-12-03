@@ -34,13 +34,13 @@ Insurance Hackathon 2026 (Insurance Authority), track 3: embedded and on-demand 
 
 Nothing shown at the event needs a connection. `python -X utf8 "Final Stage/06_review/build_offline_kit.py"` copies the
 prototype, the video, the slides, the documents and the rehearsal pages into `Final Stage/OFFLINE_KIT`, opens every page
-with the network switched off, and fails if any of them asks for anything from the internet. The one part that cannot
-work offline is the optional reading of the water line by a vision model; without it the prototype uses the prepared
-readings of its test photos and says so on screen.
+with the network switched off, and fails if any of them asks for anything from the internet. No part of the prototype needs
+a connection: the water line of its test photos is a reading prepared by eye, and the screen says so.
 
 ## Try it
 
-- **Prototype:** open `Final Stage/02_prototype/dist/wadq.html` in a browser. One file, no internet needed.
+- **Prototype:** open `Final Stage/02_prototype/dist/wadq_V2.html` in a browser. One file, no internet needed.
+  It is the second version, the one submitted; the first version is `dist/wadq.html` beside it.
 - **Engine tests (browser version):** in `Final Stage/02_prototype`, run `npm test` and `npm run check`.
 - **Engine tests (R):** in `analysis`, run `Rscript -e "testthat::test_file('tests/test_engine.R')"`.
 - **Whole analysis:** in `analysis`, run `Rscript R/run_all.R` (about two minutes on the saved data).

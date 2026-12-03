@@ -9,8 +9,9 @@ WHAT IS FINISHED
    rainfall grid: a square turns red while the city's reading is at or above its threshold, and a line gives
    the hour of the trigger (11:00) and the peak (62.2 mm at 20:00).
    Tested: 11 engine tests, 73 comparisons with the R engine, 53 checks with the network off.
-   Version 1 is in this folder too, as 1_Prototype_version_1.html (41 checks, unchanged). It is not a sixth
-   file to upload: upload file 1. The two differ only in the district card of the regulator's tab.
+   Version 1 is not in this folder (your word, 4 December). It is kept, unchanged, at
+   Final Stage/02_prototype/dist/wadq.html and in the offline kit (41 checks). The two differ only in the
+   district card of the regulator's tab.
 2. No video is submitted (your decision, 4 December), so none is in this folder. The demo video made earlier
    (129 seconds, Arabic narration, 6.2 MB) stays in Final Stage/07_video/videos and in the offline kit.
 3. The pitch deck. 9 slides, PDF with its fonts inside, reads right to left. Complete: the two team members

@@ -9,6 +9,8 @@
     "data": "node tools/build_data.mjs",
     "photos": "python -I tools/build_photos.py",
     "build": "node tools/build_app.mjs && node tools/build_hosted.mjs",
-    "flow": "python -X utf8 -I tools/flow_check.py"
+    "flow": "python -X utf8 -I tools/flow_check.py",
+    "build:v2": "node tools/build_data_V2.mjs && node tools/build_app_V2.mjs",
+    "flow:v2": "python -X utf8 -I tools/flow_check_V2.py"
   }
 }
