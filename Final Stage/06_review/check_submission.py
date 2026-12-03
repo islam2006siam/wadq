@@ -96,7 +96,7 @@ if common(deck, p):
     n = pages(deck)
     if not 8 <= n <= 10: p.append(f"{n} slides (the guide asks for 8 to 10)")
     m = marks(*sorted((STAGE / "03_pitch" / "deck" / "project" / "slides").glob("*.html")))
-    if m: p.append(f"{m} gaps still on the slides (team name on the cover, four names on slide 9)")
+    if m: p.append(f"{m} gaps still on the slides")
     newest = max(f.stat().st_mtime for f in (STAGE / "03_pitch" / "deck" / "project").rglob("*") if f.is_file())
     if newest > deck.stat().st_mtime + 2: p.append("slides changed after the PDF was built: run build_deck_pdf.py")
 item(2, "Pitch deck (PDF, 8-10 slides)", deck, p, "Pitch_Deck")
@@ -114,8 +114,8 @@ rows.append((3, "Code or demo link", LINK.name if LINK.exists() else "-", "-",
 ready[3] = not p
 
 # 4. business model canvas and 5. one-page summary: one page each
-for n, what, pdf, src, stem, gaps in ((4, "Business model canvas (PDF)", "Wadq_Business_Model_Canvas_AR.pdf", "bmc.html", "Business_Model_Canvas", "team name, specialisms"),
-                                      (5, "One-page summary (PDF)", "Wadq_One_Page_Summary_AR.pdf", "summary.html", "One_Page_Summary", "team name, what was done in the three days")):
+for n, what, pdf, src, stem, gaps in ((4, "Business model canvas (PDF)", "Wadq_Business_Model_Canvas_AR.pdf", "bmc.html", "Business_Model_Canvas", "marked in yellow"),
+                                      (5, "One-page summary (PDF)", "Wadq_One_Page_Summary_AR.pdf", "summary.html", "One_Page_Summary", "what was done in the three days")):
     f = STAGE / "04_documents" / pdf; p = []
     if common(f, p):
         if pages(f) != 1: p.append(f"{pages(f)} pages, must be one")

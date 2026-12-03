@@ -77,6 +77,7 @@ section { text-align: right; background: #F6F8FC; color: #0B1F3A; font-family: '
 .tile-s { padding: 22px 32px; gap: 6px; }
 .person { font-size: 34px; font-weight: 700; line-height: 1.4; color: #0B1F3A; }
 .role { font-size: 26px; font-weight: 400; line-height: 1.5; color: #44546A; }
+.does { font-size: 24px; font-weight: 400; line-height: 1.5; color: #5B6B7F; }
 .asks { background: #0B1F3A; border-radius: 20px; padding: 22px 36px; display: flex; flex-direction: row-reverse; gap: 36px; }
 .ask-col { flex: 1; display: flex; flex-direction: row-reverse; gap: 16px; align-items: baseline; }
 .block { display: flex; flex-direction: column; gap: 12px; }

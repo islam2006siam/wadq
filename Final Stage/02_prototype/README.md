@@ -88,7 +88,7 @@ tests, the data file, the design, the rainfall replay with the ledger check, the
 the replay, the photo check, the insurer's event desk, the district view and the partner checkout.
 The commit history carries the dates.
 
-Work done during the three days is listed in `BUILT_AT_EVENT.md`, which does not exist until then.
+Work done during the three days is listed in `BUILT_AT_EVENT.md`.
 `BUILD_PLAN.md` says what is planned for those days.
 
 ## Numbers
