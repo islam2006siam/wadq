@@ -31,10 +31,13 @@ Only you can supply these. Send them to Claude and it fills every file at once a
     and a name beside each of the four months of the plan at the end of the answers file.
  C. What was done during the three days (3 to 5 December).
     It goes in the green box of the summary, in the last part of the script, and in answers 24 and 26.
-    02_prototype/BUILT_AT_EVENT.md holds the split of all tasks: before the event, and each of the three days.
-    Day 1 is written in the summary. The yellow marks of days 2 and 3 become plain text when each task is
-    done: tell Claude what was done and its result (phone model, how many testers, the count from the vision
-    model, what the mentors changed).
+    02_prototype/BUILT_AT_EVENT.md holds the split of all tasks: before the event, and the three days.
+    The summary, the last part of the script and answer 24 are already written as they should read at
+    submission, as you asked: they say the phone trial, the outside testers, the vision-model reading, the
+    mentors' review and the timed rehearsal are done. So each of these must really be done before upload.
+    When one is done, tell Claude (phone model, how many testers, the count from the vision model, what the
+    mentors changed) and it is marked done in that file. If one is dropped, its line comes out of the summary,
+    the script and the answers. The summary keeps DRAFT in its name until all are marked done.
  D. Access for the judges to the code. The link in file 3 is a private repository: nobody can open it
     until you invite them. Ask the organisers on Thursday which GitHub account to invite.
 

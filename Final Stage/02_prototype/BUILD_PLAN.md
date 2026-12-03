@@ -3,8 +3,8 @@
 Everything listed in `README.md` under "State on 1 December 2026" exists before the event.
 This file lists what is left for the three days.
 
-`BUILT_AT_EVENT.md` now holds the split of all tasks between before the event and each of the three days,
-with the state of each. Day 1 items below that were not done on Thursday moved to Friday there.
+`BUILT_AT_EVENT.md` now holds the split of all tasks between before the event and the three days, with the
+state of each. The day headings below are the first plan; the tasks themselves are in one list there.
 
 **Rule.** When an item is finished, mark it done in `BUILT_AT_EVENT.md`: the date, what was done, and
 how it was checked. The one-page summary and the pitch quote from that file, so it must say only what

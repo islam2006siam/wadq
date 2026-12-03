@@ -35,6 +35,19 @@ def marks(*files):
     return sum(len(PLACEHOLDER.findall(f.read_text(encoding="utf-8"))) for f in files if f.exists())
 
 
+def waiting():
+    """How many three-day tasks the summary states as done while the record still says 'to do'."""
+    record = STAGE / "02_prototype" / "BUILT_AT_EVENT.md"
+    if not record.exists():
+        return 0
+    k = 0
+    for line in record.read_text(encoding="utf-8").splitlines():
+        cells = [c.strip().lower() for c in line.strip().strip("|").split("|")]
+        if len(cells) >= 4 and cells[1] == "yes" and cells[2].startswith("to do"):
+            k += 1
+    return k
+
+
 def run(cmd, cwd=None):
     r = subprocess.run(cmd, cwd=cwd, capture_output=True, text=True, encoding="utf-8", errors="replace", shell=isinstance(cmd, str))
     return r.returncode, (r.stdout or "") + (r.stderr or "")
@@ -121,6 +134,8 @@ for n, what, pdf, src, stem, gaps in ((4, "Business model canvas (PDF)", "Wadq_B
         if pages(f) != 1: p.append(f"{pages(f)} pages, must be one")
         m = marks(STAGE / "04_documents" / src)
         if m: p.append(f"{m} gaps still to fill ({gaps})")
+        if n == 5 and waiting():                                  # the box is written as it should read at submission
+            p.append(f"{waiting()} tasks that the three-day box states are still 'to do' in 02_prototype/BUILT_AT_EVENT.md")
     item(n, what, f, p, stem)
 
 # every number against the fact sheet
