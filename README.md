@@ -16,8 +16,6 @@ Insurance Hackathon 2026 (Insurance Authority), track 3: embedded and on-demand 
 
 ## What is in this repository
 
-This repository is private.
-
 | Folder | What it holds |
 |---|---|
 | `analysis/` | The R analysis: data download and processing, extreme-value thresholds, pricing, portfolio simulation, basis risk, index comparison, and the trigger engine (`R/wadq_engine.R`) with its tests. See `analysis/README.md`. |

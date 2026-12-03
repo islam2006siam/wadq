@@ -64,7 +64,7 @@ def rain_chart():
             f'<line x1="0" y1="{H}" x2="{W}" y2="{H}" stroke="#33496b" stroke-width="1.4" vector-effect="non-scaling-stroke"/></svg>')
 
 
-today = date.today()
+today = date(2026, 12, 5)                                        # the documents carry the day they are submitted
 T = {
     "fonts": fonts_css(), "logo": LOGO, "chart": rain_chart(), "date": f"{today.day} {MONTHS[today.month - 1]} {today.year}",
     "voice_quote": N["voices"]["voice_tpl"]["quote"], "voice_date": N["voices"]["voice_tpl"]["date_ar"],

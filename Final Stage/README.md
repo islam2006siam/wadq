@@ -7,7 +7,7 @@ each 20 MB at most.
 |---|---|---|
 | 1. Prototype (working file) | `02_prototype/dist/wadq.html`; the video `07_video/videos/Wadq_Prototype_Demo.mp4` goes into `SUBMIT` beside it | `02_prototype/README.md`, `07_video/README.md` |
 | 2. Pitch deck | `03_pitch/Wadq_Pitch_Deck_AR.pdf` | `03_pitch/deck/build_deck_pdf.py` |
-| 3. Code or demo link | written into `SUBMIT/3_Code_Link.txt` | the private repository; the judges need to be given access |
+| 3. Code or demo link | written into `SUBMIT/3_Code_Link.txt` | the repository on GitHub |
 | 4. Business model canvas | `04_documents/Wadq_Business_Model_Canvas_AR.pdf` | `04_documents/build_documents.py` |
 | 5. One-page summary | `04_documents/Wadq_One_Page_Summary_AR.pdf` | `04_documents/build_documents.py` |
 
