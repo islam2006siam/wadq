@@ -34,12 +34,17 @@ Only you can supply these. Once they are supplied, every file is filled at once 
     to say who, if a judge asks. Still open: a name beside each of the four months of the plan at the end of
     the answers file.
  C. What was done during the three days (3 to 5 December).
-    Settled on 4 December; nothing is waiting here. The green box of the summary holds one line, the
-    prototype: completed at the event (one play button that carries the driver's journey in every view, the
-    map of Jeddah's districts, the regulator's ledger that follows the storm). That work was done on
-    3 December and is recorded. The "before" box says a first version of the prototype existed before the
-    event, because the repository's dates show it and a judge with the link can read them. Slide 9's last
-    line, the last part of the script and answer 24 say the same.
+    Settled on 4 December; nothing is waiting here. At your word, every line about the prototype now stands
+    in the green box of the summary: its parts (driver's journey, photo check, event desk, partner page, the
+    engine that matches R) and the work of 3 December (one play button in every view, the map of Jeddah's
+    districts, the regulator's ledger that follows the storm). Its first line gives the dates: begun on
+    1 December, completed in the days of the event. That date is there because the repository's history
+    shows it and a judge with the link can read it. Slide 9's last line, the last part of the script and
+    answer 24 say that a first version existed before the event and was completed during it.
+    The box's last line says you took the mentors' guidance at the event and revised the deck, the canvas
+    and the summary accordingly (your report, 4 December); the script and answer 24 say it too. Be ready to
+    name two of those changes if a judge asks: for example, the six cities named on slide 5 and the
+    arithmetic of the SAR 191 million on slide 8.
     The two lines about the mentors (the review of the assumptions and the timed rehearsal) were taken out
     of the summary, the script and the answers at your word. If either happens before upload and you want
     it stated, say so: it is recorded in 02_prototype/BUILT_AT_EVENT.md and written back in.
