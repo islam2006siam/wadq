@@ -4,11 +4,11 @@
  *   - the quality gate: sharpness and brightness are measured from the pixels, in the browser, and a photo
  *     that is too blurred, too dark or too bright is refused;
  *   - the fingerprint: a SHA-256 of the reduced picture, written to the ledger with the decision and used
- *     to refuse two identical photos, or a photo already used in an earlier confirmation;
- *   - the water-line reading by a vision model, when the page is online and a key was typed in the notes view.
+ *     to refuse two identical photos, or a photo already used in an earlier confirmation.
  * What is prepared or simulated, and labelled so on screen:
- *   - without a model, the water line of the six test cases is the team's own reading (photos.json);
- *   - a photo that is not one of the test photos has no reading offline and goes to human review;
+ *   - the water line of the six test cases is the team's own reading by eye (photos.json); reading it from the
+ *     picture automatically is not built;
+ *   - a photo that is not one of the test photos has no reading and goes to human review;
  *   - plate match and place are switches on the check screen.
  */
 window.WadqPhoto = (function () {
@@ -90,52 +90,5 @@ window.WadqPhoto = (function () {
     });
   }
 
-  // ---------------------------------------------------------------- the water line, read by a vision model
-  // Plain fetch, no SDK: the app is one page with no build step for packages and must open from disk.
-  // The key is typed in the notes view and kept in memory only: it is never written to the page, the repository or the browser's storage.
-  var MODEL = 'claude-opus-5-5', API = 'https://api.anthropic.com/v1/messages', key = null;
-  var LINES = { below_door_sill: null, above_door_sill: 1, above_air_intake: 2, submerged_or_swept: 3 };
-  var QUESTION = [
-    'This photo was sent by a driver after a flood, to confirm damage to a car. Read the water line on the vehicle the photo is about (the nearest or most central one) and answer with one of these values for water_line:',
-    '- below_door_sill: standing water is below the bottom edge of the doors.',
-    '- above_door_sill: the water is above the bottom edge of the doors but below the engine air intake (about the top of the front grille and the headlights).',
-    '- above_air_intake: the water is at or above the engine air intake, so the bonnet is reached or covered, but most of the windows are still above water.',
-    '- submerged_or_swept: the vehicle is fully or almost fully under water (only the roof or the upper cabin shows), or the flood swept it away, overturned it or threw it off the road.',
-    '- unclear: no vehicle is visible, or the water line cannot be judged from this photo.',
-    'Judge only what is visible. If you are not confident, answer unclear: an unclear answer goes to a human reviewer. Give the reason in one short sentence, written in Arabic.'
-  ].join('\n');
-  var FORMAT = { type: 'json_schema', schema: { type: 'object', additionalProperties: false, required: ['vehicle_visible', 'water_line', 'reason'],
-    properties: { vehicle_visible: { type: 'boolean' }, water_line: { type: 'string', enum: Object.keys(LINES).concat(['unclear']) }, reason: { type: 'string' } } } };
-
-  function setKey(k) { key = k ? String(k).trim() : null; }
-  function hasKey() { return !!key; }
-  function canRead() { return !!key && navigator.onLine !== false; }
-  /** Asks the model for the water line of one photo. Resolves to { tier, water_line, reason, model }; tier is undefined when a person must decide. */
-  function readWaterLine(src) {
-    if (!key) return Promise.reject(new Error('لا يوجد مفتاح لنموذج الرؤية'));
-    var m = /^data:(image\/[a-z+]+);base64,(.*)$/.exec(src);
-    if (!m) return Promise.reject(new Error('صيغة الصورة غير مدعومة'));
-    return fetch(API, { method: 'POST',
-      headers: { 'content-type': 'application/json', 'x-api-key': key, 'anthropic-version': '2026-10-21', 'anthropic-beta': 'server-side-fallback-2026-07-01',
-                 'anthropic-dangerous-direct-browser-access': 'true' },
-      body: JSON.stringify({ model: MODEL, max_tokens: 16000, fallbacks: 'default', output_config: { effort: 'medium', format: FORMAT },
-        messages: [{ role: 'user', content: [{ type: 'image', source: { type: 'base64', media_type: m[1], data: m[2] } }, { type: 'text', text: QUESTION }] }] }) })
-      .then(function (res) {
-        return res.json().then(function (body) {
-          if (!res.ok) {
-            var why = body && body.error && body.error.message ? body.error.message : '';
-            throw new Error(res.status === 401 ? 'المفتاح غير مقبول' : res.status === 429 ? 'تجاوز حد الطلبات، حاول بعد قليل' : 'خطأ ' + res.status + (why ? ': ' + why : ''));
-          }
-          if (body.stop_reason === 'refusal') throw new Error('امتنع النموذج عن قراءة الصورة');
-          if (body.stop_reason === 'max_tokens') throw new Error('انقطع ردّ النموذج');
-          var text = (body.content || []).filter(function (b) { return b.type === 'text'; })[0];
-          if (!text) throw new Error('ردّ النموذج بلا نص');
-          var a = JSON.parse(text.text), read = Object.prototype.hasOwnProperty.call(LINES, a.water_line) && a.vehicle_visible;
-          return { tier: read ? LINES[a.water_line] : undefined, water_line: a.water_line, reason: a.reason, model: body.model || MODEL };
-        });
-      });
-  }
-
-  return { PHOTOS: PHOTOS, LIMITS: LIMITS, check: check, measure: measure, loadImage: loadImage, fileToDataURL: fileToDataURL, reduced: reduced, blurred: blurred,
-           setKey: setKey, hasKey: hasKey, canRead: canRead, readWaterLine: readWaterLine, MODEL: MODEL };
+  return { PHOTOS: PHOTOS, LIMITS: LIMITS, check: check, measure: measure, loadImage: loadImage, fileToDataURL: fileToDataURL, reduced: reduced, blurred: blurred };
 })();

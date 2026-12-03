@@ -3,8 +3,9 @@ WHAT IS FINISHED
 1. The prototype. One file that works with no internet. This is file 1 in this folder: double-click it and it
    opens in the browser. It shows the driver's journey on the real rain of
    Jeddah, 24 November 2022 (add the cover, alert at 11:00, two photos, check, SAR 5,000 paid, public ledger),
-   and the views of the insurer, the regulator and the partner.
-   Tested: 11 engine tests, 73 comparisons with the R engine, 38 checks of the journey with the network off.
+   and the views of the insurer, the regulator and the partner. Press play in any tab and the journey runs by
+   itself; it stops once, on the alert, and a second press sends the photos.
+   Tested: 11 engine tests, 73 comparisons with the R engine, 41 checks of the journey with the network off.
 2. The demo video. 129 seconds, Arabic narration, 6.2 MB (the limit is 20 MB). It is in this folder too, as
    1_Prototype_Video.mp4.
 3. The pitch deck. 9 slides, PDF with its fonts inside, reads right to left. Complete: the two team members
@@ -34,14 +35,12 @@ Only you can supply these. Once they are supplied, every file is filled at once 
     to say who, if a judge asks. Still open: a name beside each of the four months of the plan at the end of
     the answers file.
  C. What was done during the three days (3 to 5 December).
-    It goes in the green box of the summary, in the last part of the script, and in answers 24 and 26.
-    02_prototype/BUILT_AT_EVENT.md holds the split of all tasks: before the event, and the three days.
-    The summary, the last part of the script and answer 24 are already written as they should read at
-    submission, as you asked: they say the phone trial, the outside testers, the vision-model reading, the
-    mentors' review and the timed rehearsal are done. So each of these must really be done before upload.
-    When one is done, record it (phone model, how many testers, the count from the vision model, what the
-    mentors changed) and mark it done in that file. If one is dropped, its line comes out of the summary,
-    the script and the answers. The summary keeps DRAFT in its name until all are marked done.
+    The green box of the summary now holds two lines, as you chose: the review of the assumptions with the
+    mentors (with the canvas updated on their advice), and the timed rehearsal with a mentor. The last part
+    of the script and answer 24 say the same. They are written as done, so both must really be done before
+    upload. When one is done, record it (what the mentor said and what changed; the time on the clock) and
+    mark it done in 02_prototype/BUILT_AT_EVENT.md. If one is dropped, its line comes out of the summary,
+    the script and the answers. The summary keeps DRAFT in its name until both are marked done.
  D. Access for the judges to the code. The link in file 3 is a private repository: nobody can open it
     until you invite them. Ask the organisers on Thursday which GitHub account to invite.
 
@@ -55,12 +54,10 @@ Things to do yourself before Saturday:
  H. Copy the folder OFFLINE_KIT to a USB stick and to your phone. The guide asks for a backup copy of the
     pitch on a separate medium.
  I. Ask an insurance mentor whether a 15% platform fee is allowed under the commission rules, if not asked yet.
- J. Optional: a key for a vision model, typed into the "عن النموذج" tab, makes the prototype read the water
-    line from a photo. It has never been run against the real service, so it has no result to quote yet.
 
 On Saturday 5 December:
 
- K. Run the checker again (the command is at the end of this note). Upload before 12:00. The deadline is 12:20
+ J. Run the checker again (the command is at the end of this note). Upload before 12:00. The deadline is 12:20
     and late files are not accepted.
 
 
@@ -70,9 +67,9 @@ NOTES
   When its gaps are filled, the checker replaces it with the final file, without DRAFT in the name.
 * Everything listed under "finished" was made before the event, and the organisers accept that (your report,
   3 December). It stays under "before the event" in every file. The guide asks what was built in the three
-  days, so that box must hold only what is really done there: what the organisers and mentors ask for, and
-  from BUILD_PLAN.md in 02_prototype: run the vision model for real, test on a real phone, five outside
-  testers, a larger photo set, one new feature agreed with a mentor.
+  days, so that box must hold only what is really done there. Work on the prototype done on 3 December
+  (play in every tab, the new district map, the partner tab) is recorded in BUILT_AT_EVENT.md and is not
+  in the summary, as you chose; you may still say it if a judge asks what changed during the event.
 * The team is 20% of the score. It is two academics of one department (Insurance and Risk Management, Imam
   University), one of them its head, covering the guide's five roles; the guide suggests three to five people.
   Dr Faris should answer the insurance and business questions on stage himself.
@@ -83,7 +80,8 @@ NOTES
   - the free rain index caught 7 of 18 documented floods, which is why the project asks for the radar data;
   - break-even sits almost exactly at the 2029 target of 250,000 policies.
 * In the prototype, plate matching, the place of the photo and the bank transfer are simulated, and the screen
-  says so. The water line of the six test photos is a reading prepared by hand. Say this before a judge asks.
+  says so. The water line of the six test photos is a reading prepared by hand, and reading it from the
+  picture automatically is not built: the key field was removed from the last tab. Say this before a judge asks.
 * File 1 is the working prototype itself, as you chose. The guide allows "a file or short video". It does not say
   which file types the upload form accepts. If the form refuses an .html file, upload the video instead:
   1_Prototype_Video.mp4, in this folder. The prototype field takes one of the two, not both.

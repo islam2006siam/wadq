@@ -13,11 +13,18 @@ It works on a laptop and on a phone.
 
 ## Try the driver's journey
 
+The short way: press play, in any view. The driver adds the cover, the storm of 24 November 2022 runs hour
+by hour and stops on the alert; press play again and two test photos are sent, checked and paid. In the
+views with no phone on screen (insurer, regulator, partner) one press runs the whole storm.
+
+By hand, step by step:
+
 1. On the phone in the live view, switch the add-on on and pay. The policy is written to the ledger.
-2. Press play. The replay of 24 November 2022 stops when the trigger fires and the alert appears.
+2. Press play. The replay stops when the trigger fires and the alert appears.
 3. Choose a test case (a wide shot and a close-up), or take two photos with the camera.
 4. Run the check, then confirm. The engine pays or refuses, and writes the decision to the ledger.
 5. Open the insurer, regulator and partner views: they follow the same storm and the same hour.
+   "From the start" clears the journey and takes the storm back to its first hour.
 
 ## What is in the folder
 
@@ -30,7 +37,7 @@ It works on a laptop and on a phone.
 | `tools/build_data.mjs` | Writes `app/js/data.js` from the analysis outputs and the fact sheet. |
 | `tools/build_app.mjs` | Packs the app into `dist/wadq.html`. |
 | `tools/build_photos.py` | Writes `app/js/photos.js`: the six test cases, each as a wide shot and a close-up, with credits. |
-| `tools/flow_check.py` | Walks the driver's flow and the other views with the network off and checks 38 outcomes; the online reading is checked against an answer given inside the script. |
+| `tools/flow_check.py` | Walks the driver's flow and the other views with the network off and checks 41 outcomes, the last ten by pressing play in each view. |
 | `tools/shots.py` | Opens the packed app with the network off, walks the flow and every view, and saves screenshots. Fails on any console error or network request. |
 | `app/` | The page: styles, fonts, screens, chart, replay. |
 | `photos/` | Six openly licensed test photos for the photo check, with `photos.json` (what each shows, and the tier read by eye) and `CREDITS.md`. |
@@ -45,7 +52,7 @@ npm run check       # browser engine against the R engine
 npm run data        # rebuild app/js/data.js
 npm run photos      # rebuild app/js/photos.js
 npm run build       # rebuild dist/wadq.html
-npm run flow        # 38 checks of the flow, offline
+npm run flow        # 41 checks of the flow, offline
 python -I tools/shots.py <folder>   # offline check and screenshots
 ```
 
@@ -71,15 +78,13 @@ Last run: 73 of 73 checks passed.
 | Policies and claims | The driver's own policy and confirmations go through the engine | Two more test policies with scripted confirmations; no personal data |
 | Photo check: quality | Sharpness and brightness measured from the pixels; a blurred or dark photo is refused | — |
 | Photo check: fingerprint | SHA-256 of the reduced picture, kept in the ledger; identical photos and photos already paid for are refused | Detection of edited or generated photos |
-| Photo check: water line | Read by a vision model when the page is online and a key is typed in the notes view | Offline, the six test cases carry the team's own reading by eye; any other photo goes to human review |
+| Photo check: water line | — | Not read from the picture: the six test cases carry the team's own reading by eye, and any other photo goes to human review |
 | Photo check: plate and place | — | Two switches on the check screen |
 | Insurer's event desk | The engine's decisions on the test policies | Portfolio counts are estimates from the pricing assumptions |
-| District view | Thresholds and price bands proposed in the analysis | A rainfall reading per district (needs the radar) |
+| District view | Thresholds and price bands proposed in the analysis, drawn at their longitude and latitude to one scale | A rainfall reading per district (needs the radar); no coastline or boundary is drawn |
 | Bank transfer | — | Not built; the page shows the payment order only |
 
-The online reading has been checked only against an answer given inside `tools/flow_check.py`. It has
-not been run against the real service yet, so no agreement figure exists. The notes view counts
-agreement on the six test photos once a key is supplied. That count is not an accuracy.
+The page asks nothing of the network: it has no online part.
 
 ## State on 1 December 2026
 
@@ -88,7 +93,9 @@ tests, the data file, the design, the rainfall replay with the ledger check, the
 the replay, the photo check, the insurer's event desk, the district view and the partner checkout.
 The commit history carries the dates.
 
-Work done during the three days is listed in `BUILT_AT_EVENT.md`.
+Work done during the three days is listed in `BUILT_AT_EVENT.md`. On 3 December the play button was made to
+carry the journey in every view, the district view was redrawn, the partner view was extended, and the
+online water-line reading was taken out.
 `BUILD_PLAN.md` says what is planned for those days.
 
 ## Numbers

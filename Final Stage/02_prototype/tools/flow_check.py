@@ -1,12 +1,12 @@
-"""flow_check.py - walks the driver's flow and the three other views of the packed app, and checks every outcome.
+"""flow_check.py - walks the driver's flow and the other views of the packed app, and checks every outcome.
 
     python -I tools/flow_check.py            (add  --measure  to print the sharpness of every test photo)
 
-Part 1 runs with the network off: purchase, alert, photos, check, payout, refusals, ledger, desk, districts, checkout.
-Part 2 answers the vision service from inside this script (nothing leaves the machine) to check the online reading.
-Exit code 1 if any check fails, if the page writes an error, or if part 1 asks for anything from the network.
+Everything runs with the network off: purchase, alert, photos, check, payout, refusals, ledger, desk, districts,
+checkout, and then the play button in each view, which must carry the whole journey by itself.
+Exit code 1 if any check fails, if the page writes an error, or if the page asks for anything from the network.
 """
-import json, sys
+import sys
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 
@@ -49,7 +49,6 @@ window.T = {
 """
 
 with sync_playwright() as p:
-    # ------------------------------------------------------------------ part 1: no network
     browser = p.chromium.launch(channel="chrome", headless=True)
     ctx = browser.new_context(viewport={"width": 1600, "height": 900}, offline=True)
     page = ctx.new_page()
@@ -146,10 +145,12 @@ with sync_playwright() as p:
 
     # the regulator's districts
     page.evaluate("WadqApp.show('regulator'); WadqApp.seek(WadqApp.replay().trigIndex)")
-    line = page.inner_text("#view-regulator .districts p.note")
     over = page.evaluate("document.querySelectorAll('#view-regulator .districts tr.hit').length")
+    rings = page.evaluate("document.querySelectorAll('#view-regulator .map svg circle[stroke=\"#d6336c\"]').length")
     want = page.evaluate("(() => { const r = WadqApp.current().roll; return WADQ_DATA.districts.filter(d => r >= d.threshold).length; })()")
-    ok("districts: 25 listed, and those past their threshold are marked", page.evaluate("document.querySelectorAll('#view-regulator .districts tbody tr').length") == 25 and over == want and over > 0, line)
+    ok("districts: 25 listed and drawn, and those past their threshold are marked in the list and on the map",
+       page.evaluate("document.querySelectorAll('#view-regulator .districts tbody tr').length") == 25 and page.evaluate("document.querySelectorAll('#view-regulator .map svg g[data-district]').length") == 25
+       and over == want == rings and over > 0, f"{over} of 25 past their threshold at the trigger hour")
 
     # the partner's checkout
     page.evaluate("T.start('JED-2022'); WadqApp.show('partner')")
@@ -161,60 +162,56 @@ with sync_playwright() as p:
     ok("partner tab: only the checkout, no proposed API left", "/v1/" not in page.inner_text("#view-partner") and page.evaluate("document.querySelectorAll('#view-partner pre, #view-partner .endpoint').length") == 0)
     page.evaluate("WadqApp.show('stage')")
     ok("the phone follows the purchase made at the partner's page", page.evaluate("T.screen()") == "home")
-    offline_problems = list(problems)
-    ctx.close(); browser.close()
+    # ------------------------------------------------------------------ the play button carries the journey, in every view
+    scr = lambda v: page.evaluate(f"document.querySelector('#view-{v} .screen').getAttribute('data-screen')")
+    ended = "!WadqApp.state.playing && !WadqApp.state.auto && WadqApp.state.i === WadqApp.replay().n - 1"
+    page.evaluate("T.start('JED-2022'); WadqApp.show('driver'); WadqApp.state.speed = 1")
+    page.click("#view-driver [data-role=play]"); page.wait_for_function("WadqApp.state.playing", timeout=15000)
+    ok("driver view: play with no cover adds the cover first, and the phone shows it", scr("driver") == "home" and page.evaluate("T.ledger().types") == ["policy"])
+    page.evaluate("WadqApp.state.speed = 12")
+    page.wait_for_function("!WadqApp.state.playing && WadqApp.state.i === WadqApp.replay().trigIndex", timeout=30000)
+    ok("driver view: the replay stops on the alert, and the step list marks the alert",
+       scr("driver") == "alert" and page.get_attribute("#view-driver .jstep.on", "data-step") == "2" and "تشغيل" in page.inner_text("#view-driver [data-role=hint]"))
+    page.click("#view-driver [data-role=play]"); page.wait_for_function("WadqApp.current().driver.paid", timeout=30000)
+    paid = page.evaluate("T.mine()")
+    ok("driver view: a second press sends two test photos, and the engine pays SAR 5,000",
+       scr("driver") == "paid" and paid["payout"] == 5000 and paid["tier"] == 2 and "5,000" in page.inner_text("#view-driver .jstep.on"))
+    page.wait_for_function(ended, timeout=60000); page.click("#view-driver [data-role=play]"); page.wait_for_timeout(600); page.wait_for_function(ended, timeout=60000)
+    led = page.evaluate("T.ledger()")
+    ok("a second run of the same storm shows the same journey and sends no second claim",
+       page.evaluate("WadqApp.state.drivers['JED-2022'].claims.length") == 1 and led["ok"] and len(led["types"]) == 8)
 
-    # ------------------------------------------------------------------ part 2: the online reading, answered here
-    browser = p.chromium.launch(channel="chrome", headless=True, args=["--host-resolver-rules=MAP * 127.0.0.1"])     # nothing can reach a real host
-    ctx = browser.new_context(viewport={"width": 1600, "height": 900})
-    page = ctx.new_page(); seen = []
-    page.on("pageerror", lambda e: problems.append(f"online: page error: {e}"))
-    answer = {"mode": "ok", "line": "above_air_intake"}
+    page.evaluate("T.start('JED-2022'); WadqApp.show('insurer'); WadqApp.state.speed = 12")
+    page.click("#view-insurer [data-role=play]"); page.wait_for_function(ended, timeout=60000)
+    got = page.evaluate("WadqApp.current().steps.filter(x => x.result).map(x => [x.result.policy_id, x.result.decision, x.result.payout])")
+    ok("insurer view: one press runs the whole storm, and the driver's photos arrive two hours after the alert",
+       got == [["DEMO-001", "approved", 5000], ["DEMO-002", "approved", 1500], ["DEMO-003", "rejected", 0]]
+       and page.evaluate("WadqApp.state.drivers['JED-2022'].claims[0].at === WadqApp.replay().timeAt(WadqApp.replay().trigIndex + 2)") and "DEMO-001" in page.inner_text("#view-insurer"))
 
-    def service(route):
-        req = route.request
-        cors = {"access-control-allow-origin": "*", "access-control-allow-headers": "*", "access-control-allow-methods": "POST, OPTIONS"}
-        if req.method == "OPTIONS":
-            return route.fulfill(status=204, headers=cors)
-        seen.append({"headers": req.headers, "body": json.loads(req.post_data)})
-        if answer["mode"] == "fail":
-            return route.fulfill(status=529, headers=cors, content_type="application/json", body=json.dumps({"type": "error", "error": {"type": "overloaded_error", "message": "Overloaded"}}))
-        reply = {"vehicle_visible": True, "water_line": answer["line"], "reason": "الماء يغطي غطاء المحرك والنوافذ ظاهرة."}
-        body = {"id": "msg_test", "type": "message", "role": "assistant", "model": "claude-opus-5-5", "stop_reason": "end_turn",
-                "content": [{"type": "thinking", "thinking": "", "signature": "x"}, {"type": "text", "text": json.dumps(reply, ensure_ascii=False)}], "usage": {"input_tokens": 1, "output_tokens": 1}}
-        route.fulfill(status=200, headers=cors, content_type="application/json", body=json.dumps(body, ensure_ascii=False))
+    page.evaluate("T.start('JED-2022'); WadqApp.show('regulator')")
+    rows = lambda: page.evaluate("document.querySelectorAll('#view-regulator .ledger tbody tr').length")
+    empty = rows(); page.click("#view-regulator [data-role=play]"); page.wait_for_function(ended, timeout=60000)
+    page.click("#view-regulator .controls .btn:has-text('تحقق من السجل')")
+    ok("regulator view: the ledger is empty at the first hour, fills with the replay, and verifies at the end",
+       empty == 0 and rows() == 8 and "السجل سليم" in page.inner_text("#view-regulator .verdict") and "ملم" in page.inner_text("#view-regulator tr[data-city=Jeddah]"))
 
-    page.route("https://api.anthropic.com/**", service)
-    page.goto(PAGE); page.wait_for_function("window.WadqApp"); page.evaluate(JS_HELPERS)
-    page.evaluate("WadqApp.show('about')"); page.fill("#view-about input.key", "test-key-not-real"); page.click("#view-about .btn.primary")
-    ok("the key is taken from the notes view and the field is cleared", page.evaluate("WadqPhoto.hasKey()") and page.input_value("#view-about input.key") == "")
-    page.evaluate("WadqApp.show('stage'); T.start('JED-2022'); T.buy(); WadqApp.seek(T.trig() + 2)")
-    m = page.evaluate("T.claim('sill')"); r = page.evaluate("T.mine()")
-    ok("online: the model's reading sets the tier", m["reading"] == "model" and m["tier"] == 2 and r["payout"] == 5000 and len(seen) == 1, str(m["reason"]))
-    if seen:
-        h, bdy = seen[0]["headers"], seen[0]["body"]; blocks = bdy["messages"][0]["content"]
-        ok("online: the request has the expected shape",
-           h.get("anthropic-version") == "2026-10-21" and h.get("anthropic-dangerous-direct-browser-access") == "true" and h.get("x-api-key") == "test-key-not-real"
-           and bdy["model"] == "claude-opus-5-5" and bdy["output_config"]["format"]["type"] == "json_schema" and bdy["fallbacks"] == "default"
-           and blocks[0]["type"] == "image" and blocks[0]["source"]["media_type"] == "image/jpeg" and len(blocks[0]["source"]["data"]) > 1000 and blocks[1]["type"] == "text",
-           f"image of {len(blocks[0]['source']['data']) * 3 // 4 // 1024} KB sent")
-    answer["line"] = "unclear"
-    page.evaluate("T.start('JED-2022'); T.buy(); WadqApp.seek(T.trig() + 2)")
-    u = page.evaluate("T.claim('roof')"); r = page.evaluate("T.mine()")
-    ok("online: an unclear reading goes to human review, not to the prepared answer", u["reading"] == "model" and u["tier"] == "review" and r["decision"] == "rejected")
-    answer["mode"] = "fail"
-    page.evaluate("T.start('JED-2022'); T.buy(); WadqApp.seek(T.trig() + 2)")
-    f = page.evaluate("T.claim('roof')"); r = page.evaluate("T.mine()")
-    ok("online: when the service fails the app says so and falls back", f["reading"] == "prepared" and f["modelError"] and r["payout"] == 10000, str(f["modelError"]))
-    answer.update(mode="ok", line="above_door_sill"); n0 = len(seen)
-    page.evaluate("WadqApp.show('about')"); page.click("#view-about [data-role=read-all]")
-    page.wait_for_function("document.querySelector('#view-about').innerText.includes('لا قياس دقة')", timeout=30000)
-    ok("online: the six test photos are read one by one and counted", len(seen) - n0 == 6 and "في 1 من 6" in page.inner_text("#view-about"))
-    ok("the key is nowhere in the page or its storage", page.evaluate("!document.documentElement.outerHTML.includes('test-key-not-real') && !JSON.stringify(Object.assign({}, localStorage, sessionStorage)).includes('test-key')"))
+    page.evaluate("T.start('JED-2009'); WadqApp.show('partner')")                       # JED-2022 keeps its paid claim: the bonnet photos are used
+    page.click("#view-partner [data-role=play]"); page.wait_for_function(ended, timeout=60000)
+    ok("partner view: play ticks the add-on and pays, and the list of the policy sold ends on the payout",
+       "صدر الملحق" in page.inner_text("#view-partner .receipt") and page.get_attribute("#view-partner .jstep.on", "data-step") == "4" and "1,500" in page.inner_text("#view-partner .jstep.on"))
+    ok("in a second storm the play button sends other test photos, since the first pair has already earned a payout",
+       page.evaluate("WadqApp.state.drivers['JED-2009'].claims.map(c => [c.caseId, c.approved])") == [["sill", True]])
+
+    page.evaluate("T.start('JED-2011'); WadqApp.show('driver')")
+    page.click("#view-driver [data-role=play]"); page.wait_for_function(ended, timeout=60000)
+    ok("the storm the index missed: play adds the cover and runs to the end with no alert",
+       scr("driver") == "home" and page.evaluate("T.ledger().types") == ["policy"] and "انتهت" in page.inner_text("#view-driver [data-role=hint]"))
+    ok("no key field and no online reading are left in the page",
+       page.evaluate("document.querySelectorAll('input[type=password], input.key').length === 0 && !('readWaterLine' in WadqPhoto) && !document.documentElement.outerHTML.includes('x-api-key')"))
     ctx.close(); browser.close()
 
 for line in problems:
     print("PROBLEM", line)
 failed = [r for r in results if not r[1]]
-print(f"\n{len(results) - len(failed)} of {len(results)} checks passed; page problems: {len(problems)} (of which with the network off: {len(offline_problems)})")
+print(f"\n{len(results) - len(failed)} of {len(results)} checks passed; page problems: {len(problems)}")
 sys.exit(1 if failed or problems else 0)

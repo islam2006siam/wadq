@@ -8,11 +8,11 @@ window.WadqChart = (function () {
 
   function niceStep(max) { var s = [5, 10, 20, 25, 50, 100]; for (var i = 0; i < s.length; i++) if (max / s[i] <= 6) return s[i]; return 200; }
 
-  /** rain(container, replay, { from: first hour index shown }) -> { update(i) } */
+  /** rain(container, replay, { from: first hour index shown, compact: a lower chart }) -> { update(i) } */
   function rain(container, rp, opts) {
     var from = (opts && opts.from) || 0, to = rp.n - 1, id = 'wc' + (++uid);
     var narrow = window.innerWidth < 700;
-    var Wd = narrow ? 520 : 900, Hd = narrow ? 300 : 290, m = { l: 14, r: 40, t: 26, b: 32 }, pw = Wd - m.l - m.r, ph = Hd - m.t - m.b;
+    var Wd = narrow ? 520 : 900, Hd = narrow ? 300 : (opts && opts.compact) ? 210 : 290, m = { l: 14, r: 40, t: 26, b: 32 }, pw = Wd - m.l - m.r, ph = Hd - m.t - m.b;
     var ymax = Math.max(rp.threshold * 1.35, rp.peak * 1.12), step = niceStep(ymax);
     var x = function (i) { return m.l + pw - ((i - from) / (to - from)) * pw; };          // time runs right to left, as the page reads
     var y = function (v) { return m.t + ph - (v / ymax) * ph; };

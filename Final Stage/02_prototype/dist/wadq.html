@@ -221,20 +221,52 @@ span.step { cursor: default; }
 .btn.small { font-size: 12.5px; padding: 5px 12px; }
 .btn.wide { width: 100%; }
 .btn[disabled] { opacity: .5; cursor: default; }
-.stepcard.on { border-color: var(--blue); box-shadow: 0 0 0 2px var(--blue-100), var(--shadow); }
+/* ---- the event bar and its hint, the journey list ---- */
+.eventbar { display: grid; gap: 10px; }
+.hint { font-size: 13px; color: var(--blue-900); background: var(--blue-50); border-radius: 8px; padding: 6px 12px; min-height: 33px; }
+.card.sticky { position: sticky; top: 62px; z-index: 10; }
+.journey { display: grid; gap: 8px; }
+.jstep { display: grid; grid-template-columns: 30px minmax(0, 1fr) minmax(150px, auto); gap: 12px; align-items: center; padding: 9px 12px; border: 1px solid var(--line); border-radius: 12px; background: #fff; transition: border-color .2s, box-shadow .2s; }
+.jstep .jn { width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; font-weight: 600; font-size: 13px; background: var(--line-2); color: var(--ink-2); }
+.jstep .jtext b { font-size: 14.5px; font-weight: 600; }
+.jstep .jtext p { font-size: 13px; color: var(--ink-2); line-height: 1.55; }
+.jstep .jstate { display: grid; gap: 2px; justify-items: end; text-align: end; }
+.jstep.done .jn { background: var(--green); color: #fff; }
+.jstep.on { border-color: var(--blue); box-shadow: 0 0 0 2px var(--blue-100); }
+.jstep.on .jn { background: var(--blue); color: #fff; }
+.tile.role .v { font-size: 20px; }
+.tile.role .s { font-size: 13px; color: var(--ink-2); line-height: 1.6; margin-top: 2px; }
+.tile.role.me { border-color: var(--blue); background: var(--blue-50); }
+.bars .b.now { outline: 2px solid var(--ink); outline-offset: 1px; }
 /* ---- the insurer's desk, the districts, the partner's checkout, the notes ---- */
 h4.sub { font-size: 14px; font-weight: 600; margin-bottom: 6px; }
 .feed .item.policy { background: var(--blue-50); }
-.districts { display: grid; grid-template-columns: 250px minmax(0, 1fr); gap: 18px; align-items: start; }
-.map { background: var(--line-2); border-radius: var(--radius-sm); padding: 6px; }
+.districts { display: grid; grid-template-columns: 440px minmax(0, 1fr); gap: 18px; align-items: start; }
+.map { position: relative; direction: ltr; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
 .map svg { display: block; width: 100%; height: auto; }
+.map svg g:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+.maptip { position: absolute; z-index: 5; pointer-events: none; direction: rtl; min-width: 208px; background: var(--ink); color: #fff; border-radius: 10px; padding: 9px 12px; font-size: 12.5px; line-height: 1.5; box-shadow: 0 8px 24px rgba(11, 31, 58, .28); }
+.maptip h5 { margin: 0 0 4px; font-size: 14px; font-weight: 600; }
+.maptip div { display: flex; flex-direction: row-reverse; justify-content: space-between; gap: 14px; }
+.maptip div b { font-weight: 600; white-space: nowrap; }
+.maptip div span { color: #b9c6d8; }
+.districts .scroll { max-height: 640px; }
+.dmeter { display: grid; grid-template-columns: minmax(70px, 1fr) 40px 46px; gap: 8px; align-items: center; }
+.dmeter .gauge { margin-top: 0; }
+.dmeter .num { text-align: end; font-weight: 600; }
+table.t tr[tabindex] { cursor: default; outline: none; }
+table.t tr.focus td, table.t tr.now td { background: var(--blue-50); }
+table.t tr.hit.focus td { background: #f9dde7; }
+td.live .gauge { margin-top: 4px; max-width: 180px; }
+.tile.flat { box-shadow: none; background: var(--line-2); border-color: transparent; }
+.tile.flat .v { font-size: 22px; }
 .scroll { max-height: 396px; overflow: auto; border: 1px solid var(--line); border-radius: var(--radius-sm); }
 .scroll table.t th { position: sticky; top: 0; background: #fff; }
 table.t tr.hit td { background: var(--pink-50); }
 table.t a { color: var(--blue-700); }
 .band { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-inline-end: 6px; vertical-align: middle; }
-.band.ring { background: transparent; border: 1.5px solid var(--ink); }
-.band.core { background: var(--ink); width: 7px; height: 7px; }
+.band.ring { background: var(--blue); border: 2px solid var(--ink); }
+.band.arc { background: transparent; border: 2.5px solid var(--blue); border-inline-start-color: var(--blue-100); }
 .checkout { border: 1px solid var(--line); border-radius: var(--radius); padding: 16px; display: grid; gap: 10px; background: #fff; align-content: start; }
 .receipt { border: 1px solid var(--line); border-radius: var(--radius); padding: 16px; display: grid; gap: 10px; background: #fff; align-content: start; font-size: 14px; }
 .co-head { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; border-bottom: 1px solid var(--line); padding-bottom: 8px; }
@@ -243,7 +275,6 @@ table.t a { color: var(--blue-700); }
 .co-addon.on { border-color: var(--blue); background: var(--blue-50); }
 .co-addon input { width: 20px; height: 20px; accent-color: var(--blue); }
 .co-done { display: flex; gap: 10px; align-items: center; font-size: 13.5px; flex-wrap: wrap; }
-input.key { border: 1px solid var(--line); border-radius: 10px; padding: 7px 10px; min-width: 240px; direction: ltr; background: #fff; }
 .nw { white-space: nowrap; }
 img.mini { width: 64px; height: 48px; object-fit: cover; border-radius: 6px; display: block; }
 
@@ -253,7 +284,7 @@ img.mini { width: 64px; height: 48px; object-fit: cover; border-radius: 6px; dis
   .g4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .g3 { grid-template-columns: 1fr; }
   .districts { grid-template-columns: 1fr; }
-  .map { max-width: 260px; margin: 0 auto; }
+  .map { max-width: 420px; width: 100%; margin: 0 auto; }
 }
 @media (max-width: 640px) {
   .top { padding: 8px 12px; gap: 10px; }
@@ -264,6 +295,9 @@ img.mini { width: 64px; height: 48px; object-fit: cover; border-radius: 6px; dis
   .screen { border-radius: 18px; border: 1px solid var(--line); min-height: 640px; }
   .status { display: none; }
   .clock { min-width: 0; text-align: start; }
+  .card.sticky { position: static; }
+  .jstep { grid-template-columns: 30px minmax(0, 1fr); }
+  .jstep .jstate { grid-column: 2; justify-items: start; text-align: start; }
 }
 
 </style>
@@ -734,11 +768,11 @@ window.WadqChart = (function () {
 
   function niceStep(max) { var s = [5, 10, 20, 25, 50, 100]; for (var i = 0; i < s.length; i++) if (max / s[i] <= 6) return s[i]; return 200; }
 
-  /** rain(container, replay, { from: first hour index shown }) -> { update(i) } */
+  /** rain(container, replay, { from: first hour index shown, compact: a lower chart }) -> { update(i) } */
   function rain(container, rp, opts) {
     var from = (opts && opts.from) || 0, to = rp.n - 1, id = 'wc' + (++uid);
     var narrow = window.innerWidth < 700;
-    var Wd = narrow ? 520 : 900, Hd = narrow ? 300 : 290, m = { l: 14, r: 40, t: 26, b: 32 }, pw = Wd - m.l - m.r, ph = Hd - m.t - m.b;
+    var Wd = narrow ? 520 : 900, Hd = narrow ? 300 : (opts && opts.compact) ? 210 : 290, m = { l: 14, r: 40, t: 26, b: 32 }, pw = Wd - m.l - m.r, ph = Hd - m.t - m.b;
     var ymax = Math.max(rp.threshold * 1.35, rp.peak * 1.12), step = niceStep(ymax);
     var x = function (i) { return m.l + pw - ((i - from) / (to - from)) * pw; };          // time runs right to left, as the page reads
     var y = function (v) { return m.t + ph - (v / ymax) * ph; };
@@ -816,11 +850,11 @@ window.WADQ_PHOTOS = [{"id": "sill", "ar": "ماء عند عتبة الباب", 
  *   - the quality gate: sharpness and brightness are measured from the pixels, in the browser, and a photo
  *     that is too blurred, too dark or too bright is refused;
  *   - the fingerprint: a SHA-256 of the reduced picture, written to the ledger with the decision and used
- *     to refuse two identical photos, or a photo already used in an earlier confirmation;
- *   - the water-line reading by a vision model, when the page is online and a key was typed in the notes view.
+ *     to refuse two identical photos, or a photo already used in an earlier confirmation.
  * What is prepared or simulated, and labelled so on screen:
- *   - without a model, the water line of the six test cases is the team's own reading (photos.json);
- *   - a photo that is not one of the test photos has no reading offline and goes to human review;
+ *   - the water line of the six test cases is the team's own reading by eye (photos.json); reading it from the
+ *     picture automatically is not built;
+ *   - a photo that is not one of the test photos has no reading and goes to human review;
  *   - plate match and place are switches on the check screen.
  */
 window.WadqPhoto = (function () {
@@ -902,54 +936,7 @@ window.WadqPhoto = (function () {
     });
   }
 
-  // ---------------------------------------------------------------- the water line, read by a vision model
-  // Plain fetch, no SDK: the app is one page with no build step for packages and must open from disk.
-  // The key is typed in the notes view and kept in memory only: it is never written to the page, the repository or the browser's storage.
-  var MODEL = 'claude-opus-5-5', API = 'https://api.anthropic.com/v1/messages', key = null;
-  var LINES = { below_door_sill: null, above_door_sill: 1, above_air_intake: 2, submerged_or_swept: 3 };
-  var QUESTION = [
-    'This photo was sent by a driver after a flood, to confirm damage to a car. Read the water line on the vehicle the photo is about (the nearest or most central one) and answer with one of these values for water_line:',
-    '- below_door_sill: standing water is below the bottom edge of the doors.',
-    '- above_door_sill: the water is above the bottom edge of the doors but below the engine air intake (about the top of the front grille and the headlights).',
-    '- above_air_intake: the water is at or above the engine air intake, so the bonnet is reached or covered, but most of the windows are still above water.',
-    '- submerged_or_swept: the vehicle is fully or almost fully under water (only the roof or the upper cabin shows), or the flood swept it away, overturned it or threw it off the road.',
-    '- unclear: no vehicle is visible, or the water line cannot be judged from this photo.',
-    'Judge only what is visible. If you are not confident, answer unclear: an unclear answer goes to a human reviewer. Give the reason in one short sentence, written in Arabic.'
-  ].join('\n');
-  var FORMAT = { type: 'json_schema', schema: { type: 'object', additionalProperties: false, required: ['vehicle_visible', 'water_line', 'reason'],
-    properties: { vehicle_visible: { type: 'boolean' }, water_line: { type: 'string', enum: Object.keys(LINES).concat(['unclear']) }, reason: { type: 'string' } } } };
-
-  function setKey(k) { key = k ? String(k).trim() : null; }
-  function hasKey() { return !!key; }
-  function canRead() { return !!key && navigator.onLine !== false; }
-  /** Asks the model for the water line of one photo. Resolves to { tier, water_line, reason, model }; tier is undefined when a person must decide. */
-  function readWaterLine(src) {
-    if (!key) return Promise.reject(new Error('لا يوجد مفتاح لنموذج الرؤية'));
-    var m = /^data:(image\/[a-z+]+);base64,(.*)$/.exec(src);
-    if (!m) return Promise.reject(new Error('صيغة الصورة غير مدعومة'));
-    return fetch(API, { method: 'POST',
-      headers: { 'content-type': 'application/json', 'x-api-key': key, 'anthropic-version': '2026-10-21', 'anthropic-beta': 'server-side-fallback-2026-07-01',
-                 'anthropic-dangerous-direct-browser-access': 'true' },
-      body: JSON.stringify({ model: MODEL, max_tokens: 16000, fallbacks: 'default', output_config: { effort: 'medium', format: FORMAT },
-        messages: [{ role: 'user', content: [{ type: 'image', source: { type: 'base64', media_type: m[1], data: m[2] } }, { type: 'text', text: QUESTION }] }] }) })
-      .then(function (res) {
-        return res.json().then(function (body) {
-          if (!res.ok) {
-            var why = body && body.error && body.error.message ? body.error.message : '';
-            throw new Error(res.status === 401 ? 'المفتاح غير مقبول' : res.status === 429 ? 'تجاوز حد الطلبات، حاول بعد قليل' : 'خطأ ' + res.status + (why ? ': ' + why : ''));
-          }
-          if (body.stop_reason === 'refusal') throw new Error('امتنع النموذج عن قراءة الصورة');
-          if (body.stop_reason === 'max_tokens') throw new Error('انقطع ردّ النموذج');
-          var text = (body.content || []).filter(function (b) { return b.type === 'text'; })[0];
-          if (!text) throw new Error('ردّ النموذج بلا نص');
-          var a = JSON.parse(text.text), read = Object.prototype.hasOwnProperty.call(LINES, a.water_line) && a.vehicle_visible;
-          return { tier: read ? LINES[a.water_line] : undefined, water_line: a.water_line, reason: a.reason, model: body.model || MODEL };
-        });
-      });
-  }
-
-  return { PHOTOS: PHOTOS, LIMITS: LIMITS, check: check, measure: measure, loadImage: loadImage, fileToDataURL: fileToDataURL, reduced: reduced, blurred: blurred,
-           setKey: setKey, hasKey: hasKey, canRead: canRead, readWaterLine: readWaterLine, MODEL: MODEL };
+  return { PHOTOS: PHOTOS, LIMITS: LIMITS, check: check, measure: measure, loadImage: loadImage, fileToDataURL: fileToDataURL, reduced: reduced, blurred: blurred };
 })();
 
 /* ---- screens.js ---- */
@@ -1053,14 +1040,13 @@ window.WadqScreens = (function () {
     check: function (s) {
       var f = s.flow, R = f.result;
       if (f.checking || !R) {
-        return [bar('فحص الصورتين', 'آلي'), el('div.app-body', null, el('div.p-card.busy', null, f.error ? 'تعذّر الفحص: ' + f.error : (P.canRead() ? 'يجري الفحص وقراءة خط الماء…' : 'يجري الفحص…'))),
+        return [bar('فحص الصورتين', 'آلي'), el('div.app-body', null, el('div.p-card.busy', null, f.error ? 'تعذّر الفحص: ' + f.error : 'يجري الفحص…')),
                 el('div.app-foot', null, cta('ghost', 'أعد التصوير', s.act.retake))];
       }
       var hours = Math.round((s.time - s.trigger.trigger_time) / W.HOUR), inTime = s.time <= s.deadline;
       var line, lineState = 'ok', tierBox;
-      if (R.reading === 'model') line = 'قراءة نموذج الرؤية';
-      else if (R.reading === 'prepared') line = 'قراءة معدّة لصور الاختبار';
-      else { line = 'لا قراءة دون اتصال'; lineState = 'wait'; }
+      if (R.reading === 'prepared') line = 'قراءة معدّة لصور الاختبار';
+      else { line = 'لا قراءة لهذه الصورة'; lineState = 'wait'; }
       if (R.tier === undefined) { tierBox = el('div.p-card.warn', null, 'لم يُقرأ خط الماء: يُحال الطلب إلى مراجعة بشرية.'); lineState = 'wait'; }
       else if (R.tier === null) tierBox = el('div.p-card.warn', null, 'خط الماء تحت عتبة الباب: لا شريحة تُصرف.');
       else tierBox = el('div.p-card', null, el('h4', { style: 'margin-bottom:8px' }, 'الشريحة من الصورة'), tiers(R.tier));
@@ -1076,8 +1062,6 @@ window.WadqScreens = (function () {
             check(f.place ? 'sim' : 'bad', 'موقع الصورة داخل منطقة الحدث', 'محاكاة · اضغط للتبديل', function () { s.act.setSwitch('place'); }),
             check(lineState, 'خط الماء', line))),
           R.quality_ok ? null : el('div.p-card.warn', null, R.reasons.join(' · ')),
-          R.modelError ? el('div.note', null, 'تعذّرت قراءة النموذج (' + R.modelError + ')، فاستُعملت القراءة البديلة.') : null,
-          R.reason ? el('div.note', null, 'النموذج: ' + R.reason) : null,
           blocked ? null : tierBox,
           el('div.note', null, 'الشريحة يحددها خط الماء الظاهر على المركبة، لا وصف العميل.')),
         el('div.app-foot', null, cta('', blocked ? 'أعد التصوير للمتابعة' : 'تأكيد وإرسال', blocked ? s.act.retake : s.act.submit), blocked ? null : cta('ghost', 'أعد التصوير', s.act.retake))];
@@ -1129,18 +1113,208 @@ window.WadqScreens = (function () {
   return { render: render, LIST: LIST, STEP_OF: STEP_OF };
 })();
 
+/* ---- districts.js ---- */
+/* districts.js — the regulator's district view: a map of Jeddah's districts beside a list of meters.
+ *
+ * Each district has its own proposed threshold and price band. The reading is the city's: the free index gives
+ * one reading for the whole city, so every district is measured against the same number until the radar is connected.
+ * Positions are longitude and latitude drawn to scale (a degree of longitude is shortened by the cosine of the
+ * latitude). It is a plot of positions, not a survey map: no coastline or boundary is drawn.
+ *
+ * What each mark says:
+ *   fill of the dot      price band, three steps of one blue (light to dark);
+ *   dark outline         the district was flooded in 2009 or 2011;
+ *   ring around the dot  the city's reading as a share of the district's threshold; it turns pink at 100%.
+ */
+window.WadqDistricts = (function () {
+  'use strict';
+  var U = window.WadqUI, el = U.el, svg = U.svg;
+  var BAND = { low: { ar: 'منخفضة', color: '#7fb2ec' }, medium: { ar: 'متوسطة', color: '#2a78d6' }, high: { ar: 'مرتفعة', color: '#123f7a' } };
+  var C = { ink: '#0b1f3a', ink2: '#33455d', muted: '#66768a', grid: '#e2e8f0', surface: '#f7f9fc', blue: '#2a78d6', track: '#d8e7fa', pink: '#d6336c', sea: '#d8e7fa' };
+  var KM_PER_DEG = 111.19, R_DOT = 7.5, R_RING = 12, RING = 2 * Math.PI * R_RING;
+
+  function floodYear(d) { return d.flood09 ? '2009' : d.flood11 ? '2011' : null; }
+
+  /** card(districts, cityThreshold) -> { node, update(roll or null, cityAr) }.  roll is null when the storm on screen is not in Jeddah. */
+  function build(list, cityThreshold) {
+    var lats = list.map(function (d) { return d.lat; }), lons = list.map(function (d) { return d.lon; });
+    var la0 = Math.min.apply(null, lats), la1 = Math.max.apply(null, lats), lo0 = Math.min.apply(null, lons), lo1 = Math.max.apply(null, lons);
+    var thr = list.map(function (d) { return d.threshold; }), thrMin = Math.min.apply(null, thr), thrMax = Math.max.apply(null, thr);
+    var flooded = list.filter(floodYear).length;
+    var pad = { l: 66, r: 66, t: 52, b: 46 }, PH = 552, K = PH / (la1 - la0), shrink = Math.cos((la0 + la1) / 2 * Math.PI / 180);
+    var PW = (lo1 - lo0) * shrink * K, Wd = Math.round(PW + pad.l + pad.r), Hd = PH + pad.t + pad.b;
+    function x(lon) { return pad.l + (lon - lo0) * shrink * K; }
+    function y(lat) { return pad.t + (la1 - lat) * K; }
+
+    var root = svg('svg', { viewBox: '0 0 ' + Wd + ' ' + Hd, role: 'img', 'aria-label': 'أحياء جدة: العتبة المقترحة وفئة السعر وقراءة المطر', 'font-family': 'inherit' });
+    root.appendChild(svg('defs', {}, [svg('linearGradient', { id: 'wd-sea', x1: 0, x2: 1, y1: 0, y2: 0 },
+      [svg('stop', { offset: 0, 'stop-color': C.sea, 'stop-opacity': .9 }), svg('stop', { offset: 1, 'stop-color': C.sea, 'stop-opacity': 0 })])]));
+    root.appendChild(svg('rect', { x: 0, y: 0, width: Wd, height: Hd, rx: 12, fill: C.surface }));
+    root.appendChild(svg('rect', { x: 0, y: 0, width: 54, height: Hd, rx: 12, fill: 'url(#wd-sea)' }));
+    root.appendChild(svg('text', { x: 15, y: pad.t + PH / 2, transform: 'rotate(-90 15 ' + (pad.t + PH / 2) + ')', 'text-anchor': 'middle', 'font-size': 11.5, 'font-weight': 500, fill: '#5b7fae' }, ['البحر الأحمر غرباً']));
+
+    // lines of latitude and longitude, every tenth of a degree
+    var v;
+    for (v = Math.ceil(la0 * 10) / 10; v <= la1 + 1e-9; v = Math.round((v + 0.1) * 10) / 10) {
+      root.appendChild(svg('line', { x1: pad.l - 30, x2: Wd - 14, y1: y(v), y2: y(v), stroke: C.grid, 'stroke-width': 1 }));
+      root.appendChild(svg('text', { x: Wd - 14, y: y(v) - 4, 'text-anchor': 'end', 'font-size': 10, fill: C.muted }, [v.toFixed(1) + '°']));
+    }
+    for (v = Math.ceil(lo0 * 10) / 10; v <= lo1 + 1e-9; v = Math.round((v + 0.1) * 10) / 10) {
+      root.appendChild(svg('line', { x1: x(v), x2: x(v), y1: 10, y2: Hd - 28, stroke: C.grid, 'stroke-width': 1 }));
+      root.appendChild(svg('text', { x: x(v) + 4, y: 20, 'text-anchor': 'start', 'font-size': 10, fill: C.muted }, [v.toFixed(1) + '°']));
+    }
+    // north, and a scale bar of five kilometres
+    root.appendChild(svg('path', { d: 'M' + (Wd - 26) + ' 30 l5 -14 l5 14 l-5 -4z', fill: C.ink2 }));
+    root.appendChild(svg('text', { x: Wd - 21, y: 43, 'text-anchor': 'middle', 'font-size': 10.5, 'font-weight': 600, fill: C.ink2 }, ['شمال']));
+    var bar = 5 / KM_PER_DEG * K, bx = pad.l - 30, by = Hd - 14;
+    root.appendChild(svg('path', { d: 'M' + bx + ' ' + (by - 5) + 'v5h' + bar.toFixed(1) + 'v-5', fill: 'none', stroke: C.ink2, 'stroke-width': 1.2 }));
+    root.appendChild(svg('text', { x: bx + bar + 6, y: by, 'text-anchor': 'end', direction: 'rtl', 'font-size': 10.5, fill: C.ink2 }, ['5 كم']));
+
+    // labels: a name beside every dot that has room for it, tried on four sides; the rest show on hover and in the list
+    var measure = document.createElement('canvas').getContext('2d'); measure.font = '500 11.5px "IBM Plex Sans Arabic", "Segoe UI", sans-serif';
+    var taken = list.map(function (d) { return [x(d.lon) - 14, y(d.lat) - 14, x(d.lon) + 14, y(d.lat) + 14]; });
+    function free(b) {
+      if (b[0] < 22 || b[2] > Wd - 6 || b[1] < 26 || b[3] > Hd - 24) return false;
+      return !taken.some(function (t) { return b[0] < t[2] && b[2] > t[0] && b[1] < t[3] && b[3] > t[1]; });
+    }
+    var places = list.map(function (d) {
+      var cx = x(d.lon), cy = y(d.lat), w = measure.measureText(d.ar).width * 1.12 + 4, h = 15, east = cx > pad.l + PW / 2;
+      var sides = { right: { box: [cx + 16, cy - h / 2, cx + 16 + w, cy + h / 2], x: cx + 16, y: cy + 4, anchor: 'end' },      // in a right-to-left text, 'end' is the left edge
+                    left: { box: [cx - 16 - w, cy - h / 2, cx - 16, cy + h / 2], x: cx - 16, y: cy + 4, anchor: 'start' },
+                    below: { box: [cx - w / 2, cy + 15, cx + w / 2, cy + 15 + h], x: cx, y: cy + 27, anchor: 'middle' },
+                    above: { box: [cx - w / 2, cy - 15 - h, cx + w / 2, cy - 15], x: cx, y: cy - 18, anchor: 'middle' } };
+      var order = east ? ['right', 'left', 'below', 'above'] : ['left', 'right', 'below', 'above'], k;
+      for (k = 0; k < order.length; k++) if (free(sides[order[k]].box)) { taken.push(sides[order[k]].box); return sides[order[k]]; }
+      return null;
+    });
+
+    var marks = list.map(function (d, k) {
+      var cx = x(d.lon), cy = y(d.lat), year = floodYear(d);
+      var g = svg('g', { tabindex: 0, role: 'img', 'data-district': d.id, 'aria-label': d.ar, style: 'cursor:pointer;outline:none' });
+      var halo = svg('circle', { cx: cx, cy: cy, r: 18, fill: C.pink, opacity: 0 });
+      var arc = svg('circle', { cx: cx, cy: cy, r: R_RING, fill: 'none', stroke: C.blue, 'stroke-width': 3.2, 'stroke-dasharray': '0 ' + RING, transform: 'rotate(-90 ' + cx + ' ' + cy + ')' });
+      var dot = svg('circle', { cx: cx, cy: cy, r: R_DOT, fill: BAND[d.band].color, stroke: year ? C.ink : '#fff', 'stroke-width': 2 });
+      g.appendChild(halo);
+      g.appendChild(svg('circle', { cx: cx, cy: cy, r: R_RING, fill: 'none', stroke: C.track, 'stroke-width': 3.2 }));
+      g.appendChild(arc); g.appendChild(dot);
+      var p = places[k], text = null;
+      if (p) {
+        text = svg('text', { x: p.x, y: p.y, 'text-anchor': p.anchor, direction: 'rtl', 'font-size': 11.5, 'font-weight': 500, fill: C.ink2, 'paint-order': 'stroke', stroke: C.surface, 'stroke-width': 3, 'stroke-linejoin': 'round' }, [d.ar]);
+        g.appendChild(text);
+      }
+      g.appendChild(svg('circle', { cx: cx, cy: cy, r: 15, fill: 'transparent' }));                    // the hit area is larger than the dot
+      root.appendChild(g);
+      return { d: d, g: g, halo: halo, arc: arc, dot: dot, text: text, cx: cx, cy: cy };
+    });
+
+    // the list of meters: one row per district
+    var rows = list.map(function (d) {
+      var fill = el('i'), pct = el('span.num'), passed = el('span.chip.pink.hidden', null, 'تجاوز');
+      var tr = el('tr', { tabindex: 0, 'data-district': d.id },
+        el('td', null, el('b', null, d.ar)),
+        el('td', null, el('div.dmeter', null, el('div.gauge', null, fill), pct, passed)),
+        el('td', null, U.n(d.threshold, 1)),
+        el('td', null, el('span.band', { style: 'background:' + BAND[d.band].color }), BAND[d.band].ar),
+        el('td', null, d.price),
+        el('td', null, floodYear(d) || '—'));
+      return { tr: tr, fill: fill, pct: pct, passed: passed };
+    });
+
+    // the tooltip: values lead, labels follow
+    var tip = el('div.maptip.hidden', { role: 'status' }), state = { roll: null, on: -1 };
+    function tipRow(k, v) { return el('div', null, el('b', null, v), el('span', null, k)); }
+    function showTip(k) {
+      var m = marks[k], d = m.d, box = root.getBoundingClientRect(), s = box.width / Wd;
+      U.clear(tip);
+      tip.appendChild(el('h5', null, d.ar));
+      tip.appendChild(tipRow('العتبة المقترحة في 24 ساعة', U.mm(d.threshold) + ' ملم'));
+      if (state.roll !== null) tip.appendChild(tipRow('قراءة المدينة الآن', U.mm(state.roll) + ' ملم · ' + Math.round(100 * state.roll / d.threshold) + '%'));
+      tip.appendChild(tipRow('فئة السعر ' + BAND[d.band].ar, d.price + ' ريالاً'));
+      tip.appendChild(tipRow('سيل موثق', floodYear(d) || 'لا'));
+      tip.classList.remove('hidden');
+      var left = m.cx * s - tip.offsetWidth / 2, top = m.cy * s - tip.offsetHeight - 20;
+      tip.style.left = Math.max(4, Math.min(box.width - tip.offsetWidth - 4, left)) + 'px';
+      tip.style.top = (top < 4 ? m.cy * s + 22 : top) + 'px';
+    }
+    function focusOn(k, withTip) {
+      if (state.on > -1) { marks[state.on].dot.setAttribute('r', R_DOT); rows[state.on].tr.classList.remove('focus'); if (marks[state.on].text) marks[state.on].text.setAttribute('font-weight', 500); }
+      state.on = k;
+      if (k < 0) { tip.classList.add('hidden'); return; }
+      marks[k].dot.setAttribute('r', R_DOT + 2); rows[k].tr.classList.add('focus'); if (marks[k].text) marks[k].text.setAttribute('font-weight', 700);
+      marks[k].g.parentNode.appendChild(marks[k].g);                                                    // the district in hand is drawn last, above its neighbours
+      if (withTip) showTip(k); else tip.classList.add('hidden');
+    }
+    var scroller = el('div.scroll');
+    marks.forEach(function (m, k) {
+      function on() { focusOn(k, true); var tr = rows[k].tr; scroller.scrollTop = Math.max(0, tr.offsetTop - scroller.clientHeight / 2); }
+      m.g.addEventListener('pointerenter', on); m.g.addEventListener('focus', on);
+      m.g.addEventListener('pointerleave', function () { focusOn(-1); }); m.g.addEventListener('blur', function () { focusOn(-1); });
+    });
+    rows.forEach(function (r, k) {
+      r.tr.addEventListener('pointerenter', function () { focusOn(k, true); }); r.tr.addEventListener('focus', function () { focusOn(k, true); });
+      r.tr.addEventListener('pointerleave', function () { focusOn(-1); }); r.tr.addEventListener('blur', function () { focusOn(-1); });
+    });
+
+    // three figures above the map and the list
+    var kRead = el('div.v'), kReadSub = el('div.s'), kOver = el('div.v'), overFill = el('i'), kOverSub = el('div.s');
+    var stats = el('div.grid.g3.dstats', null,
+      el('div.tile.flat', null, el('div.k', null, 'قراءة المدينة الآن'), kRead, kReadSub),
+      el('div.tile.flat', null, el('div.k', null, 'أحياء تجاوزت عتبتها المقترحة'), kOver, el('div.gauge', null, overFill), kOverSub),
+      el('div.tile.flat', null, el('div.k', null, 'عتبات الأحياء المقترحة'), el('div.v', null, U.n(thrMin, 1), ' – ', U.n(thrMax, 1), el('small', null, 'ملم')),
+        el('div.s', null, 'عتبة المدينة ' + U.mm(cityThreshold) + ' ملم · ' + flooded + ' حياً غمرها سيل 2009 أو 2011')));
+
+    var legend = el('div.legend', null,
+      ['low', 'medium', 'high'].map(function (b) { return el('span', null, el('span.band', { style: 'background:' + BAND[b].color }), 'فئة سعر ' + BAND[b].ar); }),
+      el('span', null, el('span.band.ring'), 'حد داكن: حي غمره سيل 2009 أو 2011'),
+      el('span', null, el('span.band.arc'), 'الحلقة: قراءة المدينة من عتبة الحي'),
+      el('span', null, el('span.band', { style: 'background:' + C.pink }), 'تجاوزت القراءة عتبته'));
+
+    var node = el('div.stack', null, stats,
+      el('div.districts', null,
+        el('div.map', null, root, tip),
+        el('div', null, scroller, legend)));
+    scroller.appendChild(el('table.t', null,
+      el('thead', null, el('tr', null, ['الحي', 'قراءة المدينة من عتبته', 'العتبة (ملم في 24 ساعة)', 'فئة السعر', 'السعر (ريال)', 'سيل موثق'].map(function (h) { return el('th', null, h); }))),
+      el('tbody', null, rows.map(function (r) { return r.tr; }))));
+
+    function update(roll, cityAr) {
+      var over = 0; state.roll = roll;
+      list.forEach(function (d, k) {
+        var ratio = roll === null ? 0 : roll / d.threshold, hit = ratio >= 1, m = marks[k], r = rows[k];
+        if (hit) over++;
+        m.arc.setAttribute('stroke-dasharray', (Math.min(1, ratio) * RING).toFixed(2) + ' ' + RING); m.arc.setAttribute('stroke', hit ? C.pink : C.blue);
+        m.halo.setAttribute('opacity', hit ? .18 : 0);
+        r.tr.classList.toggle('hit', hit); r.fill.style.width = Math.min(100, 100 * ratio) + '%'; r.fill.parentNode.className = 'gauge' + (hit ? ' hit' : '');
+        r.pct.textContent = roll === null ? '—' : Math.round(100 * ratio) + '%'; r.passed.classList.toggle('hidden', !hit);
+      });
+      kRead.innerHTML = '';
+      if (roll === null) { kRead.appendChild(document.createTextNode('—')); kReadSub.textContent = 'العاصفة المعروضة في ' + cityAr + '. قراءة الأحياء في النموذج لجدة فقط.'; }
+      else { kRead.appendChild(U.n(roll, 1)); kRead.appendChild(el('small', null, 'ملم')); kReadSub.textContent = 'قراءة واحدة للمدينة كلها، تُقاس على عتبة كل حي'; }
+      kOver.innerHTML = ''; kOver.appendChild(U.n(over, 0)); kOver.appendChild(el('small', null, 'من ' + list.length + ' حياً'));
+      overFill.style.width = (100 * over / list.length) + '%'; overFill.parentNode.className = 'gauge' + (over ? ' hit' : '');
+      kOverSub.textContent = over ? 'تتجاوز أولاً الأحياء ذات العتبة الأدنى' : 'لم يتجاوز أي حي عتبته بعد';
+      node.setAttribute('data-over', over);
+      if (state.on > -1 && !tip.classList.contains('hidden')) showTip(state.on);
+    }
+    return { node: node, update: update };
+  }
+  return { build: build, BAND: BAND };
+})();
+
 /* ---- main.js ---- */
 /* main.js — builds the page: the live view (phone beside the event desk) and the views for the
  * driver, the insurer, the regulator, the partner and the notes about the prototype.
- * One storm is replayed at a time; every view follows the same hour of it. */
+ * One storm is replayed at a time; every view follows the same hour of it.
+ * The play button runs the driver's journey as well: where the next step is the driver's, the page takes it. */
 (function () {
   'use strict';
   var U = window.WadqUI, el = U.el, W = window.Wadq, D = window.WADQ_DATA, N = D.numbers, RP = window.WadqReplay, SC = window.WadqScreens, P = window.WadqPhoto;
   var VIEWS = [['stage', 'العرض الحي'], ['driver', 'السائق'], ['insurer', 'شركة التأمين'], ['regulator', 'الهيئة'], ['partner', 'الشريك'], ['about', 'عن النموذج']];
   var TYPE_AR = { policy: 'إصدار', trigger: 'تحقق المحفّز', alert: 'تنبيه', payout: 'صرف', rejection: 'رفض' };
-  var BAND_AR = { low: 'منخفضة', medium: 'متوسطة', high: 'مرتفعة' }, BAND_COLOR = { low: '#7fb2ec', medium: '#e0a030', high: '#d6336c' };
-  var S = { view: 'stage', eventId: 'JED-2022', i: 0, playing: false, speed: 1, tampered: null, verdict: null, drivers: {}, flow: newFlow() };
-  var rp = null, chart = null, timer = null, refreshers = [];
+  var AUTO_CASES = ['bonnet', 'sill', 'roof', 'jeddah_underpass', 'jeddah_swept'];     // the test case the play button sends: the first that has not earned a payout yet
+  var AUTO_AFTER = 2;                                                                      // hours after the alert at which the photos arrive when no phone is on screen
+  var S = { view: 'stage', eventId: 'JED-2022', i: 0, playing: false, auto: null, speed: 1, tampered: null, verdict: null, drivers: {}, flow: newFlow() };
+  var rp = null, charts = [], timer = null, autoTimer = null, refreshers = [];
 
   function million(x, d) { return U.num(x, d === undefined ? 1 : d) + ' مليون ريال'; }
   function tile(k, v, s, cls) { return el('div.tile' + (cls ? '.' + cls : ''), null, el('div.k', null, k), el('div.v', null, v), s ? el('div.s', null, s) : null); }
@@ -1188,26 +1362,23 @@ window.WadqScreens = (function () {
           var used = usedPrints(), R = { a: c[0], b: c[1], quality_ok: c[0].quality_ok && c[1].quality_ok, same: c[0].fingerprint === c[1].fingerprint,
                     usedBefore: used.indexOf(c[0].fingerprint) > -1 || used.indexOf(c[1].fingerprint) > -1, reasons: [] };
           c[0].reasons.concat(c[1].reasons).forEach(function (x) { if (R.reasons.indexOf(x) < 0) R.reasons.push(x); });
-          function fallback() {
-            if (c[1].photo) { R.reading = 'prepared'; R.tier = c[1].photo.expected_tier; } else { R.reading = 'none'; R.tier = undefined; }
-            return R;
-          }
-          if (!R.quality_ok || R.same || R.usedBefore || !P.canRead()) return fallback();
-          return P.readWaterLine(two[1]).then(function (m) { R.reading = 'model'; R.tier = m.tier; R.reason = m.reason; R.model = m.model; return R; },
-                                              function (err) { R.modelError = err.message; return fallback(); });
+          // the water line: the test cases carry a reading prepared by eye; any other photo has none, and a person decides
+          if (c[1].photo) { R.reading = 'prepared'; R.tier = c[1].photo.expected_tier; } else { R.reading = 'none'; R.tier = undefined; }
+          return R;
         });
       }).then(function (R) { if (S.flow !== f) return; f.result = R; f.checking = false; bump(); },
               function (err) { if (S.flow !== f) return; f.error = err.message; f.checking = false; bump(); });
     },
     submit: function () {
       var f = S.flow, R = f.result; if (!R || !R.quality_ok || R.same || R.usedBefore) return;
-      var claim = { at: rp.timeAt(S.i), tier: R.tier === undefined ? null : R.tier, plate_match: f.plate, photo_in_area: f.place, photo: R.b.fingerprint, prints: [R.a.fingerprint, R.b.fingerprint] };
+      var claim = { at: rp.timeAt(S.i), caseId: f.caseId, tier: R.tier === undefined ? null : R.tier, plate_match: f.plate, photo_in_area: f.place, photo: R.b.fingerprint, prints: [R.a.fingerprint, R.b.fingerprint] };
       driver().claims.push(claim); rebuild();
       var res = rp.at(S.i).driver.result; claim.approved = !!(res && res.decision === 'approved' && res.confirm_time === claim.at);
       f.sub = null; f.photos = [null, null]; f.caseId = null; f.result = null; f.blur = false; S.tampered = null; S.verdict = null; bump();
     },
     openLedger: function () { show('regulator'); },
-    reset: function () { play(false); delete S.drivers[S.eventId]; S.flow = newFlow(); S.tampered = null; S.verdict = null; rebuild(); refresh(); }
+    /** Start again: the journey is cleared and the storm goes back to its first hour. */
+    reset: function () { halt(); delete S.drivers[S.eventId]; S.flow = newFlow(); S.tampered = null; S.verdict = null; rebuild(); S.i = rp.startIndex; refresh(); }
   };
   function screenOf(st) {
     var f = S.flow, d = st.driver;
@@ -1224,6 +1395,25 @@ window.WadqScreens = (function () {
     s.flow = S.flow; s.act = act; s.screen = screenOf(s);
     return s;
   }
+  /** Where the driver's journey stands at the hour shown: for each of the five steps, a colour, a state and a detail. */
+  function journey(st) {
+    var d = driver(), s = st.driver, f = st.flow, r = s.result, late = st.triggered && s.bought && !s.alerted, open = st.deadline !== null && st.time <= st.deadline;
+    var out = [];
+    out.push(s.bought ? ['green', 'صدرت الوثيقة', U.shortStamp(d.active_from)] : st.pending ? ['amber', 'تصدر لاحقاً', U.shortStamp(st.pending)] : ['', 'لم تُضف بعد', '']);
+    out.push(!s.bought ? ['', 'تبدأ مع الإصدار', ''] : late ? ['amber', 'سارية', 'بدأت بعد تحقق المحفّز']
+      : st.triggered ? ['green', 'سارية', 'بلغ المؤشر العتبة'] : st.missed ? ['amber', 'سارية', 'الذروة ' + U.mm(st.peak) + ' ملم، دون العتبة']
+      : ['blue', 'سارية', 'المؤشر ' + Math.round(100 * st.ratio) + '% من العتبة']);
+    out.push(s.alerted ? ['pink', 'وصل التنبيه', U.shortStamp(st.trigger.trigger_time)] : late ? ['', 'لا تنبيه في هذا الحدث', '']
+      : !rp.trigger ? ['', 'لم يتحقق المحفّز', ''] : ['', 'عند تحقق المحفّز', 'العتبة ' + U.mm(st.threshold) + ' ملم']);
+    if (r) out.push(r.decision === 'approved' ? ['green', 'قُبلت الصورتان', 'الشريحة ' + r.tier] : ['pink', 'لم تُقبل', 'السبب في الجوال وفي السجل']);
+    else if (!s.alerted) out.push(['', 'بعد التنبيه', 'المهلة ' + N.confirm_hours + ' ساعة']);
+    else if (!open) out.push(['', 'انتهت المهلة', '']);
+    else if (f.sub === 'check') out.push(['amber', f.checking ? 'يجري الفحص' : 'ظهرت نتيجة الفحص', '']);
+    else if (f.sub === 'photo') out.push(['amber', 'يصوّر مركبته', '']);
+    else out.push(['amber', 'بانتظار الصورتين', 'حتى ' + U.shortStamp(st.deadline)]);
+    out.push(s.paid ? ['green', 'صُرف ' + U.num(r.payout) + ' ريال', U.shortStamp(r.confirm_time)] : r ? ['pink', 'لم يُصرف', ''] : ['', 'بعد قبول الصورتين', '']);
+    return out;
+  }
 
   // ------------------------------------------------------------------ shared pieces
   function phone() {
@@ -1238,7 +1428,29 @@ window.WadqScreens = (function () {
     return el('div.phone-col', null, el('div.phone', null, screen), steps, again);
   }
 
-  /** The controls of the replay: which storm, play, speed, the hour. Every copy moves the same playhead. */
+  /** One line under the controls: what is happening now, and what the play button does next. */
+  function nextHint(st) {
+    var d = driver(), playing = S.playing;
+    if (S.auto === 'buy') return 'السائق يضيف حماية المطر إلى وثيقته ويدفع ' + N.price + ' ريالاً…';
+    if (S.auto === 'claim') return 'السائق يصوّر مركبته صورتين، والفحص يحدد الشريحة…';
+    if (S.i >= rp.n - 1) return (st.driver.paid ? 'انتهت العاصفة وصُرف تعويض السائق. ' : 'انتهت العاصفة. ') + '«تشغيل» يعيدها من أولها، و«من البداية» يمسح الرحلة.';
+    if (d.active_from === null) {
+      return rp.trigIndex !== null && S.i >= rp.trigIndex ? 'تحقق المحفّز والسائق بلا حماية. «من البداية» يعيد العاصفة ليضيفها قبل المطر.'
+        : 'اضغط «تشغيل»: يضيف السائق الحماية أولاً، ثم تبدأ العاصفة ساعة بساعة.';
+    }
+    if (!rp.trigger) return playing ? 'المطر يهطل، والمؤشر يُقاس على العتبة. هذا الحدث الموثق لم يبلغها.' : '«تشغيل» يعرض العاصفة. هذا الحدث الموثق لم يلتقطه المؤشر.';
+    if (!st.triggered) {
+      return playing ? 'المطر يهطل: مجموع 24 ساعة ' + U.mm(st.roll) + ' من ' + U.mm(rp.threshold) + ' ملم.' + (phoneShown() ? ' يتوقف العرض عند التنبيه.' : '')
+        : '«تشغيل» يتابع العاصفة حتى يتحقق المحفّز.';
+    }
+    if (st.driver.alerted && !d.claims.length && st.time <= st.deadline) {
+      return playing ? 'تحقق المحفّز وأُرسل التنبيه. صورتا السائق تصلان بعد قليل.' : 'تحقق المحفّز ووصل التنبيه. اضغط «تشغيل» ليصوّر السائق مركبته، أو صوّرها بيدك في الجوال.';
+    }
+    if (st.driver.paid) return playing ? 'صُرف تعويض السائق. تتابع العاصفة وقرارات وثائق الاختبار الأخرى.' : 'صُرف تعويض السائق. «تشغيل» يتابع العاصفة إلى آخرها.';
+    return playing ? 'تتابع العاصفة وقرارات المحرك.' : '«تشغيل» يتابع العاصفة إلى آخرها.';
+  }
+
+  /** The controls of the replay: which storm, play, speed, start again, the hour. Every copy moves the same playhead. */
   function eventBar() {
     var select = el('select', { 'aria-label': 'الحدث', onchange: function () { load(select.value); } });
     var doc = el('optgroup', { label: 'سيول جدة الموثقة' }), others = {};
@@ -1248,23 +1460,37 @@ window.WadqScreens = (function () {
       else { (others[e.city] = others[e.city] || el('optgroup', { label: 'أحداث أخرى في السجل · ' + RP.cityOf(e.city).ar })).appendChild(o); }
     });
     select.appendChild(doc); Object.keys(others).forEach(function (c) { select.appendChild(others[c]); });
-    var playBtn = el('button.btn.primary', { type: 'button', 'data-role': 'play', onclick: function () { play(!S.playing); } });
+    var playBtn = el('button.btn.primary', { type: 'button', 'data-role': 'play', onclick: pressPlay });
     var speedBtn = el('button.btn', { type: 'button', onclick: function () { S.speed = S.speed === 1 ? 3 : 1; refresh(); } });
-    var range = el('input', { type: 'range', step: 1, 'aria-label': 'الساعة', oninput: function () { play(false); S.i = +range.value; S.tampered = null; S.verdict = null; refresh(); } });
-    var clock = el('div.clock');
+    var againBtn = el('button.btn', { type: 'button', 'data-role': 'restart', title: 'يمسح الرحلة ويعيد العاصفة إلى أولها', onclick: act.reset }, U.icon('back'), 'من البداية');
+    var range = el('input', { type: 'range', step: 1, 'aria-label': 'الساعة', oninput: function () { halt(); S.i = +range.value; S.tampered = null; S.verdict = null; refresh(); } });
+    var clock = el('div.clock'), hint = el('p.hint', { 'data-role': 'hint' });
     refreshers.push(function (st) {
+      var busy = S.playing || !!S.auto;
       select.value = S.eventId; range.min = rp.startIndex; range.max = rp.n - 1; range.value = S.i;
-      U.clear(playBtn); playBtn.appendChild(U.icon(S.playing ? 'pause' : 'play')); playBtn.appendChild(document.createTextNode(S.playing ? 'إيقاف' : 'تشغيل'));
+      U.clear(playBtn); playBtn.appendChild(U.icon(busy ? 'pause' : 'play')); playBtn.appendChild(document.createTextNode(busy ? 'إيقاف' : 'تشغيل'));
       speedBtn.textContent = S.speed === 1 ? 'السرعة ×1' : 'السرعة ×3';
       clock.textContent = U.stampAr(st.time);
+      hint.textContent = nextHint(st);
     });
-    return el('div.controls', null, select, playBtn, speedBtn, range, clock);
+    return el('div.eventbar', null, el('div.controls', null, select, playBtn, speedBtn, againBtn, range, clock), hint);
   }
 
-  /** The public ledger. In the live view it follows the playhead; with full = true it shows the whole event. */
-  function ledgerCard(full) {
+  /** A tile that says whether the trigger has fired at the hour shown. */
+  function triggerTile() {
+    var v = el('div.v'), s = el('div.s'), t = el('div.tile', null, el('div.k', null, 'المحفّز'), v, s);
+    refreshers.push(function (st) {
+      t.className = 'tile' + (st.triggered ? ' alert' : '');
+      v.textContent = st.triggered ? 'تحقق' : 'لم يتحقق';
+      s.textContent = st.triggered ? U.shortStamp(rp.trigger.trigger_time) + ' · قراءة ' + U.mm(rp.trigger.index_mm) + ' ملم' : 'يتحقق عند ' + U.mm(rp.threshold) + ' ملم';
+    });
+    return t;
+  }
+
+  /** The public ledger, as it stands at the hour shown. */
+  function ledgerCard() {
     var body = el('div.ledger'), verdict = el('div.verdict');
-    function get() { return S.tampered || (full ? rp.at(rp.n - 1).ledger : rp.at(S.i).ledger); }
+    function get() { return S.tampered || rp.at(S.i).ledger; }
     var tools = el('div.controls', { style: 'margin-bottom:10px' },
       el('button.btn', { type: 'button', onclick: function () { var L = get(); S.verdict = L.length ? { ok: W.ledgerVerify(L), at: W.ledgerFirstBreak(L) } : null; refresh(); } }, U.icon('chain'), 'تحقق من السجل'),
       el('button.btn.danger', { type: 'button', onclick: function () { tamper(get()); } }, 'عدّل قيداً'),
@@ -1272,7 +1498,7 @@ window.WadqScreens = (function () {
     refreshers.push(function () {
       var L = get(), broken = null;
       U.clear(body);
-      if (!L.length) body.appendChild(el('div.empty', null, rp.trigger ? 'لا قيود بعد.' : 'لا قيود: لم يتحقق المحفّز في هذا الحدث.'));
+      if (!L.length) body.appendChild(el('div.empty', null, rp.trigger ? 'لا قيود بعد. يُكتب أول قيد عند إصدار الوثيقة، ثم مع كل قراءة وقرار.' : 'لا قيود: لم يتحقق المحفّز في هذا الحدث.'));
       else body.appendChild(el('table.t', null, th(['#', 'الوقت', 'النوع', 'المحتوى', 'البصمة']),
         el('tbody', null, L.map(function (r, k) {
           var bad = S.verdict && !S.verdict.ok && k >= S.verdict.at;
@@ -1285,7 +1511,7 @@ window.WadqScreens = (function () {
       verdict.className = 'verdict' + (S.verdict ? (S.verdict.ok ? ' ok' : ' bad') : '');
       verdict.textContent = !S.verdict ? '' : S.verdict.ok ? 'السجل سليم: كل بصمة تطابق القيد والبصمة التي قبله.' : 'السجل لا يطابق بصماته: عُدّل القيد رقم ' + (S.verdict.at + 1) + ' بعد كتابته.';
     });
-    return card('السجل العلني', 'متسلسل ببصمات SHA-256', el('div', null, tools, body, verdict));
+    return card('السجل العلني', 'متسلسل ببصمات SHA-256، حتى الساعة المعروضة', el('div', null, tools, body, verdict));
   }
   function tamper(ledger) {
     var L = ledger.map(function (r) { return Object.assign({}, r); });
@@ -1299,22 +1525,22 @@ window.WadqScreens = (function () {
     if (x.kind === 'trigger') return 'تحقق المحفّز: مجموع 24 ساعة = ' + U.mm(x.event.index_mm) + ' ملم، أي ' + Math.round(100 * x.event.index_mm / x.event.threshold_mm) + '% من العتبة.';
     return x.result.policy_id + ' · ' + (x.kind === 'payout' ? 'مقبول' : 'مرفوض') + ' · ' + x.result.message;
   }
+  function rainLegend() {
+    return el('div.legend', null, el('span.bar', null, el('i'), 'المطر في الساعة'), el('span', null, el('i', { style: 'border-color:#2a78d6' }), 'مجموع 24 ساعة متحرك'),
+      el('span', null, el('i', { style: 'border-color:#d6336c;border-top-style:dashed' }), 'عتبة السنوات الخمس'), el('span.muted', null, D.source_ar));
+  }
 
   // ------------------------------------------------------------------ the live view
   function stageView() {
-    var kRoll = el('div.v'), kRatio = el('div.v'), gauge = el('div.gauge', null, el('i')), kState = el('div.v'), kStateSub = el('div.s'), kPaid = el('div.v'), kCity = el('div.s'), stateTile;
+    var kRoll = el('div.v'), kRatio = el('div.v'), gauge = el('div.gauge', null, el('i')), kPaid = el('div.v'), kCity = el('div.s');
     var chartBox = el('div.chart-wrap'), feed = el('div.feed'), published = el('small');
     refreshers.push(function (st) {
       kRoll.innerHTML = ''; kRoll.appendChild(U.n(st.roll, 1)); kRoll.appendChild(el('small', null, 'ملم'));
       kRatio.innerHTML = ''; kRatio.appendChild(U.n(100 * st.ratio, 0)); kRatio.appendChild(el('small', null, '%'));
       gauge.className = 'gauge' + (st.triggered ? ' hit' : ''); gauge.firstChild.style.width = Math.min(100, 100 * st.ratio) + '%';
-      stateTile.className = 'tile' + (st.triggered ? ' alert' : '');
-      kState.textContent = st.triggered ? 'تحقق' : 'لم يتحقق';
-      kStateSub.textContent = st.triggered ? U.shortStamp(rp.trigger.trigger_time) + ' · قراءة ' + U.mm(rp.trigger.index_mm) + ' ملم' : 'يتحقق عند ' + U.mm(rp.threshold) + ' ملم';
       kPaid.innerHTML = ''; kPaid.appendChild(U.n(st.paid, 0)); kPaid.appendChild(el('small', null, 'ريال'));
       kCity.textContent = 'مؤشر التسوية · ' + rp.city.ar;
       published.textContent = rp.event.published_ar ? 'المعلن: ' + rp.event.published_ar : rp.city.ar + ' · ' + rp.event.label_ar;
-      if (chart) chart.update(S.i);
       U.clear(feed);
       if (!st.steps.length) feed.appendChild(el('div.empty', null, rp.trigger ? 'لا قرارات بعد.' : 'لم يتحقق المحفّز في هذا الحدث، فلا تنبيه ولا صرف.'));
       var alerts = st.steps.filter(function (x) { return x.kind === 'alert'; });
@@ -1325,7 +1551,6 @@ window.WadqScreens = (function () {
     });
     function item(x, text) { return el('div.item.' + x.kind, null, el('time', null, U.shortStamp(x.at)), el('div', null, text)); }
 
-    stateTile = el('div.tile', null, el('div.k', null, 'المحفّز'), kState, kStateSub);
     var view = el('section.view', { id: 'view-stage' },
       el('div.stage', null,
         phone(),
@@ -1334,30 +1559,59 @@ window.WadqScreens = (function () {
           el('div.grid.g4', null,
             el('div.tile', null, el('div.k', null, 'مجموع المطر في 24 ساعة'), kRoll, kCity),
             el('div.tile', null, el('div.k', null, 'نسبة القراءة من العتبة'), kRatio, gauge),
-            stateTile,
+            triggerTile(),
             el('div.tile.ok', null, el('div.k', null, 'صُرف لوثائق الاختبار'), kPaid, el('div.s', null, 'وثائق اختبار دون بيانات شخصية'))),
-          card('المطر ساعة بساعة', null, el('div', null, chartBox,
-            el('div.legend', null, el('span.bar', null, el('i'), 'المطر في الساعة'), el('span', null, el('i', { style: 'border-color:#2a78d6' }), 'مجموع 24 ساعة متحرك'),
-              el('span', null, el('i', { style: 'border-color:#d6336c;border-top-style:dashed' }), 'عتبة السنوات الخمس'), el('span.muted', null, D.source_ar))), published),
+          card('المطر ساعة بساعة', null, el('div', null, chartBox, rainLegend()), published),
           el('div.grid.g2', null, card('القرارات', 'إصدار وتنبيهات وصرف ورفض', feed), ledgerCard()))));
     view._chartBox = chartBox;
     return view;
   }
 
   // ------------------------------------------------------------------ the driver
+  /** A list of the journey's five steps; each row shows its state at the hour of the replay. texts: [[name, description or null]]. */
+  function journeyList(texts) {
+    var rows = texts.map(function (s, k) {
+      var chip = el('span.chip'), detail = el('span.note');
+      return { chip: chip, detail: detail,
+               node: el('div.jstep', { 'data-step': k }, el('span.jn', null, k + 1), el('div.jtext', null, el('b', null, s[0]), s[1] ? el('p', null, s[1]) : null), el('div.jstate', null, chip, detail)) };
+    });
+    refreshers.push(function (st) {
+      var J = journey(st), at = SC.STEP_OF[st.screen];
+      rows.forEach(function (row, k) {
+        row.node.className = 'jstep' + (k === at ? ' on' : k < at ? ' done' : '');
+        row.chip.className = 'chip' + (J[k][0] ? ' ' + J[k][0] : ''); row.chip.textContent = J[k][1]; row.detail.textContent = J[k][2];
+      });
+    });
+    return el('div.journey', null, rows.map(function (r) { return r.node; }));
+  }
   function driverView() {
     var steps = [['الإضافة', 'عند شراء وثيقة ضد الغير أو تجديدها في منصة شريكة: خانة واحدة تضيف حماية المطر، ويُكتب الإصدار في السجل.'],
                  ['الحماية', 'يرى السائق مؤشر المطر في مدينته مقابل العتبة، وما يُصرف في كل شريحة.'],
                  ['التنبيه', 'عند تحقق المحفّز يصله تنبيه، وأمامه ' + N.confirm_hours + ' ساعة ليصوّر مركبته صورتين.'],
-                 ['الفحص', 'تُقاس حدّة الصورة وإضاءتها، وتُحسب بصمتها، ويُقرأ خط الماء. اللوحة والموقع محاكاة في النموذج.'],
+                 ['الفحص', 'تُقاس حدّة الصورة وإضاءتها، وتُحسب بصمتها. خط الماء في النموذج قراءة معدّة لصور الاختبار، واللوحة والموقع محاكاة.'],
                  ['الصرف', 'يصل المبلغ الثابت خلال دقائق، وبحد أقصى ساعة من تأكيد الضرر، ومعه مرجع في السجل العلني.']];
-    var cards = steps.map(function (s, k) {
-      return el('div.card.stepcard', null, el('h3', null, el('span.chip.blue', null, k + 1), s[0]), el('p', { style: 'margin-top:6px;color:var(--ink-2)' }, s[1]));
+    var kRoll = el('div.v'), gauge = el('div.gauge', null, el('i')), kCity = el('div.s'), kMine = el('div.v'), kMineSub = el('div.s');
+    var mine = el('div.tile', null, el('div.k', null, 'تعويض السائق'), kMine, kMineSub), chartBox = el('div.chart-wrap');
+    refreshers.push(function (st) {
+      var s = st.driver, r = s.result;
+      kRoll.innerHTML = ''; kRoll.appendChild(U.n(st.roll, 1)); kRoll.appendChild(el('small', null, 'من ' + U.mm(rp.threshold) + ' ملم'));
+      gauge.className = 'gauge' + (st.ratio >= 1 ? ' hit' : ''); gauge.firstChild.style.width = Math.min(100, 100 * st.ratio) + '%';
+      kCity.textContent = 'مؤشر التسوية · ' + rp.city.ar;
+      mine.className = 'tile' + (s.paid ? ' ok' : '');
+      kMine.innerHTML = '';
+      if (s.paid) { kMine.appendChild(U.n(r.payout, 0)); kMine.appendChild(el('small', null, 'ريال')); } else kMine.appendChild(document.createTextNode('—'));
+      kMineSub.textContent = s.paid ? 'الشريحة ' + r.tier + ' · ' + U.shortStamp(r.confirm_time) : r ? 'لم يُصرف: السبب في الجوال' : s.alerted ? 'بانتظار صورتي المركبة'
+        : s.bought ? 'الحماية سارية' : 'لم تُضف الحماية بعد';
     });
-    refreshers.push(function (st) { cards.forEach(function (c, k) { c.classList.toggle('on', k === SC.STEP_OF[st.screen]); }); });
-    return el('section.view', { id: 'view-driver' },
+    var view = el('section.view', { id: 'view-driver' },
       viewHead('رحلة السائق', 'من الإضافة إلى الصرف، على العاصفة المعروضة'),
-      el('div.stage', null, phone(), el('div.stack', null, el('div.card', null, eventBar()), cards)));
+      el('div.stage', null, phone(), el('div.stack', null,
+        el('div.card', null, eventBar()),
+        el('div.grid.g3', null, el('div.tile', null, el('div.k', null, 'مجموع المطر في 24 ساعة'), kRoll, gauge, kCity), triggerTile(), mine),
+        card('الرحلة خطوة بخطوة', 'تتقدم مع التشغيل', journeyList(steps)),
+        card('المطر ساعة بساعة', null, el('div', null, chartBox, rainLegend())))));
+    view._chartBox = chartBox;
+    return view;
   }
 
   // ------------------------------------------------------------------ the insurer
@@ -1394,9 +1648,15 @@ window.WadqScreens = (function () {
   }
   function insurerView() {
     var P0 = N.portfolio, ue = N.unit_economics, premium = P0.premium_m * 1e6, top = Math.max.apply(null, D.burn.map(function (b) { return b.payout; }).concat([premium]));
-    var bars = el('div.bars', null, D.burn.map(function (b) {
+    var columns = D.burn.map(function (b) {
       return el('div.b' + (b.payout > premium ? '.over' : b.payout > 0 ? '.hit' : ''), { style: 'height:' + (100 * b.payout / top) + '%', title: b.year + ': ' + U.num(b.payout / 1e6, 1) + ' مليون ريال' });
-    }), el('div.premium', { style: 'bottom:' + (100 * premium / top) + '%' }));
+    });
+    var bars = el('div.bars', null, columns, el('div.premium', { style: 'bottom:' + (100 * premium / top) + '%' })), yearNote = el('p.note', { style: 'margin-top:4px' });
+    refreshers.push(function () {                                                   // the year of the storm on screen is outlined in the yearly chart
+      var year = new Date(rp.timeAt(rp.trigIndex !== null ? rp.trigIndex : rp.peakAt)).getUTCFullYear(), hit = null;
+      D.burn.forEach(function (b, k) { columns[k].classList.toggle('now', b.year === year); if (b.year === year) hit = b; });
+      yearNote.textContent = hit ? 'العمود المؤطَّر سنة العاصفة المعروضة، ' + year + ': ' + million(hit.payout / 1e6) + '.' : '';
+    });
     var parts = [['تعويضات بعد المستردّ من إعادة التأمين', ue.claims_net_of_recovery, '#2a78d6'], ['قسط إعادة التأمين', ue.reinsurance_premium, '#7fb2ec'], ['تكلفة رأس المال', ue.capital_cost, '#b9d4f5'],
                  ['رسوم منصة «ودق»', ue.platform_fee, '#1baf7a'], ['مصاريف الشركة وعمولاتها وهامشها', ue.insurer_remainder, '#cfd8e3']];
     var split = el('div', { style: 'display:flex;height:26px;border-radius:8px;overflow:hidden;direction:rtl' }, parts.map(function (p) { return el('div', { style: 'width:' + (100 * p[1] / N.price) + '%;background:' + p[2], title: p[0] }); }));
@@ -1414,7 +1674,7 @@ window.WadqScreens = (function () {
           tile('أسوأ سنة في 200', U.num(P0.var200_m, 1) + ' ← ' + U.num(P0.var200_net_m, 1), 'مليون ريال، قبل إعادة تأمين وقف الخسارة وبعدها')),
         el('div.grid.g2', null,
           card('التعويضات سنة بسنة لو كان المنتج قائماً منذ 2001', 'تقدير', el('div', null, bars, el('div.bars-x', null, el('span', null, '2001'), el('span', null, '2013'), el('span', null, '2025')),
-            el('p.note', { style: 'margin-top:8px' }, 'الخط المتقطع: أقساط السنة. أسوأ سنة ' + N.worst_year.year + ': ' + million(N.worst_year.payout_m) + '، أي ' + N.worst_year.share_of_premium + '% من الأقساط. زادت التعويضات على الأقساط في ' + N.worst_year.years_above_100 + ' سنوات من ' + N.years + '.'))),
+            el('p.note', { style: 'margin-top:8px' }, 'الخط المتقطع: أقساط السنة. أسوأ سنة ' + N.worst_year.year + ': ' + million(N.worst_year.payout_m) + '، أي ' + N.worst_year.share_of_premium + '% من الأقساط. زادت التعويضات على الأقساط في ' + N.worst_year.years_above_100 + ' سنوات من ' + N.years + '.'), yearNote)),
           card('أين يذهب كل ' + N.price + ' ريالاً؟', 'تقدير', el('div', null, split, el('table.t', { style: 'margin-top:10px' }, el('tbody', null, parts.map(function (p) {
             return el('tr', null, el('td', null, el('span', { style: 'display:inline-block;width:10px;height:10px;border-radius:2px;margin-inline-end:8px;background:' + p[2] }), p[0]), el('td', { style: 'text-align:end;font-weight:600' }, U.n(p[1], p[0].indexOf('ودق') > -1 ? 2 : 1)));
           })))))),
@@ -1423,57 +1683,43 @@ window.WadqScreens = (function () {
 
   // ------------------------------------------------------------------ the regulator
   function districtCard() {
-    var Wd = 250, Hd = 420, pad = 16, lats = D.districts.map(function (d) { return d.lat; }), lons = D.districts.map(function (d) { return d.lon; });
-    var la0 = Math.min.apply(null, lats), la1 = Math.max.apply(null, lats), lo0 = Math.min.apply(null, lons), lo1 = Math.max.apply(null, lons);
-    function x(d) { return pad + (Wd - 2 * pad) * (d.lon - lo0) / (lo1 - lo0); }
-    function y(d) { return pad + (Hd - 2 * pad) * (la1 - d.lat) / (la1 - la0); }
-    var map = U.svg('svg', { viewBox: '0 0 ' + Wd + ' ' + Hd, role: 'img', 'aria-label': 'أحياء جدة' }), dots = [], rows = [], line = el('p.note');
-    map.appendChild(U.svg('text', { x: Wd / 2, y: 14, 'text-anchor': 'middle', 'font-size': 11, fill: '#66768a' }, ['↑ الشمال']));
-    D.districts.forEach(function (d) {
-      var flooded = d.flood09 || d.flood11, g = U.svg('g', {}, []);
-      if (flooded) g.appendChild(U.svg('circle', { cx: x(d), cy: y(d), r: 11, fill: 'none', stroke: '#0b1f3a', 'stroke-width': 1.5 }));
-      var c = U.svg('circle', { cx: x(d), cy: y(d), r: 7.5, fill: BAND_COLOR[d.band] }), core = U.svg('circle', { cx: x(d), cy: y(d), r: 3, fill: '#0b1f3a', opacity: 0 });
-      g.appendChild(c); g.appendChild(core);
-      g.appendChild(U.svg('title', {}, [d.ar + ' · العتبة ' + U.mm(d.threshold) + ' ملم · فئة ' + BAND_AR[d.band]]));
-      map.appendChild(g); dots.push(core);
-      var tr = el('tr', null, el('td', null, d.ar), el('td', null, U.n(d.threshold, 1)), el('td', null, el('span.band', { style: 'background:' + BAND_COLOR[d.band] }), BAND_AR[d.band]),
-        el('td', null, d.price), el('td', null, d.flood09 ? '2009' : d.flood11 ? '2011' : '—'));
-      rows.push(tr);
-    });
-    refreshers.push(function (st) {
-      var jeddah = rp.city.id === 'Jeddah', over = 0;
-      D.districts.forEach(function (d, k) {
-        var hit = jeddah && st.roll >= d.threshold; if (hit) over++;
-        dots[k].setAttribute('opacity', hit ? 1 : 0); rows[k].className = hit ? 'hit' : '';
-      });
-      line.textContent = jeddah ? 'عند قراءة المدينة الآن (' + U.mm(st.roll) + ' ملم): ' + over + ' من ' + D.districts.length + ' حياً تجاوز عتبته المقترحة.'
-                                : 'العاصفة المعروضة في ' + rp.city.ar + '. خريطة الأحياء في النموذج لجدة فقط.';
-    });
-    var legend = el('div.legend', null,
-      ['low', 'medium', 'high'].map(function (b) { return el('span', null, el('span.band', { style: 'background:' + BAND_COLOR[b] }), 'فئة سعر ' + BAND_AR[b]); }),
-      el('span', null, el('span.band.ring'), 'حي غمره سيل 2009 أو 2011'), el('span', null, el('span.band.core'), 'تجاوزت القراءة عتبته'));
-    return card('أحياء جدة: عتبات وفئات سعر مقترحة', 'افتراضات تُعايَر ببيانات المركز الوطني للأرصاد', el('div.stack', null, eventBar(),
-      el('div.districts', null, el('div.map', null, map),
-        el('div', null, el('div.scroll', null, el('table.t', null, th(['الحي', 'العتبة (ملم في 24 ساعة)', 'فئة السعر', 'السعر (ريال)', 'سيل موثق']), el('tbody', null, rows))), line, legend)),
-      el('p.note', null, 'مواقع الأحياء بحسب خطوط الطول والعرض، لا خريطة مساحية. المؤشر المجاني يعطي قراءة واحدة للمدينة كلها، والمحرك المعروض يسوّي بعتبة المدينة (' + U.mm(RP.cityOf('Jeddah').threshold) +
+    var jeddah = RP.cityOf('Jeddah'), view = window.WadqDistricts.build(D.districts, jeddah.threshold);
+    refreshers.push(function (st) { view.update(rp.city.id === 'Jeddah' ? st.roll : null, rp.city.ar); });
+    return card('أحياء جدة: عتبات وفئات سعر مقترحة', 'افتراضات تُعايَر ببيانات المركز الوطني للأرصاد', el('div.stack', null, view.node,
+      el('p.note', null, 'مواقع الأحياء بحسب خطوط الطول والعرض وبمقياس رسم واحد، لا خريطة مساحية. المؤشر المجاني يعطي قراءة واحدة للمدينة كلها، والمحرك المعروض يسوّي بعتبة المدينة (' + U.mm(jeddah.threshold) +
         ' ملم). التمييز بين الأحياء يحتاج رادار المركز ومحطاته.')));
   }
-  function regulatorView() {
+  /** The six cities and their thresholds; the city of the storm on screen shows its reading at the hour of the replay. */
+  function citiesCard() {
     var counts = {}; D.events.forEach(function (e) { if (e.triggered) counts[e.city] = (counts[e.city] || 0) + 1; });
+    var rows = D.cities.map(function (c) {
+      var value = el('span'), fill = el('i'), gauge = el('div.gauge', null, fill);
+      return { c: c, value: value, fill: fill, gauge: gauge,
+               tr: el('tr', { 'data-city': c.id }, el('td', null, c.ar), el('td', null, U.n(c.threshold, 1)), el('td.live', null, value, gauge), el('td', null, counts[c.id] || 0)) };
+    });
+    refreshers.push(function (st) {
+      rows.forEach(function (r) {
+        var on = r.c.id === rp.city.id;
+        r.tr.className = on ? (st.triggered ? 'hit' : 'now') : '';
+        r.value.textContent = on ? U.mm(st.roll) + ' ملم · ' + Math.round(100 * st.ratio) + '%' : '—'; r.value.className = on ? '' : 'muted';
+        r.gauge.className = 'gauge' + (on ? (st.ratio >= 1 ? ' hit' : '') : ' hidden'); r.fill.style.width = on ? Math.min(100, 100 * st.ratio) + '%' : '0';
+      });
+    });
+    return card('عتبات المدن الست', 'مطر لا يتكرر في المتوسط إلا مرة كل خمس سنوات', el('table.t', null,
+      th(['المدينة', 'العتبة (ملم في 24 ساعة)', 'القراءة الآن', 'أحداث المحفّز 2001–2025']), el('tbody', null, rows.map(function (r) { return r.tr; }))));
+  }
+  function regulatorView() {
     var I = N.index;
     return el('section.view', { id: 'view-regulator' },
       viewHead('الجهة التنظيمية', 'فجوة الحماية، والسجل العلني لكل قراءة وقرار'),
       el('div.stack', null,
+        el('div.card.sticky', null, eventBar()),
         el('div.grid.g4', null,
           tile('مركبات ضد الغير بلا حماية من المطر', U.num(N.tpl_vehicles / 1e6, 2) + ' مليون', 'تقدير: ' + U.num(N.insured_vehicles / 1e6, 1) + ' مليون × ' + Math.round(100 * N.tpl_share) + '%'),
           tile('المدن المدروسة', N.cities + ' مدن', N.population_m + ' مليون نسمة، ' + N.population_share + '% من السكان'),
           tile('أحداث المحفّز في السجل', N.events, U.num(N.hours) + ' ساعة، 2001–2025'),
           tile('شكاوى المركبات لكل 10,000', 'أقل من ' + N.complaints_target, 'مستهدف؛ المعدل اليوم ' + N.complaints_motor)),
-        el('div.grid.g2', null,
-          ledgerCard(true),
-          card('عتبات المدن الست', 'مطر لا يتكرر في المتوسط إلا مرة كل خمس سنوات', el('table.t', null,
-            th(['المدينة', 'العتبة (ملم في 24 ساعة)', 'أحداث المحفّز 2001–2025']),
-            el('tbody', null, D.cities.map(function (c) { return el('tr', null, el('td', null, c.ar), el('td', null, U.n(c.threshold, 1)), el('td', null, counts[c.id] || 0)); }))))),
+        el('div.grid.g2', null, ledgerCard(), citiesCard()),
         districtCard(),
         card('ما لا يلتقطه المؤشر المجاني', 'يُعلن كما هو', el('p', { style: 'color:var(--ink-2)' },
           'التقط المؤشر ثلاثة من سيول جدة الأربعة الموثقة، و' + I.doc_hits + ' من ' + I.doc_events + ' سيلاً موثقاً في المدن الست. هو أفضل مؤشر مجاني من ستة اختبرناها، ولا يكفي للتشغيل الفعلي، ولذلك نطلب رادار المركز الوطني للأرصاد ومحطاته.'))));
@@ -1505,46 +1751,25 @@ window.WadqScreens = (function () {
       receipt.appendChild(line('القسط', N.price + ' ريالاً في السنة'));
       receipt.appendChild(line('المرجع في السجل العلني', el('span.ltr', null, issued ? issued.hash.slice(0, 12) + '…' : '—')));
     });
-    return card('جرّب صفحة الدفع', 'الإضافة نفسها التي تظهر في جوال السائق', el('div.grid.g2', null, box,
+    return card('صفحة الدفع', 'الإضافة نفسها التي تظهر في جوال السائق', el('div.grid.g2', null, box,
       el('div.stack', null, el('h4.sub', null, 'ما يحدث عند الدفع'), receipt,
         el('p.note', null, 'الإصدار هنا يكتب قيداً في السجل نفسه الذي تراه في العرض الحي، ويبدأ رحلة السائق.'))));
   }
   function partnerView() {
+    var roles = [['الشريك', 'يبيع', 'منصة تأمين رقمية أو تطبيق شركة تأمين، يشتري السائق وثيقته ضد الغير منها. تعرض الإضافة في صفحة الدفع. هذا التبويب.', 'me'],
+                 ['شركة التأمين', 'تتحمل الخطر', 'شركة مرخّصة تكتتب الملحق، وتدفع التعويض، وتشتري إعادة التأمين. ما تراه في تبويب «شركة التأمين».', ''],
+                 ['ودق', 'يشغّل المحرك', 'يقيس المطر، ويفحص الصورتين، ويصدر أمر الصرف، ويكتب السجل العلني، مقابل ' + N.fee_share + '% من القسط.', '']];
     return el('section.view', { id: 'view-partner' },
-      viewHead('الشريك', 'خانة واحدة في صفحة الدفع تضيف حماية المطر إلى وثيقة ضد الغير'),
-      el('div.stack', null, checkoutCard(),
+      viewHead('الشريك: منصة البيع', 'خانة واحدة في صفحة الدفع تضيف حماية المطر إلى وثيقة ضد الغير'),
+      el('div.stack', null,
+        el('div.grid.g3', null, roles.map(function (r) { return el('div.tile.role' + (r[3] ? '.' + r[3] : ''), null, el('div.k', null, r[1]), el('div.v', null, r[0]), el('div.s', null, r[2])); })),
+        el('div.card', null, eventBar()),
+        checkoutCard(),
+        card('الوثيقة بعد البيع', 'تتابعها المنصة مع العاصفة المعروضة', journeyList([['الإصدار'], ['الحماية'], ['التنبيه'], ['تأكيد الصور'], ['الصرف']])),
         el('p.note', null, 'المنصة الشريكة هنا مثال محايد بلا اسم شركة. الربط الفعلي بمنصات التأمين يأتي مع التجربة الحية.')));
   }
 
   // ------------------------------------------------------------------ about
-  function visionCard() {
-    var input = el('input.key', { type: 'password', autocomplete: 'off', placeholder: 'مفتاح نموذج الرؤية', 'aria-label': 'مفتاح نموذج الرؤية' });
-    var status = el('p.note'), out = el('div');
-    function say() { status.textContent = P.hasKey() ? 'المفتاح محفوظ في ذاكرة هذه الصفحة فقط. يُستعمل النموذج ' + P.MODEL + ' عند فحص الصورتين.' : 'دون مفتاح: خط الماء من القراءات المعدّة لصور الاختبار، وأي صورة أخرى تُحال إلى مراجعة بشرية.'; }
-    function useKey() { P.setKey(input.value); input.value = ''; say(); }
-    function runAll() {
-      if (!P.hasKey()) { status.textContent = 'أدخل المفتاح أولاً.'; return Promise.resolve(); }
-      U.clear(out); var body = el('tbody'), sum = el('p', { style: 'font-weight:600;margin-top:8px' }, 'تجري القراءة…'), agree = 0, done = 0;
-      out.appendChild(el('table.t', null, th(['الحالة', 'قراءتنا بالعين', 'قراءة النموذج', 'سبب النموذج']), body)); out.appendChild(sum);
-      function name(t) { return t === undefined ? 'مراجعة بشرية' : t === null ? 'لا شريحة' : 'الشريحة ' + t; }
-      return P.PHOTOS.reduce(function (chain, p) {
-        return chain.then(function () { return P.readWaterLine(p.close); }).then(function (m) {
-          done++; if (m.tier === p.expected_tier) agree++;
-          body.appendChild(el('tr', null, el('td', null, p.ar), el('td', null, name(p.expected_tier)), el('td', null, el('span.chip.' + (m.tier === p.expected_tier ? 'green' : 'amber'), null, name(m.tier))), el('td', null, m.reason)));
-        }, function (err) { done++; body.appendChild(el('tr', null, el('td', null, p.ar), el('td', null, name(p.expected_tier)), el('td', { colspan: 2, class: 'muted' }, 'تعذّرت القراءة: ' + err.message))); });
-      }, Promise.resolve()).then(function () { sum.textContent = 'وافق النموذج قراءتنا في ' + agree + ' من ' + done + ' صور. هذا عدّ على صور الاختبار، لا قياس دقة.'; });
-    }
-    say();
-    return card('قراءة خط الماء بنموذج رؤية', 'عند الاتصال بالإنترنت', el('div.stack', null,
-      el('div.controls', null, input, el('button.btn.primary', { type: 'button', onclick: useKey }, 'استعمل المفتاح في هذه الجلسة'),
-        el('button.btn', { type: 'button', 'data-role': 'read-all', onclick: runAll }, 'اقرأ صور الاختبار الست بالنموذج')),
-      status, out,
-      el('p.note', null, 'المفتاح لا يُكتب في الصفحة ولا في المستودع ولا في تخزين المتصفح. عند القراءة تُرسل الصورة المقرّبة إلى خدمة النموذج. الخطوة لا تعمل دون اتصال، ولذلك يعتمد العرض على القراءات المعدّة.')));
-  }
-  function hostedVisionNote() {
-    return card('قراءة خط الماء بنموذج رؤية', 'غير متاحة في هذه النسخة المستضافة', el('p', { style: 'color:var(--ink-2)' },
-      'هذه الصفحة المستضافة لا تتصل بخدمات خارجية، فخط الماء فيها من القراءات المعدّة لصور الاختبار، وأي صورة أخرى تُحال إلى مراجعة بشرية. قراءة نموذج الرؤية تعمل في النسخة التي تُفتح من الملف، بمفتاح يُكتب عند التشغيل.'));
-  }
   function creditsCard() {
     var CHANGE = { roof: 'قُص أعلى الصورة', below_sill: 'طُمست اللوحات ومن خلف الزجاج' };
     return card('صور الاختبار', 'من ويكيميديا كومنز، بتراخيص مفتوحة', el('div', null, el('div.scroll', null, el('table.t', null, th(['', 'ما تُظهره', 'المصوّر والمكان', 'الترخيص', 'التعديل']),
@@ -1559,7 +1784,7 @@ window.WadqScreens = (function () {
   function aboutView() {
     var scope = [['محرك المحفّز والسجل', 'يعمل على أمطار حقيقية', 'الربط المباشر بمحطات المركز الوطني للأرصاد ورادار الطقس'], ['التسعير والعتبات', 'منجز لست مدن من بيانات حقيقية', 'مطالبات فعلية تحل محلها افتراضات معلنة'],
                  ['الشراء والإصدار', 'جوال السائق وصفحة الشريك يصدران الملحق ويكتبانه في السجل', 'النفاذ الوطني ونجم والدفع'],
-                 ['تأكيد التعرّض بالصور', 'بوابة الوضوح وبصمة الصورة تعملان في المتصفح؛ خط الماء يقرؤه نموذج رؤية عند الاتصال', 'مطابقة اللوحة والموقع، وكشف الصور المزوّرة؛ ودون اتصال قراءات معدّة لصور الاختبار'],
+                 ['تأكيد التعرّض بالصور', 'بوابة الوضوح وبصمة الصورة تعملان في المتصفح', 'قراءة خط الماء آلياً: في النموذج قراءات معدّة لصور الاختبار، وأي صورة أخرى تُحال إلى مراجعة بشرية. ومطابقة اللوحة والموقع، وكشف الصور المزوّرة'],
                  ['الصرف', 'قرار الصرف وسببه وقيد السجل', 'التحويل البنكي'], ['مكتب الحدث', 'قرارات المحرك على وثائق الاختبار', 'أعداد المحفظة تقدير من افتراضات التسعير'],
                  ['أحياء جدة', 'العتبات وفئات السعر المقترحة', 'قراءة مطر لكل حي: تحتاج رادار المركز']];
     var sources = [['المطر بالساعة', 'NASA Langley Research Center، مشروع POWER (MERRA-2)، 2001–2025، بيانات نموذجية'], ['العتبات', 'تحليل القيم المتطرفة على أعلى مجموع 24 ساعة في كل سنة'],
@@ -1581,29 +1806,78 @@ window.WadqScreens = (function () {
           card('مصادر البيانات', null, el('table.t', null, el('tbody', null, sources.map(function (s) { return el('tr', null, el('td', { style: 'font-weight:600;white-space:nowrap' }, s[0]), el('td', null, s[1])); }))))),
         card('ما الحقيقي وما المحاكى', null, el('table.t', null, th(['المكوّن', 'يعمل في النموذج الأولي', 'يُحاكى أو لم يُبنَ']),
           el('tbody', null, scope.map(function (s) { return el('tr', null, el('td', { style: 'font-weight:600' }, s[0]), el('td', null, s[1]), el('td', { class: 'muted' }, s[2])); })))),
-        window.WADQ_HOSTED ? hostedVisionNote() : visionCard(), creditsCard(),
+        creditsCard(),
         el('p.note', null, 'الوثائق والمطالبات المعروضة مُعدّة للاختبار، دون بيانات شخصية. الأسعار والمبالغ تقديرات بافتراضات معلنة في ملف المشروع.')));
   }
 
-  // ------------------------------------------------------------------ state
-  function refresh() { var st = current(); refreshers.forEach(function (f) { f(st); }); }
+  // ------------------------------------------------------------------ state and the replay
+  function refresh() { var st = current(); charts.forEach(function (c) { c.update(S.i); }); refreshers.forEach(function (f) { f(st); }); }
   function load(eventId) {
-    play(false);
+    halt();
     S.eventId = eventId; S.flow = newFlow(); S.tampered = null; S.verdict = null; rebuild(); S.i = rp.startIndex;
-    chart = window.WadqChart.rain(document.getElementById('view-stage')._chartBox, rp, { from: rp.startIndex });
+    charts = ['stage', 'driver'].map(function (v) { return window.WadqChart.rain(document.getElementById('view-' + v)._chartBox, rp, { from: rp.startIndex, compact: v === 'driver' }); });
     refresh();
   }
+  function phoneShown() { return S.view === 'stage' || S.view === 'driver'; }
   function play(on) {
     S.playing = on; clearInterval(timer);
     if (on) {
       if (S.i >= rp.n - 1) S.i = rp.startIndex;
-      timer = setInterval(function () {
-        var before = S.i; S.i = Math.min(rp.n - 1, S.i + S.speed); S.tampered = null; S.verdict = null;
-        if (rp.driverAlerted && before < rp.trigIndex && S.i >= rp.trigIndex) { S.i = rp.trigIndex; play(false); }      // stop on the driver's alert: the next step is theirs
-        else if (S.i >= rp.n - 1) play(false); else refresh();
-      }, 250);
+      timer = setInterval(tick, 250);
     }
-    if (rp && chart) refresh();
+    if (rp && charts.length) refresh();
+  }
+  /** One step of the replay. Where the next step is the driver's (the photos), a phone on screen makes the replay wait for it; in the other views it is taken. */
+  function tick() {
+    var before = S.i, waits = rp.driverAlerted && !driver().claims.length, stop = waits ? rp.trigIndex + (phoneShown() ? 0 : AUTO_AFTER) : null;
+    S.i = Math.min(rp.n - 1, S.i + S.speed); S.tampered = null; S.verdict = null;
+    if (waits && before < stop && S.i >= stop) { S.i = stop; play(false); if (!phoneShown()) autoClaim(); }
+    else if (S.i >= rp.n - 1) play(false); else refresh();
+  }
+  function halt() { S.auto = null; clearTimeout(autoTimer); play(false); }
+  function later(ms) { return new Promise(function (go) { autoTimer = setTimeout(go, ms); }); }
+  /** The play button. It runs the storm, and takes the driver's own steps when they come: adding the cover before the rain, sending the photos after the alert. */
+  function pressPlay() {
+    if (S.playing || S.auto) { halt(); return; }
+    if (S.i >= rp.n - 1) S.i = rp.startIndex;
+    var d = driver(), st = current();
+    if (d.active_from === null && (rp.trigIndex === null || S.i < rp.trigIndex)) autoBuy();
+    else if (st.driver.alerted && !d.claims.length && st.time <= st.deadline) autoClaim();
+    else play(true);
+  }
+  /** The driver adds the cover: the switch, then the payment, shown one after the other where the purchase is on screen. */
+  function autoBuy() {
+    var beat = phoneShown() || S.view === 'partner' ? 1 : 0, flow = S.flow;
+    function mine() { return S.auto === 'buy' && S.flow === flow; }
+    S.auto = 'buy'; refresh();
+    later(450 * beat).then(function () { if (!mine()) return; if (!flow.toggled) act.toggle(); return later(850 * beat); })
+      .then(function () { if (!mine()) return; act.buy(); return later(950 * beat); })
+      .then(function () { if (!mine()) return; S.auto = null; play(true); });
+  }
+  /** The driver confirms the damage: two test photos, the check, the decision. A check that stops the photos leaves the screen to the driver. */
+  function autoClaim() {
+    var beat = phoneShown() ? 1 : 0, flow = S.flow, chain = Promise.resolve();
+    function mine() { return S.auto === 'claim' && S.flow === flow; }
+    function unused() {
+      var paid = {};
+      Object.keys(S.drivers).forEach(function (k) { S.drivers[k].claims.forEach(function (c) { if (c.approved && c.caseId) paid[c.caseId] = true; }); });
+      return AUTO_CASES.filter(function (id) { return !paid[id]; })[0] || AUTO_CASES[0];
+    }
+    S.auto = 'claim'; refresh();
+    if (!flow.result || flow.sub !== 'check') {
+      if (!(flow.photos[0] && flow.photos[1])) {
+        chain = chain.then(function () { if (!mine()) return; act.toPhotos(); return later(900 * beat); })
+                     .then(function () { if (!mine()) return; act.pickCase(unused()); return later(1100 * beat); });
+      }
+      chain = chain.then(function () { if (mine()) return act.runCheck(); });
+    }
+    chain.then(function () { return later(2600 * beat); }).then(function () {
+      if (!mine()) return;
+      var R = flow.result;
+      if (!R || !R.quality_ok || R.same || R.usedBefore) { S.auto = null; refresh(); return; }
+      act.submit();
+      return later(1700 * beat).then(function () { if (!mine()) return; S.auto = null; play(true); });
+    });
   }
   function show(view) {
     S.view = view;
@@ -1611,7 +1885,7 @@ window.WadqScreens = (function () {
       document.getElementById('view-' + v[0]).classList.toggle('on', v[0] === view);
       document.getElementById('tab-' + v[0]).setAttribute('aria-selected', v[0] === view ? 'true' : 'false');
     });
-    if (view === 'about' || view === 'partner') play(false);
+    if (view === 'about') halt(); else if (rp && charts.length) refresh();
     window.scrollTo(0, 0);
     try { history.replaceState(null, '', '#' + view); } catch (e) { /* file pages may refuse; the view still changes */ }
   }
@@ -1628,7 +1902,8 @@ window.WadqScreens = (function () {
     load(S.eventId);
     var want = (location.hash || '').slice(1);
     show(VIEWS.some(function (v) { return v[0] === want; }) ? want : 'stage');
-    window.WadqApp = { state: S, load: load, show: show, play: play, act: act, current: current, seek: function (i) { play(false); S.i = i; S.tampered = null; S.verdict = null; refresh(); }, replay: function () { return rp; } };
+    window.WadqApp = { state: S, load: load, show: show, play: play, press: pressPlay, act: act, current: current,
+                       seek: function (i) { halt(); S.i = i; S.tampered = null; S.verdict = null; refresh(); }, replay: function () { return rp; } };
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
 })();

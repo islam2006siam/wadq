@@ -213,20 +213,52 @@ span.step { cursor: default; }
 .btn.small { font-size: 12.5px; padding: 5px 12px; }
 .btn.wide { width: 100%; }
 .btn[disabled] { opacity: .5; cursor: default; }
-.stepcard.on { border-color: var(--blue); box-shadow: 0 0 0 2px var(--blue-100), var(--shadow); }
+/* ---- the event bar and its hint, the journey list ---- */
+.eventbar { display: grid; gap: 10px; }
+.hint { font-size: 13px; color: var(--blue-900); background: var(--blue-50); border-radius: 8px; padding: 6px 12px; min-height: 33px; }
+.card.sticky { position: sticky; top: 62px; z-index: 10; }
+.journey { display: grid; gap: 8px; }
+.jstep { display: grid; grid-template-columns: 30px minmax(0, 1fr) minmax(150px, auto); gap: 12px; align-items: center; padding: 9px 12px; border: 1px solid var(--line); border-radius: 12px; background: #fff; transition: border-color .2s, box-shadow .2s; }
+.jstep .jn { width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; font-weight: 600; font-size: 13px; background: var(--line-2); color: var(--ink-2); }
+.jstep .jtext b { font-size: 14.5px; font-weight: 600; }
+.jstep .jtext p { font-size: 13px; color: var(--ink-2); line-height: 1.55; }
+.jstep .jstate { display: grid; gap: 2px; justify-items: end; text-align: end; }
+.jstep.done .jn { background: var(--green); color: #fff; }
+.jstep.on { border-color: var(--blue); box-shadow: 0 0 0 2px var(--blue-100); }
+.jstep.on .jn { background: var(--blue); color: #fff; }
+.tile.role .v { font-size: 20px; }
+.tile.role .s { font-size: 13px; color: var(--ink-2); line-height: 1.6; margin-top: 2px; }
+.tile.role.me { border-color: var(--blue); background: var(--blue-50); }
+.bars .b.now { outline: 2px solid var(--ink); outline-offset: 1px; }
 /* ---- the insurer's desk, the districts, the partner's checkout, the notes ---- */
 h4.sub { font-size: 14px; font-weight: 600; margin-bottom: 6px; }
 .feed .item.policy { background: var(--blue-50); }
-.districts { display: grid; grid-template-columns: 250px minmax(0, 1fr); gap: 18px; align-items: start; }
-.map { background: var(--line-2); border-radius: var(--radius-sm); padding: 6px; }
+.districts { display: grid; grid-template-columns: 440px minmax(0, 1fr); gap: 18px; align-items: start; }
+.map { position: relative; direction: ltr; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
 .map svg { display: block; width: 100%; height: auto; }
+.map svg g:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+.maptip { position: absolute; z-index: 5; pointer-events: none; direction: rtl; min-width: 208px; background: var(--ink); color: #fff; border-radius: 10px; padding: 9px 12px; font-size: 12.5px; line-height: 1.5; box-shadow: 0 8px 24px rgba(11, 31, 58, .28); }
+.maptip h5 { margin: 0 0 4px; font-size: 14px; font-weight: 600; }
+.maptip div { display: flex; flex-direction: row-reverse; justify-content: space-between; gap: 14px; }
+.maptip div b { font-weight: 600; white-space: nowrap; }
+.maptip div span { color: #b9c6d8; }
+.districts .scroll { max-height: 640px; }
+.dmeter { display: grid; grid-template-columns: minmax(70px, 1fr) 40px 46px; gap: 8px; align-items: center; }
+.dmeter .gauge { margin-top: 0; }
+.dmeter .num { text-align: end; font-weight: 600; }
+table.t tr[tabindex] { cursor: default; outline: none; }
+table.t tr.focus td, table.t tr.now td { background: var(--blue-50); }
+table.t tr.hit.focus td { background: #f9dde7; }
+td.live .gauge { margin-top: 4px; max-width: 180px; }
+.tile.flat { box-shadow: none; background: var(--line-2); border-color: transparent; }
+.tile.flat .v { font-size: 22px; }
 .scroll { max-height: 396px; overflow: auto; border: 1px solid var(--line); border-radius: var(--radius-sm); }
 .scroll table.t th { position: sticky; top: 0; background: #fff; }
 table.t tr.hit td { background: var(--pink-50); }
 table.t a { color: var(--blue-700); }
 .band { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-inline-end: 6px; vertical-align: middle; }
-.band.ring { background: transparent; border: 1.5px solid var(--ink); }
-.band.core { background: var(--ink); width: 7px; height: 7px; }
+.band.ring { background: var(--blue); border: 2px solid var(--ink); }
+.band.arc { background: transparent; border: 2.5px solid var(--blue); border-inline-start-color: var(--blue-100); }
 .checkout { border: 1px solid var(--line); border-radius: var(--radius); padding: 16px; display: grid; gap: 10px; background: #fff; align-content: start; }
 .receipt { border: 1px solid var(--line); border-radius: var(--radius); padding: 16px; display: grid; gap: 10px; background: #fff; align-content: start; font-size: 14px; }
 .co-head { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; border-bottom: 1px solid var(--line); padding-bottom: 8px; }
@@ -235,7 +267,6 @@ table.t a { color: var(--blue-700); }
 .co-addon.on { border-color: var(--blue); background: var(--blue-50); }
 .co-addon input { width: 20px; height: 20px; accent-color: var(--blue); }
 .co-done { display: flex; gap: 10px; align-items: center; font-size: 13.5px; flex-wrap: wrap; }
-input.key { border: 1px solid var(--line); border-radius: 10px; padding: 7px 10px; min-width: 240px; direction: ltr; background: #fff; }
 .nw { white-space: nowrap; }
 img.mini { width: 64px; height: 48px; object-fit: cover; border-radius: 6px; display: block; }
 
@@ -245,7 +276,7 @@ img.mini { width: 64px; height: 48px; object-fit: cover; border-radius: 6px; dis
   .g4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .g3 { grid-template-columns: 1fr; }
   .districts { grid-template-columns: 1fr; }
-  .map { max-width: 260px; margin: 0 auto; }
+  .map { max-width: 420px; width: 100%; margin: 0 auto; }
 }
 @media (max-width: 640px) {
   .top { padding: 8px 12px; gap: 10px; }
@@ -256,4 +287,7 @@ img.mini { width: 64px; height: 48px; object-fit: cover; border-radius: 6px; dis
   .screen { border-radius: 18px; border: 1px solid var(--line); min-height: 640px; }
   .status { display: none; }
   .clock { min-width: 0; text-align: start; }
+  .card.sticky { position: static; }
+  .jstep { grid-template-columns: 30px minmax(0, 1fr); }
+  .jstep .jstate { grid-column: 2; justify-items: start; text-align: start; }
 }

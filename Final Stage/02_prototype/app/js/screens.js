@@ -98,14 +98,13 @@ window.WadqScreens = (function () {
     check: function (s) {
       var f = s.flow, R = f.result;
       if (f.checking || !R) {
-        return [bar('فحص الصورتين', 'آلي'), el('div.app-body', null, el('div.p-card.busy', null, f.error ? 'تعذّر الفحص: ' + f.error : (P.canRead() ? 'يجري الفحص وقراءة خط الماء…' : 'يجري الفحص…'))),
+        return [bar('فحص الصورتين', 'آلي'), el('div.app-body', null, el('div.p-card.busy', null, f.error ? 'تعذّر الفحص: ' + f.error : 'يجري الفحص…')),
                 el('div.app-foot', null, cta('ghost', 'أعد التصوير', s.act.retake))];
       }
       var hours = Math.round((s.time - s.trigger.trigger_time) / W.HOUR), inTime = s.time <= s.deadline;
       var line, lineState = 'ok', tierBox;
-      if (R.reading === 'model') line = 'قراءة نموذج الرؤية';
-      else if (R.reading === 'prepared') line = 'قراءة معدّة لصور الاختبار';
-      else { line = 'لا قراءة دون اتصال'; lineState = 'wait'; }
+      if (R.reading === 'prepared') line = 'قراءة معدّة لصور الاختبار';
+      else { line = 'لا قراءة لهذه الصورة'; lineState = 'wait'; }
       if (R.tier === undefined) { tierBox = el('div.p-card.warn', null, 'لم يُقرأ خط الماء: يُحال الطلب إلى مراجعة بشرية.'); lineState = 'wait'; }
       else if (R.tier === null) tierBox = el('div.p-card.warn', null, 'خط الماء تحت عتبة الباب: لا شريحة تُصرف.');
       else tierBox = el('div.p-card', null, el('h4', { style: 'margin-bottom:8px' }, 'الشريحة من الصورة'), tiers(R.tier));
@@ -121,8 +120,6 @@ window.WadqScreens = (function () {
             check(f.place ? 'sim' : 'bad', 'موقع الصورة داخل منطقة الحدث', 'محاكاة · اضغط للتبديل', function () { s.act.setSwitch('place'); }),
             check(lineState, 'خط الماء', line))),
           R.quality_ok ? null : el('div.p-card.warn', null, R.reasons.join(' · ')),
-          R.modelError ? el('div.note', null, 'تعذّرت قراءة النموذج (' + R.modelError + ')، فاستُعملت القراءة البديلة.') : null,
-          R.reason ? el('div.note', null, 'النموذج: ' + R.reason) : null,
           blocked ? null : tierBox,
           el('div.note', null, 'الشريحة يحددها خط الماء الظاهر على المركبة، لا وصف العميل.')),
         el('div.app-foot', null, cta('', blocked ? 'أعد التصوير للمتابعة' : 'تأكيد وإرسال', blocked ? s.act.retake : s.act.submit), blocked ? null : cta('ghost', 'أعد التصوير', s.act.retake))];

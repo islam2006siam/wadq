@@ -6,13 +6,16 @@ This file lists what is left for the three days.
 `BUILT_AT_EVENT.md` now holds the split of all tasks between before the event and the three days, with the
 state of each. The day headings below are the first plan; the tasks themselves are in one list there.
 
+Changed on 3 December: the online water-line reading was taken out of the prototype, so items 1 and 5
+below are dropped, and no key is needed from the team.
+
 **Rule.** When an item is finished, mark it done in `BUILT_AT_EVENT.md`: the date, what was done, and
 how it was checked. The one-page summary and the pitch quote from that file, so it must say only what
 is true. Work done before 3 December is never listed there.
 
 ## Day 1, Thursday
 
-1. **Run the water-line reading against the real service.**
+1. **Dropped on 3 December.** Run the water-line reading against the real service.
    Type the key in the notes view and read the six test photos.
    - Record: how many of the six agreed with `photos/photos.json`, as a count. Do not state an accuracy.
    - If the wording of the question to the model is changed, record the count before and after.
@@ -30,7 +33,7 @@ is true. Work done before 3 December is never listed there.
 4. **Five testers from outside the team** go through the driver's journey without help.
    - Record: where each one stopped or asked a question. Fix what stopped two or more of them.
 
-5. **A larger photo set.**
+5. **Dropped on 3 December.** A larger photo set.
    Add openly licensed flood photos to `photos/` (with credits), read them with the model, and record
    the agreement count on the larger set.
 
@@ -53,5 +56,4 @@ is true. Work done before 3 December is never listed there.
 
 ## Needed from the team
 
-- A key for a vision model, on the team's own account. It is typed into the page and never saved.
 - The link the judges will open: this repository made public, or a hosted copy of the app.
