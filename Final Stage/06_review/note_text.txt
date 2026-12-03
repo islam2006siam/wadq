@@ -12,7 +12,8 @@ WHAT IS FINISHED
 4. The business model canvas: one page, complete. The one-page summary: one page, complete except for the box
    of the three days.
 5. For your preparation: the 5-minute script, 31 answers to likely questions, a rehearsal timer, a question
-   drill, and the sheets for the three days.
+   drill, and the sheets for the three days. For Dr Faris: the folder FOR_FARIS (also Wadq_For_Faris.zip)
+   holds his role, the expected questions in his field with their answers, and the files he needs.
 6. The fact sheet. Every number in every file comes from it, and an automatic audit confirms that.
 7. Everything offline: the folder OFFLINE_KIT (and Wadq_Offline_Kit.zip) holds all of the above, tested with
    the network switched off.
@@ -21,7 +22,7 @@ WHAT IS FINISHED
 
 WHAT IS STILL TO BE COMPLETED
 -----------------------------
-Only you can supply these. Send them to Claude and it fills every file at once and rebuilds:
+Only you can supply these. Once they are supplied, every file is filled at once and rebuilt:
 
  A. Confirm the team name. The cover, the canvas and the summary now say «ودق», taken from your heading
     "Team Roles - Wadq". In the upload form write it exactly as in the registration form; if that wording
@@ -38,16 +39,16 @@ Only you can supply these. Send them to Claude and it fills every file at once a
     The summary, the last part of the script and answer 24 are already written as they should read at
     submission, as you asked: they say the phone trial, the outside testers, the vision-model reading, the
     mentors' review and the timed rehearsal are done. So each of these must really be done before upload.
-    When one is done, tell Claude (phone model, how many testers, the count from the vision model, what the
-    mentors changed) and it is marked done in that file. If one is dropped, its line comes out of the summary,
+    When one is done, record it (phone model, how many testers, the count from the vision model, what the
+    mentors changed) and mark it done in that file. If one is dropped, its line comes out of the summary,
     the script and the answers. The summary keeps DRAFT in its name until all are marked done.
  D. Access for the judges to the code. The link in file 3 is a private repository: nobody can open it
     until you invite them. Ask the organisers on Thursday which GitHub account to invite.
 
 Things to do yourself before Saturday:
 
- E. Listen to the video once, in case you need it. The voice is a Microsoft Arabic voice. Claude could
-    check that the sound is there, but could not hear how it sounds. It opens with your name and closes with
+ E. Listen to the video once, in case you need it. The voice is a Microsoft Arabic voice. The
+    automatic check confirms that the sound is there, not how it sounds. It opens with your name and closes with
     your QR codes.
  F. Rehearse aloud with the timer. Aim for 4 minutes 45 seconds. Nobody has timed the script with a voice yet.
  G. Open the prototype on your own phone and go through the journey once.
@@ -88,7 +89,7 @@ NOTES
   1_Prototype_Video.mp4, in this folder. The prototype field takes one of the two, not both.
   Try the upload early on Saturday, not at 12:15.
 * A judge who opens file 1 can try the prototype with no internet. A judge on a phone may find a video easier.
-* Two private pages from earlier work still exist on claude.ai (the slides and a copy of the prototype).
+* Two private online copies from earlier work still exist (the slides and a copy of the prototype).
   Nothing depends on them and only you can open them.
 
 

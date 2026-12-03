@@ -1,7 +1,7 @@
 """audit_numbers.py - checks that every number in the final-stage material is a number of the fact sheet.
 
-It reads the deck slides, the business model canvas, the one-page summary, the pitch script, the answers
-and the event sheets, pulls out every number, and lists each one that the fact sheet does not hold.
+It reads the deck slides, the business model canvas, the one-page summary, the pitch script, the answers,
+the insurance expert's question file and the event sheets, pulls out every number, and lists each one that the fact sheet does not hold.
 Dates, clock times, slide numbers and small counts are allowed without being facts.
 
     python -X utf8 "Final Stage/06_review/audit_numbers.py"
@@ -65,12 +65,15 @@ for f in sorted((STAGE / "03_pitch" / "deck" / "project" / "slides").glob("*.htm
 for name in ("bmc.html", "summary.html"):
     f = STAGE / "04_documents" / name
     if f.exists(): SOURCES.append((name, clean_html(f.read_text(encoding="utf-8"))))
-for f in [STAGE / "03_pitch" / "Wadq_Pitch_Script_AR.docx", STAGE / "03_pitch" / "Wadq_Questions_AR.docx", STAGE / "05_event" / "Wadq_Event_Sheets_AR.docx"]:
+for f in [STAGE / "03_pitch" / "Wadq_Pitch_Script_AR.docx", STAGE / "03_pitch" / "Wadq_Questions_AR.docx", STAGE / "03_pitch" / "Wadq_Faris_Questions_AR.docx",
+          STAGE / "05_event" / "Wadq_Event_Sheets_AR.docx"]:
     if f.exists(): SOURCES.append((f.name, docx_text(f)))
 
 unknown, total = [], 0
 for name, text in SOURCES:
     text = re.sub(r"نحو \d+ كلمة", " ", text)                          # word counts printed under each part of the script
+    text = re.sub(r"(?m)^\s*\d{1,3}\.\s", " ", text)                  # the number in front of each question
+    text = re.sub(r"\d+ (?:سؤالاً|سهلاً|صعباً)", " ", text)            # how many questions a file holds
     text = re.sub(r"\b\d{1,2}:\d{2}\b", " ", text)                    # clock times
     text = re.sub(r"\b\d{1,2}/\d{1,2}\b", " ", text)                  # day/month on the chart axis
     text = re.sub(r"\b\d:\d{2}\s*[–-]\s*\d:\d{2}\b", " ", text)       # timing ranges of the script

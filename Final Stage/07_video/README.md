@@ -1,7 +1,7 @@
 # Demo video of the Wadq prototype
 
 Deliverable 1 of the pitch stage accepts "a file or short video demonstrating the prototype", 20 MB at most.
-This folder makes that video. It is a narrated lesson (the `narrated-lessonV5` skill) whose stage shows pictures
+This folder makes that video. It is a narrated lesson, built with the team's lesson engine, whose stage shows pictures
 taken from the packed prototype itself.
 
 ## What is in it
@@ -17,12 +17,13 @@ taken from the packed prototype itself.
 
 ## Make it again
 
-Run from this folder. The prototype must be built first (`npm run build` in `../02_prototype`).
+Run from this folder. The prototype must be built first (`npm run build` in `../02_prototype`), and
+`LESSON_ENGINE` must hold the folder of the lesson engine on this machine.
 
 ```
 python -I tools/make_shots.py                                            # only if the prototype's screens changed
-python -I %USERPROFILE%\.claude\skills\narrated-lesson\engine\build.py . --r --check
-python -X utf8 -I %USERPROFILE%\.claude\skills\narrated-lesson\engine\serve.py --root .. --port 8791      # leave running
+python -I %LESSON_ENGINE%\engine\build.py . --r --check
+python -X utf8 -I %LESSON_ENGINE%\engine\serve.py --root .. --port 8791      # leave running
 node tools/render_capped.js --url http://localhost:8791/07_video/wadq_demo.html --kbps 950 --rate 1.05
 ```
 

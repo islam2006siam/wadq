@@ -6,8 +6,9 @@
 
    usage (the lesson server must be running):
      node tools/render_capped.js --url http://localhost:8791/07_video/wadq_demo.html --kbps 1100 --name Wadq_Prototype_Demo [--rate 1.05] */
-const fs = require('fs'), path = require('path'), os = require('os');
-const ENGINE = path.join(os.homedir(), '.claude', 'skills', 'narrated-lesson');
+const fs = require('fs'), path = require('path');
+const ENGINE = process.env.LESSON_ENGINE;                              // the folder of the lesson engine on this machine
+if (!ENGINE) { console.error('set LESSON_ENGINE to the folder of the lesson engine'); process.exit(1); }
 const puppeteer = require(path.join(ENGINE, 'tools', 'node_modules', 'puppeteer-core'));
 const arg = (k, d) => { const i = process.argv.indexOf('--' + k); return i > 0 ? process.argv[i + 1] : d; };
 const url = arg('url'), kbps = +arg('kbps', 1100), name = arg('name', 'Wadq_Prototype_Demo'), rate = +arg('rate', 1);

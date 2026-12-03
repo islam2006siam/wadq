@@ -18,7 +18,7 @@ each 20 MB at most.
 | `00_facts` | The fact sheet. Every number in every deliverable comes from `facts.json`. |
 | `01_outreach` | Messages to possible team members, the organisers and mentors. |
 | `02_prototype` | The prototype, its engine, its tests, and the plan for the three days (`BUILD_PLAN.md`). |
-| `03_pitch` | The script, the answers to likely questions, the timer, the question drill, the slides. |
+| `03_pitch` | The script, the answers to likely questions, the timer, the question drill, the slides, and the insurance expert's question file (`build_faris_pack.py`). |
 | `04_documents` | The business model canvas and the one-page summary. |
 | `05_event` | The three-day plan, the checkpoint sheets and the upload checklist. |
 | `06_review` | The number audit and the submission checker. |
