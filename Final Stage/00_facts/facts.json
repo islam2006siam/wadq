@@ -122,13 +122,13 @@
     "views_k": null,
     "url": "https://x.com/ask__jeddah1/status/1602270433830641666"
    },
-   "voice_instalments": {
-    "quote": "اصبحت تالف … مع العلم اني محتاج وعلي اقساط",
+   "voice_state": {
+    "quote": "غرقت سيارتي وتعطلت هل الأمارة او الدفاع المدني ممكن يعوضني … تأميني ضد الغير",
     "where": "مكة المكرمة",
-    "account": "المستشار القانوني",
-    "date_ar": "9 يناير 2025",
+    "account": "اسأل مكة",
+    "date_ar": "3 سبتمبر 2024",
     "views_k": null,
-    "url": "https://x.com/TNKHLAW/status/1877305978405654691"
+    "url": "https://x.com/Ask_Makkah_/status/1830925471887814712"
    }
   },
   "voice_views_thousand_floor": 84,
@@ -528,7 +528,7 @@
    "id": "paid_2001_2025",
    "group": "F. Impact",
    "label": "Had the product existed 2001-2025 for 250,000 policies",
-   "value": "about SAR 191 million paid to about 47,800 vehicle owners, about 1,900 a year",
+   "value": "about SAR 191 million paid to about 47,800 vehicle owners, about 1,900 a year; worked out as 250,000 policies x 25.5% (trigger frequency) x 3% (damaged share) x 25 years = about 47,800 vehicles, x SAR 4,000 (average payout) = about SAR 191 million",
    "status": "estimate",
    "source": "analysis/outputs/society.json",
    "say_ar": null
@@ -554,11 +554,11 @@
   {
    "id": "strategy",
    "group": "F. Impact",
-   "label": "National strategy targets served",
-   "value": "16 million insured vehicles and 3.6% of non-oil GDP by 2030",
+   "label": "National strategy programmes served",
+   "value": "the motor insurance programme (protection against rain, a risk excluded from the third-party policy), in line with the programme for uninsured risks; two of the strategy's 11 programmes",
    "status": "published",
-   "source": "Insurance Authority, National Insurance Sector Strategy",
-   "say_ar": null
+   "source": "Insurance Authority, National Insurance Sector Strategy (its own page, read 4 Dec 2026)",
+   "say_ar": "يدعم برنامج تأمين المركبات في الاستراتيجية الوطنية: حماية من المطر، وهو خطر مستثنى من وثيقة ضد الغير، اتساقاً مع برنامج المخاطر غير المؤمَّن عليها."
   },
   {
    "id": "index_misses",
@@ -591,10 +591,10 @@
    "id": "novelty",
    "group": "G. Limits we state ourselves",
    "label": "What is new",
-   "value": "we found no retail parametric product in the Saudi market in public sources up to November 2026, and none that ties a rain index to a third-party motor policy",
+   "value": "in public sources up to November 2026 we found no product in the Saudi market that is both a retail parametric product and tied, through a rain index, to a third-party motor policy (the two together, not each alone)",
    "status": "estimate",
    "source": "desk search of public sources",
-   "say_ar": "لم نجد في المصادر العلنية حتى نوفمبر 2026 منتجاً بارامترياً للأفراد في السوق السعودي، ولا منتجاً يربط مؤشر مطر بوثيقة ضد الغير."
+   "say_ar": "لم نجد في المصادر العلنية حتى نوفمبر 2026 منتجاً بارامترياً للأفراد في السوق السعودي ويربط مؤشر مطر بوثيقة ضد الغير."
   },
   {
    "id": "index_candidates",
@@ -688,7 +688,7 @@
   },
   {
    "id": "voice_tpl",
-   "group": "I. Drivers' own words (public posts, each checked at its source on 1 Dec 2026)",
+   "group": "I. Drivers' own words (public posts, each checked at its source on 1 or 4 Dec 2026)",
    "label": "A driver's question posted by the account «اسأل محامي» on X, 9 ديسمبر 2025 (84.2 thousand views)",
    "value": "«سيارتي غرقت في المطر … عليها تأمين ضد الغير … اطالب مين بالضرر» — flooded car with third-party cover only; asks whom to claim from",
    "status": "published",
@@ -697,7 +697,7 @@
   },
   {
    "id": "voice_committee",
-   "group": "I. Drivers' own words (public posts, each checked at its source on 1 Dec 2026)",
+   "group": "I. Drivers' own words (public posts, each checked at its source on 1 or 4 Dec 2026)",
    "label": "A driver's question posted by the account «اسأل جدة» on X, 12 ديسمبر 2022",
    "value": "«قدمت على اللجنة وإلى الآن ماحد تواصل معي» — applied to the compensation committee two weeks after the flood; no one has been in touch",
    "status": "published",
@@ -705,17 +705,17 @@
    "say_ar": null
   },
   {
-   "id": "voice_instalments",
-   "group": "I. Drivers' own words (public posts, each checked at its source on 1 Dec 2026)",
-   "label": "A driver's question posted by the account «المستشار القانوني» on X, 9 يناير 2025",
-   "value": "«اصبحت تالف … مع العلم اني محتاج وعلي اقساط» — car written off in the Makkah floods while instalments continue",
+   "id": "voice_state",
+   "group": "I. Drivers' own words (public posts, each checked at its source on 1 or 4 Dec 2026)",
+   "label": "A driver's question posted by the account «اسأل مكة» on X, 3 سبتمبر 2024",
+   "value": "«غرقت سيارتي وتعطلت هل الأمارة او الدفاع المدني ممكن يعوضني … تأميني ضد الغير» — car flooded and broke down, cover is third-party only; asks whether the Emirate or Civil Defense can compensate (the post does not name the city; it was sent to a Makkah question account)",
    "status": "published",
-   "source": "https://x.com/TNKHLAW/status/1877305978405654691",
+   "source": "https://x.com/Ask_Makkah_/status/1830925471887814712",
    "say_ar": null
   },
   {
    "id": "voice_limits",
-   "group": "I. Drivers' own words (public posts, each checked at its source on 1 Dec 2026)",
+   "group": "I. Drivers' own words (public posts, each checked at its source on 1 or 4 Dec 2026)",
    "label": "What these posts are",
    "value": "examples found by a desk search of public posts; not a sample, not a survey; no willingness-to-pay evidence yet",
    "status": "design",

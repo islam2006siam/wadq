@@ -16,6 +16,8 @@ section { text-align: right; background: #F6F8FC; color: #0B1F3A; font-family: '
 .h3 { font-size: 40px; font-weight: 700; line-height: 1.4; color: #0B1F3A; }
 .label { font-size: 30px; font-weight: 600; line-height: 1.4; color: #1C5DB0; }
 .cap { font-size: 28px; font-weight: 400; line-height: 1.55; color: #44546A; }
+.fine { font-size: 24px; font-weight: 400; line-height: 1.5; color: #5B6B7F; }
+.calc { margin-top: -18px; }
 .big { font-size: 88px; font-weight: 700; line-height: 1.15; color: #1C5DB0; }
 .big-xl { font-size: 128px; font-weight: 700; line-height: 1.15; color: #1C5DB0; }
 .spacer { flex: 1; }
@@ -49,6 +51,8 @@ section { text-align: right; background: #F6F8FC; color: #0B1F3A; font-family: '
 .voice-by { font-size: 24px; font-weight: 400; line-height: 1.4; color: #A9B8CC; }
 .quote { font-size: 27px; font-weight: 600; line-height: 1.5; color: #0B1F3A; }
 .by { color: #5B6B7F; }
+/* a quote's place and month on a line of its own (the Slides page keeps no nowrap inside a line) */
+.by-line { font-size: 27px; font-weight: 600; line-height: 1.5; color: #5B6B7F; margin-top: -8px; }
 
 /* cover */
 .cover { justify-content: center; gap: 24px; padding: 128px; }

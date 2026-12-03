@@ -4,14 +4,21 @@ The organisers accept work built before the event (the team lead's report, 3 Dec
 work to be shown in two parts: what was done before, and what is done in the three days. This file is that
 split. The one-page summary, the script and the answers quote from it.
 
-The summary, the script and the answers carry two three-day tasks, in the wording they are meant to have
-at submission: the mentors' review and the timed rehearsal (the team lead's choice, 3 December). They are
-written as done, so each must be finished before the files are uploaded. When one is finished, change its state to `done` with the date
+The summary, the script and the answers carry three three-day tasks. The first is the prototype work of
+3 December, which is done (the team lead's word, 4 December: the prototype's work at the event is to be
+stated). The other two are in the wording they are meant to have at submission: the mentors' review and
+the timed rehearsal (the team lead's choice, 3 December). They are written as done, so each must be
+finished before the files are uploaded. When one is finished, change its state to `done` with the date
 and write how it was checked. If one is dropped, remove its line from the summary, the script and the
 answers. `check_submission.py` keeps the summary marked DRAFT while a task that the summary states is
 still `to do` here.
 
-A task built before 3 December stays in the first list; the commit history carries its date.
+A task built before 3 December stays in the first list; the commit history carries its date. So the
+summary, slide 9, the script and the answers say that a first version of the prototype existed before
+the event and that it was completed during it.
+
+No video is submitted (the team lead's decision, 4 December). The demo video stays in `07_video` as a
+backup for the stage, and the summary no longer names it.
 
 ## Before the event (done before 3 December 2026)
 
@@ -22,7 +29,7 @@ A task built before 3 December stays in the first list; the commit history carri
 | Price and portfolio simulation | `analysis/outputs/price.json` |
 | Trigger engine in R with 24 automated tests; replay of four documented Jeddah floods; run over every hour of the record | `analysis/R/wadq_engine.R` |
 | Browser version of the engine, identical to the R engine in 73 comparisons | `engine/`, `tests/` |
-| Prototype: driver's journey, photo check, insurer's event desk, district view, partner checkout | `app/`, `dist/wadq.html` |
+| Prototype, first version: driver's journey, photo check, insurer's event desk, district view, partner checkout | `app/`, `dist/wadq.html` |
 | Demo video | `Final Stage/07_video` |
 | Fact sheet and number audit | `Final Stage/00_facts`, `Final Stage/06_review` |
 | First versions of the slides, the canvas, the summary, the script and the answers | `Final Stage/03_pitch`, `04_documents` |
@@ -33,7 +40,8 @@ A task built before 3 December stays in the first list; the commit history carri
 |---|---|---|---|
 | The guide's five roles divided between the two team members and written on slide 9, in the canvas, the script and the answers | no | done 3 Dec | `check_submission.py`: no gaps left on the slides or the canvas; page 9 of the PDF read |
 | Every deliverable checked against the guide: its instructions and its seven judging criteria; the analysis README corrected to the SAR 75 price | no | done 3 Dec | flow check 38 of 38 on that day; number audit: every number is in the fact sheet |
-| Prototype: the play button carries the driver's journey in every view (it adds the cover, stops on the alert, sends two test photos); the regulator's ledger and city table follow the replay; Jeddah's districts redrawn as a map to scale with a meter for each district; the partner view explains the three roles and follows the policy it sold; the online water-line reading taken out | no | done 3 Dec | flow check 41 of 41 with the network off; screenshots of every view read by eye |
+| Prototype: the play button carries the driver's journey in every view (it adds the cover, stops on the alert, sends two test photos); the regulator's ledger and city table follow the replay; Jeddah's districts redrawn as a map to scale with a meter for each district; the partner view explains the three roles and follows the policy it sold; the online water-line reading taken out | yes | done 3 Dec | flow check 41 of 41 with the network off; screenshots of every view read by eye |
+| The team lead's review of the deck and the documents: the novelty written as one claim (slide 3), the six cities named (slide 5), the second driver's post replaced by one about a car that broke down (slide 6), the arithmetic of the SAR 191 million shown and the strategy note rewritten (slide 8), the last timeline box (slide 9), the footer line taken off the canvas | no | done 4 Dec | number audit: every number is in the fact sheet; each changed page of the PDFs read by eye |
 | The driver's journey on a real phone, with two photos from its camera | no | to do | phone model, browser, and anything that failed |
 | Testers from outside the team go through the journey without help; their remarks taken into the prototype | no | to do | how many testers, where each one stopped, what was changed |
 | Insurance and business assumptions put to the mentors (the 15% platform fee, the Sharia review); the canvas updated with their advice | yes | to do | the mentor's answer, and the lines of the canvas that changed |

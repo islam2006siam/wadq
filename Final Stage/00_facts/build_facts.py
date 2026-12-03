@@ -127,18 +127,26 @@ add(G, "scale", "Reach", f"six cities ({round(100 * cov['study_share'])}% of the
 
 # ------------------------------------------------------------------ F. impact
 G = "F. Impact"
-add(G, "paid_2001_2025", "Had the product existed 2001-2025 for 250,000 policies", f"about SAR {round(soc['payouts_total'] / 1e6)} million paid to about {round(soc['vehicles_paid_total'], -2):,.0f} vehicle owners, about {round(soc['vehicles_paid_per_year'], -2):,.0f} a year", "estimate", "analysis/outputs/society.json")
+# the arithmetic slide 8 prints under the figure: it must give the same rounded results as the analysis
+_veh = soc["policies"] * burn["weighted_burn_freq"] * 0.03 * soc["years"]
+assert soc["policies"] == 250_000 and soc["years"] == 25 and r1(100 * burn["weighted_burn_freq"]) == 25.5
+assert round(_veh, -2) == round(soc["vehicles_paid_total"], -2) == 47_800 and round(_veh * 4000 / 1e6) == round(soc["payouts_total"] / 1e6) == 191
+add(G, "paid_2001_2025", "Had the product existed 2001-2025 for 250,000 policies", f"about SAR {round(soc['payouts_total'] / 1e6)} million paid to about {round(soc['vehicles_paid_total'], -2):,.0f} vehicle owners, about {round(soc['vehicles_paid_per_year'], -2):,.0f} a year; worked out as 250,000 policies x 25.5% (trigger frequency) x 3% (damaged share) x 25 years = about 47,800 vehicles, x SAR 4,000 (average payout) = about SAR 191 million", "estimate", "analysis/outputs/society.json")
 add(G, "paid_2009", "Had the 8,888 vehicles of 2009 been covered", f"about SAR {mil(soc['payout_if_all_covered_2009'])} million, within hours", "estimate", "8,888 x average SAR 4,000")
 add(G, "kpi", "Service targets", "complaints under 5 per 10,000 policies (motor today: 12.4); report to the Authority within 24 hours of each event", "target", "project targets")
-add(G, "strategy", "National strategy targets served", "16 million insured vehicles and 3.6% of non-oil GDP by 2030", "published", "Insurance Authority, National Insurance Sector Strategy")
+# The slides no longer claim the strategy's two headline targets (owner, 4 Dec 2026): they name the two programmes instead.
+# Programme names as on the Authority's page (ia.gov.sa, national-insurance-sector-strategy, read 4 Dec 2026).
+add(G, "strategy", "National strategy programmes served", "the motor insurance programme (protection against rain, a risk excluded from the third-party policy), in line with the programme for uninsured risks; two of the strategy's 11 programmes", "published", "Insurance Authority, National Insurance Sector Strategy (its own page, read 4 Dec 2026)",
+    "يدعم برنامج تأمين المركبات في الاستراتيجية الوطنية: حماية من المطر، وهو خطر مستثنى من وثيقة ضد الغير، اتساقاً مع برنامج المخاطر غير المؤمَّن عليها.")
 
 # ------------------------------------------------------------------ G. limits, said the same way every time
 G = "G. Limits we state ourselves"
 add(G, "index_misses", "What the free index misses", f"{p24['doc_misses']} of {p24['doc_events']} documented floods ({round(100 * miss['miss']['doc_miss_rate_before'])}%) and {p24['station_misses']} of {p24['station_events']} heavy station days ({round(100 * miss['miss']['station_miss_rate_before'])}%); in {p24['false_alarms']} of {p24['cand_events_with_station']} of its events the station stayed dry", "measured", "analysis/outputs/index_compare.csv")
 add(G, "photo_check", "Photo check in the prototype", "a demonstration; detection of forged photos is simulated", "design", "prototype scope (Table 23 of the submitted file)")
 add(G, "sharia", "Sharia review of the two-condition payout", "not done yet; there is a Sharia-compliant parametric precedent; review by the partner insurer's Sharia committee", "target", "submitted file, sections 3 and 16")
-add(G, "novelty", "What is new", "we found no retail parametric product in the Saudi market in public sources up to November 2026, and none that ties a rain index to a third-party motor policy", "estimate", "desk search of public sources",
-    "لم نجد في المصادر العلنية حتى نوفمبر 2026 منتجاً بارامترياً للأفراد في السوق السعودي، ولا منتجاً يربط مؤشر مطر بوثيقة ضد الغير.")
+# One claim, the two features together (owner, 4 Dec 2026: "say and instead of or"): parametric for individuals AND tied to a third-party policy.
+add(G, "novelty", "What is new", "in public sources up to November 2026 we found no product in the Saudi market that is both a retail parametric product and tied, through a rain index, to a third-party motor policy (the two together, not each alone)", "estimate", "desk search of public sources",
+    "لم نجد في المصادر العلنية حتى نوفمبر 2026 منتجاً بارامترياً للأفراد في السوق السعودي ويربط مؤشر مطر بوثيقة ضد الغير.")
 
 # ------------------------------------------------------------------ H. kept ready for the judges' questions
 G = "H. Reserve for questions"
@@ -162,17 +170,20 @@ add(G, "design_basis_old", "The same portfolio on the design probability of 20% 
 add(G, "data_fields", "Personal data kept", "four fields: national ID number, plate number, district, bank account; location once, at confirmation, with consent; stored inside the Kingdom", "design", "submitted file, section 11")
 
 # ------------------------------------------------------------------ I. drivers' own words
-# Public posts collected by the owner (folder "Drivers Voice"); each one below was opened at its address on
-# 1 Dec 2026 and matched word for word. They are examples of a question drivers ask, not a sample and not a survey.
+# Public posts collected by the owner (folder "Drivers Voice"); each one below was opened at its address
+# (the first two on 1 Dec 2026, the third on 4 Dec 2026) and matched word for word. They are examples of a
+# question drivers ask, not a sample and not a survey.
 # The words between « » are the writers' own, with their spelling; " … " marks words left out.
-G = "I. Drivers' own words (public posts, each checked at its source on 1 Dec 2026)"
+# Retired on 4 Dec 2026 at the owner's request: the Makkah post of 9 Jan 2025 about a written-off car with
+# instalments. A fixed amount of at most SAR 10,000 does not make good a total loss, so it is not our example.
+G = "I. Drivers' own words (public posts, each checked at its source on 1 or 4 Dec 2026)"
 VOICES = [
     {"id": "voice_tpl", "quote": "سيارتي غرقت في المطر … عليها تأمين ضد الغير … اطالب مين بالضرر", "where": "", "account": "اسأل محامي", "date_ar": "9 ديسمبر 2025",
      "views_k": 84.2, "url": "https://x.com/Askmuhami/status/1998407689894772974", "en": "flooded car with third-party cover only; asks whom to claim from"},
     {"id": "voice_committee", "quote": "قدمت على اللجنة وإلى الآن ماحد تواصل معي", "where": "جدة", "account": "اسأل جدة", "date_ar": "12 ديسمبر 2022",
      "views_k": None, "url": "https://x.com/ask__jeddah1/status/1602270433830641666", "en": "applied to the compensation committee two weeks after the flood; no one has been in touch"},
-    {"id": "voice_instalments", "quote": "اصبحت تالف … مع العلم اني محتاج وعلي اقساط", "where": "مكة المكرمة", "account": "المستشار القانوني", "date_ar": "9 يناير 2025",
-     "views_k": None, "url": "https://x.com/TNKHLAW/status/1877305978405654691", "en": "car written off in the Makkah floods while instalments continue"},
+    {"id": "voice_state", "quote": "غرقت سيارتي وتعطلت هل الأمارة او الدفاع المدني ممكن يعوضني … تأميني ضد الغير", "where": "مكة المكرمة", "account": "اسأل مكة", "date_ar": "3 سبتمبر 2024",
+     "views_k": None, "url": "https://x.com/Ask_Makkah_/status/1830925471887814712", "en": "car flooded and broke down, cover is third-party only; asks whether the Emirate or Civil Defense can compensate (the post does not name the city; it was sent to a Makkah question account)"},
 ]
 for v in VOICES:
     assert len(v["quote"].split()) <= 14, v["id"]                       # short quotations only

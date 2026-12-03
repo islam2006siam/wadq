@@ -23,6 +23,7 @@ SUBMIT = STAGE / "SUBMIT"
 LINK = SUBMIT / "3_Code_Link.txt"                                 # the one file in SUBMIT that is typed by hand
 LIMIT_MB = 20
 PROTOTYPE_AS = "html"                                             # what goes into the prototype field: "html" (the working file) or "video"
+VIDEO_ALSO = False                                                # with "html": copy the video into the folder as well (the team decided on 4 December not to submit a video)
 PLACEHOLDER = re.compile(r'class="[^"]*\btodo\b')                 # a mark left for the team to fill in
 
 
@@ -96,7 +97,7 @@ if common(proto, p):
     if code: p.append("the flow check fails: run  npm run flow  in 02_prototype")
 if PROTOTYPE_AS == "html":
     item(1, "Prototype (working file)", proto if proto.exists() else None, p, "Prototype")
-    if video.exists():                                            # the video goes in too: the same field takes it if the form refuses .html
+    if VIDEO_ALSO and video.exists():                             # the video goes in too: the same field takes it if the form refuses .html
         v = []; common(video, v)
         name = "1_Prototype_Video" + ("" if not v else "_DRAFT") + ".mp4"; shutil.copy2(video, SUBMIT / name)
         rows.append(("1b", "Prototype (short video, same field)", name, f"{video.stat().st_size / 1048576:.2f} MB", "READY. Upload it instead of the file above if the form refuses .html" if not v else "NOT READY: " + "; ".join(v)))
