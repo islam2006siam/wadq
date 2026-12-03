@@ -79,6 +79,7 @@ section { text-align: right; background: #F6F8FC; color: #0B1F3A; font-family: '
 .role { font-size: 26px; font-weight: 400; line-height: 1.5; color: #44546A; }
 .does { font-size: 24px; font-weight: 400; line-height: 1.5; color: #5B6B7F; }
 .part { font-size: 26px; font-weight: 600; line-height: 1.5; color: #1C5DB0; }
+.grow { font-size: 26px; font-weight: 500; line-height: 1.5; color: #33455D; margin-top: -12px; }
 .asks { background: #0B1F3A; border-radius: 20px; padding: 22px 36px; display: flex; flex-direction: row-reverse; gap: 36px; }
 .ask-col { flex: 1; display: flex; flex-direction: row-reverse; gap: 16px; align-items: baseline; }
 .block { display: flex; flex-direction: column; gap: 12px; }
