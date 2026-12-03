@@ -63,10 +63,19 @@ The recommended price is derived in `R/05_portfolio_price.R` and saved to
 `outputs/price.json`:
 
     risk cost       = expected payouts + net cost of stop-loss reinsurance + cost of capital
-    technical price = risk cost / 55%          (SAR 57.7)
-    recommended     = technical price rounded up to the next SAR 5   (SAR 60)
+    technical price = risk cost / 55%          (SAR 70.7)
+    recommended     = technical price rounded up to the next SAR 5   (SAR 75)
 
-The same calculation on a resample of the historical years gives SAR 70.7.
+The price is set on the observed trigger frequency, 25.5% of years, by
+resampling the 25 historical years, with the five-year thresholds and the
+index as the only route to payment. At SAR 75 the expected loss ratio is 41%.
+
+A first pass on the design probability of 20% gave SAR 57.7, rounded up to
+SAR 60. It sat below the historical technical price, so it is not the
+recommended price; `price.json` keeps it as `first_pass_price`.
+`outputs/price_options.csv` prices the other designs: raised thresholds
+(SAR 60), the station route (SAR 95), half payment near the threshold
+(SAR 85), and both together (SAR 100).
 The application form's SAR 45 is kept in `00_config.R` only as a record.
 
 ## Steps
@@ -122,7 +131,8 @@ lists each file with its URL, download time and SHA-256.
 - Meteostat station data between 2001 and 2021 are sparse; only dense years
   are used.
 - The 1-in-200-year loss depends on an assumption with no data behind it, the
-  event-to-event variability of the affected share: 2.5 times premium at a
-  coefficient of variation of 0.5, 3.7 at 1.0, 5.2 at 1.5 (at SAR 60).
+  event-to-event variability of the affected share: 2.0 times premium at a
+  coefficient of variation of 0.5, 3.0 at 1.0, 4.2 at 1.5 (at SAR 75, on the
+  design probability of 20%; `outputs/portfolio_cv_sensitivity.csv`).
 - The demo policies and claims in the replay are synthetic test inputs. No
   personal data is used anywhere.

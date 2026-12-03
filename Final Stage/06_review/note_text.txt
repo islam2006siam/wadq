@@ -4,7 +4,7 @@ WHAT IS FINISHED
    opens in the browser. It shows the driver's journey on the real rain of
    Jeddah, 24 November 2022 (add the cover, alert at 11:00, two photos, check, SAR 5,000 paid, public ledger),
    and the views of the insurer, the regulator and the partner.
-   Tested: 11 engine tests, 73 comparisons with the R engine, 37 checks of the journey with the network off.
+   Tested: 11 engine tests, 73 comparisons with the R engine, 38 checks of the journey with the network off.
 2. The demo video. 129 seconds, Arabic narration, 6.2 MB (the limit is 20 MB). It is in this folder too, as
    1_Prototype_Video.mp4.
 3. The pitch deck. 9 slides, PDF with its fonts inside, reads right to left. Complete except for names.
